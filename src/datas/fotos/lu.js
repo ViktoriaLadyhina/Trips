@@ -3,17 +3,8 @@ export const Fotos = {
 
   luxembourg_canton: {
     luxembourg_city: {
-      bridges_luxembourg: [
-        { path: "Luxembourg/luxembourg_canton/luxembourg_city/viaducts/001.jpg", title: { ru: 'Мост Адольфа, 2024', de: 'Adolphe-Brücke, 2024', uk: 'Міст Адольфа, 2024' } },
-        { path: "Luxembourg/luxembourg_canton/luxembourg_city/viaducts/002.jpg", title: { ru: 'Мост Адольфа, 2024', de: 'Adolphe-Brücke, 2024', uk: 'Міст Адольфа, 2024' } },
-        { path: "Luxembourg/luxembourg_canton/luxembourg_city/old_town/passerelle/001.jpg", title: { ru: 'Мост Пассерель, 2024', de: 'Passerelle-Brücke, 2024', uk: 'Міст Пассерель, 2024' } },
-      ],
       passerelle_luxembourg: [
         { path: "Luxembourg/luxembourg_canton/luxembourg_city/old_town/passerelle/001.jpg", title: { ru: 'Мост Пассерель, 2024', de: 'Passerelle-Brücke, 2024', uk: 'Міст Пассерель, 2024' } }
-      ],
-      adolphe_luxembourg: [
-        { path: "Luxembourg/luxembourg_canton/luxembourg_city/viaducts/001.jpg", title: { ru: 'Мост Адольфа, 2024', de: 'Adolphe-Brücke, 2024', uk: 'Міст Адольфа, 2024' } },
-        { path: "Luxembourg/luxembourg_canton/luxembourg_city/viaducts/002.jpg", title: { ru: 'Мост Адольфа, 2024', de: 'Adolphe-Brücke, 2024', uk: 'Міст Адольфа, 2024' } },
       ],
     }
   }
