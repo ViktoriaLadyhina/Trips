@@ -53,13 +53,6 @@ export const Fotos = {
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/006.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/007.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
       ],
-      museum_schnuetgen_koln: [
-        { path: "Germany/nrw/koln/koln-city/schnuetgen/001.jpg", title: { ru: "Музей Шнютгена, 2026", uk: "Музей Шнютгена, 2026", de: "Museum Schnütgen, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/schnuetgen/002.jpg", title: { ru: "Музей Шнютгена, 2026", uk: "Музей Шнютгена, 2026", de: "Museum Schnütgen, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/schnuetgen/003.jpg", title: { ru: "Музей Шнютгена, 2026", uk: "Музей Шнютгена, 2026", de: "Museum Schnütgen, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/schnuetgen/004.jpg", title: { ru: "Музей Шнютгена, 2026", uk: "Музей Шнютгена, 2026", de: "Museum Schnütgen, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/schnuetgen/005.jpg", title: { ru: "Музей Шнютгена, 2026", uk: "Музей Шнютгена, 2026", de: "Museum Schnütgen, 2026" } },
-      ],
       skulpturenpark_koln: [
         { path: "Germany/nrw/koln/koln-city/skulpturenpark/001.jpg", title: { ru: "Парк скульптур в Кёльне, 2026", uk: "Парк скульптур у Кельні, 2026", de: "Skulpturenpark in Köln, 2026" } },
         { path: "Germany/nrw/koln/koln-city/skulpturenpark/002.jpg", title: { ru: "Парк скульптур в Кёльне, 2026", uk: "Парк скульптур у Кельні, 2026", de: "Skulpturenpark in Köln, 2026" } },
@@ -493,7 +486,7 @@ export const Fotos = {
     koblenz: {
       altstadt_koblenz: [
         { path: "Germany/rheinland-pfalz/koblenz/altstadt/001.jpg", title: { ru: "Фонтан Клеменса, 2023", uk: "Фонтан Клеменса, 2023", de: "Klemensbrunnen, 2023" } },
-        { path: "Germany/rheinland-pfalz/koblenz/altstadt/005.jpg", title: { ru: "Утиный фонтан (Entenbrunnen), 2023", uk: "Качиний фонтан (Entenbrunnen), 2023", de: "Entenbrunnen, 2023" } },
+
         { path: "Germany/rheinland-pfalz/koblenz/altstadt/009.jpg", title: { ru: "Памятник «Реше-Хеннерих», 2023", uk: "Пам’ятник «Реше-Хеннерих», 2023", de: "Denkmal für Rese-Hennrich, 2023" } },
       ]
     },

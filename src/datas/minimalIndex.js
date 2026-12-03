@@ -111,6 +111,7 @@ const datas =
 
   cityDistrict: {
     bonn_zentrum: { id: 904, parent: 67, ru: 'округ Бонн, район Бонн-Центр', de: 'Stadtbezirk Bonn, Stadtteil Bonn-Zentrum', uk: 'округ Бонн, район Бонн-Центр' },
+    bonn_hochkreuz: { id: 1382, parent: 67, ru: 'Округ Бад-Годесберг, район Хохкройц', de: 'Stadtbezirk Bad Godesberg, Ortsteil Hochkreuz', uk: 'Округ Бад-Годесберг, район Хохкройц' },
 
     dortmund_innenstadt_nord: { id: 673, parent: 72, ru: 'район Центр-Север', de: 'Stadtbezirk Innenstadt-Nord', uk: 'район Центр-Північ' },
     dortmund_innenstadt_ost: { id: 674, parent: 72, ru: 'район Центр-Восток', de: 'Stadtbezirk Innenstadt-Ost', uk: 'район Центр-Схід' },
@@ -241,7 +242,7 @@ const datas =
     divitia_koln: { ru: 'Руины римского форта Дивития в Кёльне', de: 'Ruinen des römischen Forts Divitia in Köln', uk: 'Руїни римського форту Дивітія в Кельні' },
     guerzenich_koln: { id: 719, ru: 'Гюрцених – исторический концертный зал и гильдейский дом в Кёльне', de: 'Gürzenich – historischer Konzertsaal und Zunfthaus in Köln', uk: 'Гюрценіх – історичний концертний зал і гільдійний дім у Кельні' },
     ostasiatische_kunst_koln: { ru: 'Музей восточно‑азиатского искусства', de: 'Museum für Ostasiatische Kunst', uk: 'Музей східноазіатського мистецтва' },
-    museum_schnuetgen_koln: { ru: 'Музей Шнютгена', de: 'Museum Schnütgen', uk: 'Музей Шнютгена' },
+    museum_schnuetgen_koln: { id: 1380, ru: 'Музей Шнютгена', de: 'Museum Schnütgen', uk: 'Музей Шнютгена' },
     zoo_koln: { ru: 'Кёльнский зоопарк', de: 'Kölner Zoo', uk: 'Кельнський зоопарк' },
     dufthaus_4711_koln: { id: 744, ru: 'Дом одеколона 4711', de: 'Duft-Haus 4711', uk: 'Будинок одеколону 4711' },
     skulpturenpark_koln: { ru: 'Парк скульптур в Кёльне', de: 'Skulpturenpark in Köln', uk: 'Парк скульптур у Кельні' },
@@ -421,6 +422,7 @@ const datas =
     marktfrau_und_schutzmann_koblenz: { id: 786, ru: 'Скульптура «Торговка и полицейский»', de: 'Die Figurengruppe «Marktfrau und Schutzmann»', uk: 'Скульптурна група «Ринкова торговка та поліцейський»' },
     liebfrauenkirche_koblenz: { id: 910, ru: 'Церковь Либфрауэнкирхе', de: 'Liebfrauenkirche', uk: 'Церква Лібфрауенкірхе' },
     historicalColumn_koblenz: { id: 1283, ru: 'Историческая колонна', de: 'Historische Säule', uk: 'Історична колона' },
+    entenbrunnen_koblenz: { id: 1379, ru: 'Утиный фонтан', de: 'Entenbrunnen', uk: 'Качиний фонтан' },
 
     lahneck: { id: 766, is_active: 0, ru: 'Замок Ланек', de: 'Burg Lahneck', uk: 'Замок Ланек' }, // routes: 'castles_rhine_valley'
     marksburg: { id: 767, is_active: 0, ru: 'Замок Марксбург', de: 'Burg Marksburg', uk: 'Замок Марксбург' }, // routes: 'castles_rhine_valley'
@@ -478,6 +480,7 @@ const datas =
     karneval_koln: { id: 924, ru: "Кельнский карнавал", uk: "Кельнський карнавал", de: "Kölner Karneval" },
     winterleuchten_dortmund: { id: 925, ru: "Сад света в Вестфаленпарке", uk: "Сад світла у Вестфаленпарку", de: "Winterleuchten im Westfalenpark" },
     christmas_market_dortmund: { id: 926, ru: "Рождественская ярмарка и главная рождественская ёлка Дортмунда", uk: "Різдвяний ярмарок і головна різдвяна ялинка Дортмунда", de: "Weihnachtsmarkt und der große Weihnachtsbaum in Dortmund" },
+    ballon_fest_bonn: { id: 1381, ru: "Фестиваль воздушных шаров", uk: "Фестиваль повітряних куль", de: "Ballonfestival" },
   },
 
   routes: {

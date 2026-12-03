@@ -114,6 +114,7 @@ const Map = () => {
                           <li><Link to="/germany/rheinland_pfalz/city/koblenz/attractions/schengelbrunnen">{t.attractions.schengelbrunnen[lang]}</Link></li>
                           <li><Link to="/germany/rheinland_pfalz/city/koblenz/attractions/marktfrau_und_schutzmann_koblenz">{t.attractions.marktfrau_und_schutzmann_koblenz[lang]}</Link></li>
                           <li><Link to="/germany/rheinland_pfalz/city/koblenz/attractions/historicalColumn_koblenz">{t.attractions.historicalColumn_koblenz[lang]}</Link></li>
+                          <li><Link to="/germany/rheinland_pfalz/city/koblenz/attractions/entenbrunnen_koblenz">{t.attractions.entenbrunnen_koblenz[lang]}</Link></li>
                         </ul>
                       </li>
                     </ul>
@@ -128,12 +129,24 @@ const Map = () => {
                   {/* Bonn город */}
                   <li><Link to="/germany/nrw/city/bonn">{t.cities.bonn[lang]}</Link>
                     <ul>
-                      <li><Link to="/germany/nrw/city/bonn/attractions/bonner_muenster_bonn">{t.attractions.bonner_muenster_bonn[lang]}</Link></li>
-                      <li><Link to="/germany/nrw/city/bonn/attractions/denkmal_beethoven_bonn">{t.attractions.denkmal_beethoven_bonn[lang]}</Link></li>
-                      <li><Link to="/germany/nrw/city/bonn/attractions/altes_rathaus_bonn">{t.attractions.altes_rathaus_bonn[lang]}</Link></li>
-                      <li><Link to="/germany/nrw/city/bonn/attractions/namen_jesu_kirche_bonn">{t.attractions.namen_jesu_kirche_bonn[lang]}</Link></li>
-                      <li><Link to="/germany/nrw/city/bonn/attractions/minoritenkirche_bonn">{t.attractions.minoritenkirche_bonn[lang]}</Link></li>
+                      <li><span>{events[lang]}</span>
+                        <ul>
+                          <li><Link to="/germany/nrw/city/bonn/events/ballon_fest_bonn">{t.events.ballon_fest_bonn[lang]}</Link> </li>
+                        </ul>
+                      </li>
                     </ul>
+                    <ul>
+                      <li><span>{attractions[lang]}</span>
+                        <ul>
+                          <li><Link to="/germany/nrw/city/bonn/attractions/bonner_muenster_bonn">{t.attractions.bonner_muenster_bonn[lang]}</Link></li>
+                          <li><Link to="/germany/nrw/city/bonn/attractions/denkmal_beethoven_bonn">{t.attractions.denkmal_beethoven_bonn[lang]}</Link></li>
+                          <li><Link to="/germany/nrw/city/bonn/attractions/altes_rathaus_bonn">{t.attractions.altes_rathaus_bonn[lang]}</Link></li>
+                          <li><Link to="/germany/nrw/city/bonn/attractions/namen_jesu_kirche_bonn">{t.attractions.namen_jesu_kirche_bonn[lang]}</Link></li>
+                          <li><Link to="/germany/nrw/city/bonn/attractions/minoritenkirche_bonn">{t.attractions.minoritenkirche_bonn[lang]}</Link></li>
+                        </ul>
+                      </li>
+                    </ul>
+
                   </li>
 
                   {/* Dortmund город */}
