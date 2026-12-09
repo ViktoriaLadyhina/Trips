@@ -14,6 +14,7 @@ import { MapBlock } from '../../components/renders/MapBlock.jsx';
 import { RoutesBlock } from '../../components/renders/RoutesBlock.jsx';
 import { getEntityName, prepareEntityBlocks } from '../../utils/entityHelpers.js';
 import SkeletonRenderer from '../../components/skeleton/SkeletonRenderer.jsx';
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const BASE_PHOTO_URL = import.meta.env.VITE_BASE_PHOTO_URL;
 
@@ -182,6 +183,7 @@ useEffect(() => {
 
     return (
         <div className="country">
+            <AdSense />
 
             {country?.meta && (
                 <Helmet>
@@ -223,6 +225,7 @@ useEffect(() => {
                         );
                     })}
                 </ul>
+                <AdSense />
             </aside>
 
             {/* Основной контент */}
@@ -239,6 +242,8 @@ useEffect(() => {
                     }
                 </div>
             </section>
+
+            <AdSense />
         </div>
     )
 }

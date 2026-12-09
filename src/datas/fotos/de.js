@@ -57,9 +57,6 @@ export const Fotos = {
         { path: "Germany/nrw/koln/koln-city/skulpturenpark/001.jpg", title: { ru: "Парк скульптур в Кёльне, 2026", uk: "Парк скульптур у Кельні, 2026", de: "Skulpturenpark in Köln, 2026" } },
         { path: "Germany/nrw/koln/koln-city/skulpturenpark/002.jpg", title: { ru: "Парк скульптур в Кёльне, 2026", uk: "Парк скульптур у Кельні, 2026", de: "Skulpturenpark in Köln, 2026" } },
       ],
-      rautenstrauch_joest_museum_koln: [
-        { path: "Germany/nrw/koln/koln-city/rautenstrauch_joest_museum/001.jpg", title: { ru: "Музей Раутенштраух-Йоста, 2026", uk: "Музей Раутенштраух-Йост, 2026", de: "Rautenstrauch-Joest-Museum, 2026" } },
-      ],
       finkens_garten_koln: [
         { path: "Germany/nrw/koln/koln-city/finkens_garten/001.jpg", title: { ru: "Экологический сад Финкенсгартен (фото взято с интернета)", uk: "Екологічний сад Фінкенсгартен (фото взято з Інтернету)", de: "Finkens Garten (Foto aus dem Internet)" } },
       ],
@@ -69,17 +66,6 @@ export const Fotos = {
       ],
       photographische_sammlung_sk_stiftung_kultur_koln: [
         { path: "Germany/nrw/koln/koln-city/photographische_sammlung_sk_stiftung_kultur/001.jpg", title: { ru: "Фотографическая коллекция культурного фонда SK (фото взято с интернета)", uk: "Фотографічна колекція культурного фонду SK (фото взято з Інтернету)", de: "Photographische Sammlung des SK Kulturfonds (Foto aus dem Internet)" } },
-      ],
-      altstadt_koln: [
-        { path: "Germany/nrw/koln/koln-city/koln-cathedral/001.jpg", title: { ru: "Кёльнский собор, 2025", uk: "Кельнський собор, 2025", de: "Kölner Dom, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/altstadt/romanische_kirchen/gross_st_martin/002.jpg", title: { ru: "Большой Святой Мартин, 2025", uk: "Великий Святий Мартін, 2025", de: "Groß St. Martin, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/altstadt/romanische_kirchen/stMariaImKapitol/001.jpg", title: { ru: "Церковь Святой Марии в Капитолии, 2026", uk: "Церква Святої Марії у Капітолії, 2026", de: "Kirche St. Maria im Kapitol, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/altstadt/st_maria_himmelfahrt/001.jpg", title: { ru: "Сент-Мария Химмельфарт, 2026", uk: "Церква Успіння Пресвятої Діви Марії, 2026", de: "St. Mariä Himmelfahrt, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/altstadt/guerzenich_koln/001.jpg", title: { ru: "Гюрцених, 2026", uk: "Гюрценіх, 2026", de: "Gürzenich, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/roemisch-germanisches-museum/001.jpg", title: { ru: "Римско-германский музей, 2025", uk: "Римсько-германський музей, 2025", de: "Römisch-Germanisches Museum, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/farina-duftmuseum/001.jpg", title: { ru: "Музей духов в доме Фарина, 2025", uk: "Музей парфумів у домі Фаріна, 2025", de: "Duftmuseum im Farina-Haus, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/museum-ludwig/001.jpg", title: { ru: "Музей Людвига, 2025", uk: "Музей Людвіга, 2025", de: "Museum Ludwig, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/wallraf_richartz_museum/001.jpg", title: { ru: "Музей Вальрафа-Рихарца, 2025", uk: "Музей Вальрафа-Ріхарцa, 2025", de: "Wallraf-Richartz-Museum, 2025" } },
       ],
       old_towers_koln: [
         { path: "Germany/nrw/koln/koln-city/altstadt/old_towers/001.jpg", title: { ru: "Западные ворота (Hahnentorburg), 2025", uk: "Західні ворота (Hahnentorburg), 2025", de: "Hahnentorburg, 2025" } },
@@ -196,13 +182,6 @@ export const Fotos = {
       ],
       rathausbrunnen_frechen: [
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/005.jpg", title: { ru: "Фонтан перед ратушей, 2026", uk: "Фонтан перед ратушею, 2026", de: "Brunnen vor dem Rathaus, 2026" } },
-      ],
-      st_audomar_frechen: [
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/st_audomar/001.jpg", title: { ru: "Церковь Святого Одомара, 2026", uk: "Церква Святого Одомара, 2026", de: "Kirche St. Audomar, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/st_audomar/002.jpg", title: { ru: "Церковь Святого Одомара, 2026", uk: "Церква Святого Одомара, 2026", de: "Kirche St. Audomar, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/st_audomar/003.jpg", title: { ru: "Церковь Святого Одомара, 2026", uk: "Церква Святого Одомара, 2026", de: "Kirche St. Audomar, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/st_audomar/004.jpg", title: { ru: "Церковь Святого Одомара, 2026", uk: "Церква Святого Одомара, 2026", de: "Kirche St. Audomar, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/st_audomar/005.jpg", title: { ru: "Церковь Святого Одомара, 2026", uk: "Церква Святого Одомара, 2026", de: "Kirche St. Audomar, 2026" } },
       ],
       evangelischeKirche_frechen: [
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/evangelischeKirche/001.jpg", title: { ru: "Евангелическая церковь, 2026", uk: "Євангелічна церква, 2026", de: "Evangelische Kirche, 2026" } },

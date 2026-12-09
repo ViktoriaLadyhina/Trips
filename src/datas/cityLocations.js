@@ -18,6 +18,9 @@ export const cityLocations = {
     luedenscheid: { subRegionPath: "merkischer" },
     altena: { subRegionPath: "merkischer" },
 
+    detmold_city: { subRegionPath: "lippe" },
+    horn_bad_meinberg: { subRegionPath: "lippe" },
+
     velbert: { subRegionPath: "mettmann" },
 
     dorsten: { subRegionPath: "recklinghausen" },
@@ -30,5 +33,4 @@ export const cityLocations = {
     bruhl: { subRegionPath: "rhein_erft" },
     frechen: { subRegionPath: "rhein_erft" },
     bergheim: { subRegionPath: "rhein_erft" },
-
 };

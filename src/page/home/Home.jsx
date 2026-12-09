@@ -4,6 +4,7 @@ import { Link } from "react-router";
 import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { getCountries } from "../../api/api.js";
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 import EuropeMap from "../../components/maps/europe/Europe.jsx";
 import SkeletonRenderer from "../../components/skeleton/SkeletonRenderer.jsx";
@@ -74,11 +75,11 @@ const texts = {
 };
 
 const SkeletonList = [
-    { type: "title" },
-    { type: "text", props: { hasTitle: true, lines: 2 } },
-    { type: "map" },
-    { type: "countries", props: { count: 3 } },
-    { type: "text", props: { hasTitle: true, lines: 6 } },
+  { type: "title" },
+  { type: "text", props: { hasTitle: true, lines: 2 } },
+  { type: "map" },
+  { type: "countries", props: { count: 3 } },
+  { type: "text", props: { hasTitle: true, lines: 6 } },
 ];
 
 const Home = () => {
@@ -88,20 +89,20 @@ const Home = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-      setLoading(true);
-      setError(null);
+    setLoading(true);
+    setError(null);
 
-      getCountries(lang)
-          .then(data => {
-              setCountries(data);
-          })
-          .catch(error => {
-              console.error("Countries fetch error:", error);
-              setError(error.message);
-          })
-          .finally(() => {
-              setLoading(false);
-          });
+    getCountries(lang)
+      .then(data => {
+        setCountries(data);
+      })
+      .catch(error => {
+        console.error("Countries fetch error:", error);
+        setError(error.message);
+      })
+      .finally(() => {
+        setLoading(false);
+      });
 
   }, [lang]);
 
@@ -132,7 +133,14 @@ const Home = () => {
       )}
 
       <h1 className="home__title">{homeData?.title}</h1>
+      <AdSense />
+
+      <aside className="home__sidebar">
+        <AdSense />
+      </aside>
+
       <h2 className="home__subtitle">{homeData?.subtitle_1}</h2>
+
       <p className="home__desc">{homeData?.description_1}</p>
 
       <div className="home__section-map">
@@ -170,6 +178,8 @@ const Home = () => {
       <p className="home__desc">{homeData?.description_6}</p>
       <p className="home__desc">{homeData?.description_7}</p>
       <p className="home__desc2">{homeData?.description_8}</p>
+
+      <AdSense />
     </div>
   )
 }

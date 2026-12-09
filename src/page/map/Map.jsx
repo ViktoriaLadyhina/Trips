@@ -10,6 +10,7 @@ const t = datas
 const routes = { ru: "Маршруты", de: "Routen", uk: "Маршрути" };
 const events = { ru: "Мероприятия/События", de: "Veranstaltungen", uk: "Заходи" };
 const attractions = { ru: "Достопримечательности", de: "Sehenswürdigkeiten", uk: "Пам'ятки" };
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const Map = () => {
   const { lang } = useSelector((state) => state.language);
@@ -29,6 +30,12 @@ const Map = () => {
       <Helmet>
         <title>{sitemap[lang]}</title>
       </Helmet>
+
+      <AdSense />
+
+       <aside className="map__sidebar">
+          <AdSense />
+        </aside>
 
       <BreadCrumbs crumbs={crumbs} />
 
@@ -339,6 +346,11 @@ const Map = () => {
                               </li>
                             </ul>
                           </li>
+                          <li><Link to="/germany/nrw/detmold/horn_bad_meinberg">{t.cities.horn_bad_meinberg[lang]}</Link>
+                            <ul>
+                              <li><Link to="/germany/nrw/detmold/horn_bad_meinberg/attractions/externsteine_horn_bad_meinberg">{t.attractions.externsteine_horn_bad_meinberg[lang]}</Link></li>
+                            </ul>
+                          </li>
                         </ul>
                       </li>
                     </ul>
@@ -583,6 +595,8 @@ const Map = () => {
           <li><Link to="/unesco">{t.attractions.Unesco_Title[lang]}</Link></li>
         </ul>
       </div>
+
+      <AdSense />
     </div>
   );
 }

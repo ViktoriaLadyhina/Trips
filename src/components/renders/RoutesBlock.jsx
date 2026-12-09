@@ -44,17 +44,18 @@ export const RoutesBlock = ({ routes, lang, countryPath }) => {
                 {lang === "ru"
                   ? "Название:"
                   : lang === "de"
-                  ? "Name:"
-                  : "Назва:"}
+                    ? "Name:"
+                    : "Назва:"}
               </strong>{" "}
               <Link to={`/${countryPath}/routes/${r.path}`}>
                 {r.name}
               </Link>
             </div>
 
-            <div className="country__routes-row">
-              <td dangerouslySetInnerHTML={{ __html: r.short_description || "" }} />
-            </div>
+            <div
+              className="country__routes-row"
+              dangerouslySetInnerHTML={{ __html: r.short_description || "" }}
+            />
 
           </div>
         ))}

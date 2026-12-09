@@ -6,6 +6,7 @@ import { Link } from "react-router";
 import { useEffect, useState } from "react";
 import { getUnesco } from "../../api/api.js";
 import SkeletonRenderer from "../../components/skeleton/SkeletonRenderer.jsx";
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const Unesco_Title = { ru: "Достопримечательности ЮНЕСКО", uk: "Пам’ятки ЮНЕСКО", de: "UNESCO-Welterbestätten" }
 const unescoTableHead = {
@@ -111,6 +112,8 @@ export const Unesco = () => {
         <meta property="og:description" content={Unesco_Description[lang]} />
       </Helmet>
 
+      <AdSense />
+
       <BreadCrumbs crumbs={crumbs} />
 
       <h1 className="unesco__title">🌍 {Unesco_Title[lang]}</h1>
@@ -167,6 +170,9 @@ export const Unesco = () => {
 
         </div>
       ))}
+
+      <AdSense />
+      
     </div>
   )
 }

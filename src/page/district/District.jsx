@@ -17,6 +17,7 @@ import { TextBlock } from "../../components/renders/TextBlock.jsx";
 import { PhotoBlock } from "../../components/renders/PhotoBlock.jsx";
 import { MapBlock } from "../../components/renders/MapBlock.jsx";
 import SkeletonRenderer from "../../components/skeleton/SkeletonRenderer.jsx";
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const BASE_PHOTO_URL = import.meta.env.VITE_BASE_PHOTO_URL;
 
@@ -52,48 +53,48 @@ const District = () => {
 
   const subRegionRefs = useRef({});
 
-useEffect(() => {
+  useEffect(() => {
     if (!districtPath || !regionPath) return;
 
     const controller = new AbortController();
 
     const fetchData = async () => {
-        try {
-            setError(null);
-            setLoading(true);
+      try {
+        setError(null);
+        setLoading(true);
 
-            setDistrict(null);
-            setCities([]);
-            setSubRegions([]);
+        setDistrict(null);
+        setCities([]);
+        setSubRegions([]);
 
-            const [districtData, citiesData, subRegionsData] =
-                await Promise.all([
-                    getDistrict(districtPath, lang, controller.signal),
-                    getMapCities(regionPath, lang, controller.signal),
-                    getSubregions(districtPath, lang, controller.signal),
-                ]);
+        const [districtData, citiesData, subRegionsData] =
+          await Promise.all([
+            getDistrict(districtPath, lang, controller.signal),
+            getMapCities(regionPath, lang, controller.signal),
+            getSubregions(districtPath, lang, controller.signal),
+          ]);
 
-            if (!controller.signal.aborted) {
-                setDistrict(districtData);
-                setCities(citiesData?.cities || []);
-                setSubRegions(subRegionsData || []);
+        if (!controller.signal.aborted) {
+          setDistrict(districtData);
+          setCities(citiesData?.cities || []);
+          setSubRegions(subRegionsData || []);
 
-                setLoading(false);
-            }
-
-        } catch (err) {
-            if (err.name !== "AbortError") {
-                setError(err.message);
-                setLoading(false);
-            }
+          setLoading(false);
         }
+
+      } catch (err) {
+        if (err.name !== "AbortError") {
+          setError(err.message);
+          setLoading(false);
+        }
+      }
     };
 
     fetchData();
 
     return () => controller.abort();
 
-}, [districtPath, regionPath, lang]);
+  }, [districtPath, regionPath, lang]);
 
   if (error) return <p>{error}</p>;
 
@@ -183,7 +184,12 @@ useEffect(() => {
       )}
 
       <section className="district__container">
+       <AdSense />
         <BreadCrumbs crumbs={crumbs} />
+
+        <aside className="district__sidebar">
+          <AdSense />
+        </aside>
 
         {blocks?.length > 0 && blocks.map(block => (
           <div key={block.block_key}>
@@ -213,6 +219,7 @@ useEffect(() => {
           </div>
         )}
       </section>
+      <AdSense />
     </div>
 
   )

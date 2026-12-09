@@ -340,7 +340,7 @@ function AttractionForm2({ attractionId }) {
                             <select
                                 {...register(`items.${index}.image_id`, {
                                     setValueAs: (value) =>
-                                        value === "" ? null : Number(value)
+                                        value == null || value === "" ? null : Number(value)
                                 })}
                             >
                                 <option value="">Без фотографии</option>

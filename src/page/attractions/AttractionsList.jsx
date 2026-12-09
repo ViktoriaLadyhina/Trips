@@ -12,6 +12,7 @@ import useAttractionFilters from '../../hooks/useAttractionFilters.js';
 import useCombinedAttractions from '../../hooks/useCombinedAttractions.js';
 import SkeletonRenderer from '../../components/skeleton/SkeletonRenderer.jsx';
 import datas from '../../datas/minimalIndex.js';
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 import './Attractions.scss';
 
@@ -194,12 +195,15 @@ const AttractionsList = () => {
         subRegionPath,
         firstWithSubRegion: attractions.find(attr => attr.subRegionPath)
     });
+
     return (
         <div className="attractions">
             <Helmet>
                 <title>{meta.title}</title>
                 <meta name="description" content={meta.description} />
             </Helmet>
+
+            <AdSense />
 
             <BreadCrumbs crumbs={crumbs} />
 
@@ -233,6 +237,8 @@ const AttractionsList = () => {
                     ))
                 )}
             </div>
+
+            <AdSense />
         </div>
     );
 };

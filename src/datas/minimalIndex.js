@@ -80,7 +80,8 @@ const datas =
     luedenscheid: { id: 298, ru: 'Город Люденшайд', de: 'Stadt Lüdenscheid', uk: 'Місто Люденшайд' },
     altena: { id: 293, ru: 'Город Альтена', de: 'Stadt Altena', uk: 'Місто Альтена' },
 
-    detmold_city: { id: 1335, ru: 'Город Детмольд', de: 'Stadt Altena', uk: 'Місто Детмольд' },
+    detmold_city: { id: 1335, ru: 'Город Детмольд', de: 'Stadt Detmold', uk: 'Місто Детмольд' },
+    horn_bad_meinberg: { id: 1338, ru: 'Город Хорн-Бад-Майнберг', de: 'Stadt Horn-Bad-Meinberg', uk: 'Місто Горн-Бад-Майнберг' },
 
     velbert: { id: 410, ru: 'Город Фельберт', de: 'Stadt Velbert', uk: 'Місто Фельберт' },
 
@@ -129,6 +130,7 @@ const datas =
     koeln_lindenthal_suelz: { id: 714, parent: 76, ru: 'округ Линденталь, район Зюльц', de: 'Stadtbezirk Lindenthal, Stadtteil Sülz', uk: 'округ Лінденталь, район Зюльц' },
     koeln_innenstadt_nord: { id: 716, parent: 76, ru: 'Центральный округ, район Альтштадт-Норд', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Nord', uk: 'Центральный округ, район Альтштадт-Норд' },
     koeln_innenstadt_sud: { id: 906, parent: 76, ru: 'Центральный округ, Южный старый город', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Nord', uk: 'Центральний округ, Південне старе місто' },
+    koeln_innenstadt_neustadt_sud: { id: 1383, parent: 76, ru: 'Центральный округ, район Нойштадт-Зюд', de: 'Stadtbezirk Innenstadt, Stadtteil Neustadt-Süd', uk: 'Центральний округ, район Нойштадт-Зюд' },
 
     velbert_langenberg: { id: 738, parent: 410, ru: 'район Лангенберг', de: 'Stadtteil Langenberg', uk: 'район Лангенберг' },
 
@@ -167,6 +169,8 @@ const datas =
 
     detmold_sud: { id: 1371, parent: 1335, ru: 'район Детмольд-Юг', de: 'Stadtbezirk Detmold-Süd', uk: 'район Детмольд-Південь' },
     detmold_nord: { id: 1372, parent: 1335, ru: 'район Детмольд-Север', de: 'Stadtbezirk Detmold-Nord', uk: 'район Детмольд-Північ' },
+    
+    holzhausen_externsteine_horn_bad_meinberg: { id: 1386, parent: 1335, ru: 'район Хольцхаузен-Экстернштайне', de: 'Stadtteil Holzhausen-Externsteine', uk: 'район Гольцгаузен-Екстернштайне' },
 
     monschau_altstadt: { id: 659, parent: 185, ru: 'Исторический центр Моншау', de: 'Stadtteil Altstadt', uk: 'Історичний центр Моншау' },
     monschau_hoefen: { id: 660, parent: 185, ru: 'район Хёфен', de: 'Stadtteil Höfen', uk: 'район Хьофен' },
@@ -241,12 +245,12 @@ const datas =
     koln_seilbahn: { ru: 'Кёльнская канатная дорога', de: 'Kölner Seilbahn', uk: 'Кельнська канатна дорога' },
     divitia_koln: { ru: 'Руины римского форта Дивития в Кёльне', de: 'Ruinen des römischen Forts Divitia in Köln', uk: 'Руїни римського форту Дивітія в Кельні' },
     guerzenich_koln: { id: 719, ru: 'Гюрцених – исторический концертный зал и гильдейский дом в Кёльне', de: 'Gürzenich – historischer Konzertsaal und Zunfthaus in Köln', uk: 'Гюрценіх – історичний концертний зал і гільдійний дім у Кельні' },
-    ostasiatische_kunst_koln: { ru: 'Музей восточно‑азиатского искусства', de: 'Museum für Ostasiatische Kunst', uk: 'Музей східноазіатського мистецтва' },
+    ostasiatische_kunst_koln: { id: 1384, ru: 'Музей восточно‑азиатского искусства', de: 'Museum für Ostasiatische Kunst', uk: 'Музей східноазіатського мистецтва' },
     museum_schnuetgen_koln: { id: 1380, ru: 'Музей Шнютгена', de: 'Museum Schnütgen', uk: 'Музей Шнютгена' },
     zoo_koln: { ru: 'Кёльнский зоопарк', de: 'Kölner Zoo', uk: 'Кельнський зоопарк' },
     dufthaus_4711_koln: { id: 744, ru: 'Дом одеколона 4711', de: 'Duft-Haus 4711', uk: 'Будинок одеколону 4711' },
     skulpturenpark_koln: { ru: 'Парк скульптур в Кёльне', de: 'Skulpturenpark in Köln', uk: 'Парк скульптур у Кельні' },
-    rautenstrauch_joest_museum_koln: { ru: 'Музей Раутенштраух-Йост', de: 'Rautenstrauch-Joest-Museum', uk: 'Музей Раутенштраух-Йост' },
+    rautenstrauch_joest_museum_koln: { id: 1385, ru: 'Музей Раутенштраух-Йост', de: 'Rautenstrauch-Joest-Museum', uk: 'Музей Раутенштраух-Йост' },
     finkens_garten_koln: { ru: 'Экологический сад Финкенсгартен', de: 'Finkens Garten', uk: 'Екологічний сад Фінкенсгартен' },
     makk_museum_koln: { id: 749, ru: 'Музей прикладного искусства', de: 'Museum für angewandte Kunst', uk: 'Музей прикладного мистецтва' },
     stadtmuseum_koln: { id: 748, ru: 'Кельнский городской музей', de: 'Kölnisches Stadtmuseum', uk: 'Кельнський міський музей' },
@@ -328,6 +332,9 @@ const datas =
     altstadt_detmold: { id: 1370, ru: 'Исторический центр Детмольда', de: 'Historischer Stadtkern Detmold', uk: 'Історичний центр Детмольда' },
     castle_detmold: { id: 1373, ru: 'Княжеский резиденц-замок Детмольда', de: 'Fürstliches Residenzschloss Detmold', uk: 'Князівський резиденц-замок Детмольда' },
 
+    //Хорн-Бад-Майнберг
+    externsteine_horn_bad_meinberg: { id: 1387, ru: 'Экстернштайне', de: 'Externsteine', uk: 'Екстернштайне' },
+
     // Düsseldorf okrug
     // край mettmann 
     // velbert
@@ -370,7 +377,7 @@ const datas =
     altes_rathaus_frechen: { ru: 'Старая ратуша Фрехена', de: 'Altes Rathaus Frechen', uk: 'Стара ратуша Фрехена' },
     rathausbrunnen_frechen: { ru: 'Фонтан перед ратушей', de: 'Brunnen vor dem Rathaus', uk: 'Фонтан перед ратушею' },
     klüttenbrunnen_frechen: { ru: 'Фонтан Клюттенбрюннен', de: 'Klüttenbrunnen', uk: 'Фонтан Клюттенбрюннен' },
-    st_audomar_frechen: { ru: 'Церковь Святого Одомара', de: 'Kirche St. Audomar', uk: 'Церква Святого Одомара' },
+    st_audomar_frechen: { id: 1388, ru: 'Церковь Святого Одомара', de: 'Kirche St. Audomar', uk: 'Церква Святого Одомара' },
     evangelischeKirche_frechen: { ru: 'Евангелическая церковь', de: 'Evangelische Kirche', uk: 'Євангелічна церква' },
 
     // Rhein-Sieg-Kreis

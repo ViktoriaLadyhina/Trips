@@ -16,13 +16,14 @@ import { PhotoBlock } from '../../components/renders/PhotoBlock.jsx';
 import SkeletonRenderer from '../../components/skeleton/SkeletonRenderer.jsx';
 import MysqlGallery from '../../components/gallery/MysqlGallery.jsx';
 import routeOrder from '../../datas/routeOrder.js';
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const BASE_PHOTO_URL = import.meta.env.VITE_BASE_PHOTO_URL;
 
 const SkeletonList = [
     { type: "title" },
     { type: "map" },
-        {
+    {
         type: "text", props: {
             hasTitle: true,
             lines: 6,
@@ -96,10 +97,10 @@ const Routes = () => {
 
     // порядок маршрутовых достопримечательностей
     const orderedRouteAttractions = order
-    ? [...(route?.subObjects || [])].sort(
-        (a, b) => order.indexOf(a.path) - order.indexOf(b.path)
-      )
-    : route?.subObjects || [];
+        ? [...(route?.subObjects || [])].sort(
+            (a, b) => order.indexOf(a.path) - order.indexOf(b.path)
+        )
+        : route?.subObjects || [];
 
     // MYSQL BLOCKS
     const context = {
@@ -176,7 +177,13 @@ const Routes = () => {
                 </Helmet>
             )}
 
+            <AdSense />
+
             <BreadCrumbs crumbs={crumbs} />
+
+            <aside className="route__sidebar">
+                <AdSense />
+            </aside>
 
             <section className="route__content">
                 {blocks?.length > 0 && blocks.map(block => (
@@ -207,6 +214,8 @@ const Routes = () => {
                 )
                 }
             </div>
+
+            <AdSense />
         </div >
     )
 }

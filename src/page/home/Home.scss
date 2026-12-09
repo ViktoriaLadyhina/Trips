@@ -100,6 +100,16 @@
     }
   }
 
+      &__sidebar {
+        float: left;
+        width: 250px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        background-color: var(--color-sidebar-bg);
+        margin: 0 20px 20px 0;
+        color: var(--color-sidebar-text);
+    }
+
   &__worldMap {
     max-width: 800px;
     margin: 10px;

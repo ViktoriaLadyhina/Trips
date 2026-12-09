@@ -15,6 +15,7 @@ import { toFullUrl } from '../../utils/photo.js';
 import { MapBlock } from '../../components/renders/MapBlock.jsx';
 import SkeletonRenderer from '../../components/skeleton/SkeletonRenderer.jsx';
 import WhatToSee from '../../components/attraction/WhatToSee.jsx';
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const SkeletonList = [
     { type: "title" },
@@ -197,6 +198,8 @@ const City = () => {
                 </Helmet>
             )}
 
+            <AdSense />
+
             {city && (
                 <>
 
@@ -208,6 +211,10 @@ const City = () => {
                         <h1 className='city__name'>{cityName}</h1>
 
                         <BtnAttr lang={lang} path={`/${countryPath}/${regionPath}/${districtPath}/${cityPath}/attractions`} />
+
+                        <aside className="city__sidebar">
+                            <AdSense />
+                        </aside>
 
                         <section className="city__content">
 
@@ -273,10 +280,10 @@ const City = () => {
                         {/* ------------------- Что посмотреть ------------------- */}
                         <div className="recommendations__block">
                             {city?.recommendations?.length > 0 && (
-                                <WhatToSee 
-                                    rec={city.recommendations} 
-                                    lang={lang} 
-                                    paths={`${countryPath}/${regionPath}/${districtPath}/${cityPath}` }
+                                <WhatToSee
+                                    rec={city.recommendations}
+                                    lang={lang}
+                                    paths={`${countryPath}/${regionPath}/${districtPath}/${cityPath}`}
                                 />
                             )}
                         </div>
@@ -284,6 +291,8 @@ const City = () => {
                     </div>
                 </>
             )}
+
+            <AdSense />
         </div>
     )
 }

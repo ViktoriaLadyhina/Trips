@@ -15,6 +15,7 @@ import { TextBlock } from '../../components/renders/TextBlock.jsx';
 import { PhotoBlock } from '../../components/renders/PhotoBlock.jsx';
 import { MapBlock } from '../../components/renders/MapBlock.jsx';
 import SkeletonRenderer from '../../components/skeleton/SkeletonRenderer.jsx';
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const BASE_PHOTO_URL = import.meta.env.VITE_BASE_PHOTO_URL;
 const regionTitlesByType = {
@@ -152,6 +153,7 @@ const Regions = () => {
 
     return (
         <div className='regions'>
+            <AdSense />
 
             {meta && (
                 <Helmet>
@@ -215,6 +217,9 @@ const Regions = () => {
                         </ul>
                     </div>
                 )}
+
+                <AdSense />
+                
             </aside>
 
             <section className="regions__content">
@@ -226,6 +231,7 @@ const Regions = () => {
                     </div>
                 ))}
             </section>
+            <AdSense />
         </div>
     )
 }

@@ -25,6 +25,7 @@ import './Attraction.scss';
 import { ItemBlock } from '../../components/renders/ItemBlock.jsx';
 import MysqlGallery from '../../components/gallery/MysqlGallery.jsx';
 import SkeletonRenderer from '../../components/skeleton/SkeletonRenderer.jsx';
+import AdSense from "../../components/adSense/AdSense.jsx";
 
 const BASE_PHOTO_URL = import.meta.env.VITE_BASE_PHOTO_URL;
 
@@ -243,135 +244,135 @@ const Attraction = () => {
 
     // SUB-OBJECTS
 
-// STATIC SUB-OBJECTS (old JSON format: array of ids)
-const subObjects = attraction?.subObjects || [];
-const subObjects2 = attraction?.subObjects2 || [];
+    // STATIC SUB-OBJECTS (old JSON format: array of ids)
+    const subObjects = attraction?.subObjects || [];
+    const subObjects2 = attraction?.subObjects2 || [];
 
-const staticSubObjects = subObjects
-    .map(id => attractions.find(item => item.id === id))
-    .filter(Boolean);
+    const staticSubObjects = subObjects
+        .map(id => attractions.find(item => item.id === id))
+        .filter(Boolean);
 
-const staticSubObjects2 = subObjects2
-    .map(id => attractions.find(item => item.id === id))
-    .filter(Boolean);
-
-
-// FILTERS
-const applyFilters = list => {
-    return list.filter(attr => {
-
-        if (
-            subFilters.type !== 'all' &&
-            !attr.type?.includes(subFilters.type)
-        ) {
-            return false;
-        }
+    const staticSubObjects2 = subObjects2
+        .map(id => attractions.find(item => item.id === id))
+        .filter(Boolean);
 
 
-        if (
-            subFilters.feature?.length > 0 &&
-            !subFilters.feature.includes('all') &&
-            !subFilters.feature.some(feature =>
-                attr.feature?.includes(feature)
-            )
-        ) {
-            return false;
-        }
+    // FILTERS
+    const applyFilters = list => {
+        return list.filter(attr => {
+
+            if (
+                subFilters.type !== 'all' &&
+                !attr.type?.includes(subFilters.type)
+            ) {
+                return false;
+            }
 
 
-        if (
-            subFilters.rating !== 'all' &&
-            attr.rating !== subFilters.rating
-        ) {
-            return false;
-        }
+            if (
+                subFilters.feature?.length > 0 &&
+                !subFilters.feature.includes('all') &&
+                !subFilters.feature.some(feature =>
+                    attr.feature?.includes(feature)
+                )
+            ) {
+                return false;
+            }
 
 
-        if (
-            subFilters.unesco === 'yes' &&
-            !attr.unesco_status?.included
-        ) {
-            return false;
-        }
+            if (
+                subFilters.rating !== 'all' &&
+                attr.rating !== subFilters.rating
+            ) {
+                return false;
+            }
 
 
-        if (
-            subFilters.unesco === 'no' &&
-            attr.unesco_status?.included
-        ) {
-            return false;
-        }
+            if (
+                subFilters.unesco === 'yes' &&
+                !attr.unesco_status?.included
+            ) {
+                return false;
+            }
 
 
-        const status = attr.status ?? 'active';
-
-        if (!subFilters.status.includes(status)) {
-            return false;
-        }
-
-
-        return true;
-    });
-};
+            if (
+                subFilters.unesco === 'no' &&
+                attr.unesco_status?.included
+            ) {
+                return false;
+            }
 
 
-// MYSQL SUB-OBJECTS (already objects)
-const filteredMysqlSubObjects = applyFilters(mysqlSubObjects);
+            const status = attr.status ?? 'active';
+
+            if (!subFilters.status.includes(status)) {
+                return false;
+            }
 
 
-// STATIC SUB-OBJECTS
-const filteredStaticSubObjects = applyFilters(staticSubObjects);
-const filteredStaticSubObjects2 = applyFilters(staticSubObjects2);
-
-
-// SORT
-const sortFn = (a, b) => {
-
-    if (subFilters.sort === 'name-asc') {
-        return (a?.name || '').localeCompare(b?.name || '');
-    }
-
-    if (subFilters.sort === 'name-desc') {
-        return (b?.name || '').localeCompare(a?.name || '');
-    }
-
-
-    const ratingOrder = {
-        top: 3,
-        popular: 2,
-        local: 1
+            return true;
+        });
     };
 
 
-    const diff =
-        (ratingOrder[b.rating] || 0) -
-        (ratingOrder[a.rating] || 0);
+    // MYSQL SUB-OBJECTS (already objects)
+    const filteredMysqlSubObjects = applyFilters(mysqlSubObjects);
 
 
-    return (
-        (a.sortIndex ?? 0) -
-        (b.sortIndex ?? 0)
-    ) || diff || (
-        a.name || ''
-    ).localeCompare(b.name || '');
-};
+    // STATIC SUB-OBJECTS
+    const filteredStaticSubObjects = applyFilters(staticSubObjects);
+    const filteredStaticSubObjects2 = applyFilters(staticSubObjects2);
 
 
-const sortedMysqlSubObjects =
-    [...filteredMysqlSubObjects].sort(sortFn);
+    // SORT
+    const sortFn = (a, b) => {
 
-const sortedStaticSubObjects =
-    [...filteredStaticSubObjects].sort(sortFn);
+        if (subFilters.sort === 'name-asc') {
+            return (a?.name || '').localeCompare(b?.name || '');
+        }
 
-const sortedStaticSubObjects2 =
-    [...filteredStaticSubObjects2].sort(sortFn);
+        if (subFilters.sort === 'name-desc') {
+            return (b?.name || '').localeCompare(a?.name || '');
+        }
 
 
-const showStaticFilters =
-    subObjects.length + subObjects2.length >= 5;
+        const ratingOrder = {
+            top: 3,
+            popular: 2,
+            local: 1
+        };
 
-const showMysqlFilters =
-    mysqlSubObjects.length >= 5;
+
+        const diff =
+            (ratingOrder[b.rating] || 0) -
+            (ratingOrder[a.rating] || 0);
+
+
+        return (
+            (a.sortIndex ?? 0) -
+            (b.sortIndex ?? 0)
+        ) || diff || (
+            a.name || ''
+        ).localeCompare(b.name || '');
+    };
+
+
+    const sortedMysqlSubObjects =
+        [...filteredMysqlSubObjects].sort(sortFn);
+
+    const sortedStaticSubObjects =
+        [...filteredStaticSubObjects].sort(sortFn);
+
+    const sortedStaticSubObjects2 =
+        [...filteredStaticSubObjects2].sort(sortFn);
+
+
+    const showStaticFilters =
+        subObjects.length + subObjects2.length >= 5;
+
+    const showMysqlFilters =
+        mysqlSubObjects.length >= 5;
 
     const staticSubRegionPath = cityLocations[cityPath]?.subRegionPath || null;
 
@@ -430,6 +431,8 @@ const showMysqlFilters =
                         </Helmet>
                     )}
 
+                    <AdSense />
+
                     <BreadCrumbs crumbs={crumbs} />
 
                     <h1 className="attraction__name"> {attraction.name} </h1>
@@ -439,6 +442,10 @@ const showMysqlFilters =
                     )
                     }
 
+                    <aside className="attraction__sidebar">
+                        <AdSense />
+                    </aside>
+                    
                     <div className="attraction__desc">
                         <div className="attraction__desc-foto">
                             {attraction.fotoCard && (
@@ -693,7 +700,7 @@ const showMysqlFilters =
                 <p>Attraction not found</p>
 
             )}
-
+            <AdSense />
         </>
 
     );
