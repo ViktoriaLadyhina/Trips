@@ -9,10 +9,7 @@ export const Fotos = {
         { path: "Germany/nrw/koln/koln-city/forstbotanischer_garten/001.jpg", title: { ru: "Ботанический сад и лесопарк (фото взято с википедии)", uk: "Ботанічний сад і лісопарк (фото взято з Вікіпедії)", de: "Forstbotanischer Garten (Foto von Wikipedia entnommen)" } }
       ],
       koln_bridges: [
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/004.jpg", title: { ru: "4. Мост Мюльхаймер (фото взято с интернета)", uk: "4. Міст Мюльхаймер (фото взято з Інтернету)", de: "4. Mülheimer Brücke (Foto aus dem Internet)" } },
         { path: "Germany/nrw/koln/koln-city/koln_bridges/009.jpg", title: { ru: "5. Мост Цообрюке, 2026", uk: "5. Міст Цообрюке, 2026", de: "5. Zoobrücke, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/001.jpg", title: { ru: "6. Мост Гогенцоллернов, 2025", uk: "6. Міст Гогенцоллернів, 2025", de: "6. Hohenzollernbrücke, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/005.jpg", title: { ru: "6. Мост Гогенцоллернов, 2025", uk: "6. Міст Гогенцоллернів, 2025", de: "6. Hohenzollernbrücke, 2025" } },
         { path: "Germany/nrw/koln/koln-city/koln_bridges/006.jpg", title: { ru: "7. Мост Дойцер, 2025", uk: "7. Міст Дойцер, 2025", de: "7. Deutzer Brücke, 2025" } },
         { path: "Germany/nrw/koln/koln-city/koln_bridges/006a.jpg", title: { ru: "7. Мост Дойцер, 2026", uk: "7. Міст Дойцер, 2026", de: "7. Deutzer Brücke, 2026" } },
         { path: "Germany/nrw/koln/koln-city/koln_bridges/008.jpg", title: { ru: "8. Южный мост (фото взято с интернета)", uk: "8. Південний міст (фото взято з Інтернету)", de: "8. Südbrücke (Foto aus dem Internet)" } },
@@ -160,29 +157,6 @@ export const Fotos = {
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem-lake_1.jpg", title: { ru: "Озерцо возле замка Бахем, 2024", uk: "Озерце біля замку Бахем, 2024", de: "Ein kleiner See in der Nähe von Burg Bachem, 2024" } },
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem-lake_2.jpg", title: { ru: "Озерцо возле замка Бахем, 2024", uk: "Озерце біля замку Бахем, 2024", de: "Ein kleiner See in der Nähe von Burg Bachem, 2024" } },
       ],
-      johann_schmitz_platz_frechen: [
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/006.jpg", title: { ru: "Площадь Йоханна Шмитца («площадь Ратуши»), 2026", uk: "Площа Йоганна Шмітца («площа Ратуші»), 2026", de: "Johann-Schmitz-Platz («Rathausplatz»), 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/001.jpg", title: { ru: "Площадь Йоханна Шмитца («площадь Ратуши»), 2022", uk: "Площа Йоганна Шмітца («площа Ратуші»), 2022", de: "Johann-Schmitz-Platz («Rathausplatz»), 2022" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/002.jpg", title: { ru: "Площадь Йоханна Шмитца («площадь Ратуши»), 2026", uk: "Площа Йоганна Шмітца («площа Ратуші»), 2026", de: "Johann-Schmitz-Platz («Rathausplatz»), 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/003.jpg", title: { ru: "Площадь Йоханна Шмитца («площадь Ратуши»), 2026", uk: "Площа Йоганна Шмітца («площа Ратуші»), 2026", de: "Johann-Schmitz-Platz («Rathausplatz»), 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/010.jpg", title: { ru: "Площадь Йоханна Шмитца («площадь Ратуши»), 2026", uk: "Площа Йоганна Шмітца («площа Ратуші»), 2026", de: "Johann-Schmitz-Platz («Rathausplatz»), 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/011.jpg", title: { ru: "Площадь Йоханна Шмитца («площадь Ратуши»), 2026", uk: "Площа Йоганна Шмітца («площа Ратуші»), 2026", de: "Johann-Schmitz-Platz («Rathausplatz»), 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/007.jpg", title: { ru: "Площадь Йоханна Шмитца («площадь Ратуши»), 2026", uk: "Площа Йоганна Шмітца («площа Ратуші»), 2026", de: "Johann-Schmitz-Platz («Rathausplatz»), 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/008.jpg", title: { ru: "Старая ратуша Фрехена, 2026", uk: "Стара ратуша Фрехена, 2026", de: "Altes Rathaus Frechen, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/009.jpg", title: { ru: "Старая ратуша Фрехена, 2026", uk: "Стара ратуша Фрехена, 2026", de: "Altes Rathaus Frechen, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/005.jpg", title: { ru: "Фонтан перед ратушей, 2026", uk: "Фонтан перед ратушею, 2026", de: "Brunnen vor dem Rathaus, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/004.jpg", title: { ru: "Фонтан Клюттенбрюннен, 2026", uk: "Фонтан Клюттенбрюннен, 2026", de: "Klüttenbrunnen, 2026" } },
-      ],
-      altes_rathaus_frechen: [
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/008.jpg", title: { ru: "Старая ратуша Фрехена, 2026", uk: "Стара ратуша Фрехена, 2026", de: "Altes Rathaus Frechen, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/009.jpg", title: { ru: "Старая ратуша Фрехена, 2026", uk: "Стара ратуша Фрехена, 2026", de: "Altes Rathaus Frechen, 2026" } },
-      ],
-      klüttenbrunnen_frechen: [
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/004.jpg", title: { ru: "Фонтан Клюттенбрюннен, 2026", uk: "Фонтан Клюттенбрюннен, 2026", de: "Klüttenbrunnen, 2026" } },
-      ],
-      rathausbrunnen_frechen: [
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/005.jpg", title: { ru: "Фонтан перед ратушей, 2026", uk: "Фонтан перед ратушею, 2026", de: "Brunnen vor dem Rathaus, 2026" } },
-      ],
       evangelischeKirche_frechen: [
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/evangelischeKirche/001.jpg", title: { ru: "Евангелическая церковь, 2026", uk: "Євангелічна церква, 2026", de: "Evangelische Kirche, 2026" } },
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/evangelischeKirche/002.jpg", title: { ru: "Евангелическая церковь, 2026", uk: "Євангелічна церква, 2026", de: "Evangelische Kirche, 2026" } },
@@ -278,17 +252,6 @@ export const Fotos = {
         { path: "Germany/nrw/koln/Aachen/monschau/006.jpg", title: { ru: "Старый город Моншау, 2025", uk: "Старе місто Моншау, 2025", de: "Altstadt Monschau, 2025" } },
         { path: "Germany/nrw/koln/Aachen/monschau/007.jpg", title: { ru: "Старый город Моншау, 2025", uk: "Старе місто Моншау, 2025", de: "Altstadt Monschau, 2025" } },
         { path: "Germany/nrw/koln/Aachen/monschau/rotes_haus/001.jpg", title: { ru: "Красный дом, 2026", uk: "Червоний будинок, 2026", de: "Rotes Haus, 2026" } },
-      ],
-      burg_monschau: [
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/001.jpg", title: { ru: "Замок Моншау, 2026", uk: "Замок Моншау, 2026", de: "Burg Monschau, 2026" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/002.jpg", title: { ru: "Замок Моншау, 2025", uk: "Замок Моншау, 2025", de: "Burg Monschau, 2025" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/003.jpg", title: { ru: "Замок Моншау, 2025", uk: "Замок Моншау, 2025", de: "Burg Monschau, 2025" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/0031.jpg", title: { ru: "Замок Моншау, 2026", uk: "Замок Моншау, 2026", de: "Burg Monschau, 2026" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/004.jpg", title: { ru: "Замок Моншау, 2025", uk: "Замок Моншау, 2025", de: "Burg Monschau, 2025" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/005.jpg", title: { ru: "Замок Моншау, 2025", uk: "Замок Моншау, 2025", de: "Burg Monschau, 2025" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/006.jpg", title: { ru: "Замок Моншау, 2025", uk: "Замок Моншау, 2025", de: "Burg Monschau, 2025" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/007.jpg", title: { ru: "Вид со смотровой площадки замка Моншау, 2025", uk: "Вид з оглядового майданчика замку Моншау, 2025", de: "Aussicht von der Aussichtsplattform der Burg Monschau, 2025" } },
-        { path: "Germany/nrw/koln/Aachen/monschau/burg/008.jpg", title: { ru: "Вид со смотровой площадки замка Моншау, 2025", uk: "Вид з оглядового майданчика замку Моншау, 2025", de: "Aussicht von der Aussichtsplattform der Burg Monschau, 2025" } },
       ],
       rotes_haus_monschau: [
         { path: "Germany/nrw/koln/Aachen/monschau/rotes_haus/001.jpg", title: { ru: "Красный дом, 2026", uk: "Червоний будинок, 2026", de: "Rotes Haus, 2026" } },

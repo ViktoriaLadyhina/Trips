@@ -233,7 +233,13 @@ const Map = () => {
                         <li><Link to="/germany/nrw/city/koln_city/attractions/sport_olympia_museum_koln">{t.attractions.sport_olympia_museum_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/photographische_sammlung_sk_stiftung_kultur_koln">{t.attractions.photographische_sammlung_sk_stiftung_kultur_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/koln_seilbahn">{t.attractions.koln_seilbahn[lang]}</Link></li>
-                        <li><Link to="/germany/nrw/city/koln_city/attractions/koln_bridges">{t.attractions.koln_bridges[lang]}</Link></li>
+                        <li><Link to="/germany/nrw/city/koln_city/attractions/koln_bridges">{t.attractions.koln_bridges[lang]}</Link>
+                          <ul>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/leverkusener_brucke_koln">{t.attractions.leverkusener_brucke_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/mulheimer_brucke_koln">{t.attractions.mulheimer_brucke_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/hohenzollernbrucke_koln">{t.attractions.hohenzollernbrucke_koln[lang]}</Link></li>
+                          </ul>                        
+                        </li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/skulpturenpark_koln">{t.attractions.skulpturenpark_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/zoo_koln">{t.attractions.zoo_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/forstbotanischer_garten">{t.attractions.forstbotanischer_garten[lang]}</Link></li>
@@ -344,6 +350,7 @@ const Map = () => {
                                   <li><Link to="/germany/nrw/detmold/detmold_city/attractions/castle_detmold">{t.attractions.castle_detmold[lang]}</Link></li>
                                 </ul>
                               </li>
+                              <li><Link to="/germany/nrw/detmold/detmold_city/attractions/hermannsdenkmal_detmold">{t.attractions.hermannsdenkmal_detmold[lang]}</Link></li>
                             </ul>
                           </li>
                           <li><Link to="/germany/nrw/detmold/horn_bad_meinberg">{t.cities.horn_bad_meinberg[lang]}</Link>

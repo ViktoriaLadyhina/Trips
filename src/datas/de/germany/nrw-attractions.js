@@ -117,59 +117,57 @@ const datas = [
             ogImage: "https://our-travels.info/foto/Germany/nrw/koln/koln-city/photographische_sammlung_sk_stiftung_kultur/001.jpg"
         }
     },
-    {
-        id: "koln_bridges",
-        name: "Kölner Rheinbrücken",
-        type: ["technical_structure"], rating: "popular",
-        path: "koln_bridges",
-        countryPath: "germany", regionPath: "nrw", districtPath: "city", cityPath: "koln_city",
-        fotoCard: "Germany/nrw/koln/koln-city/koln_bridges/001.jpg",
-        location: "Köln, Deutschland",
-        construction_period: "Verschiedene Bauphasen, 20.–21. Jahrhundert",
-        founder: "Stadt Köln und die bundesweiten Verkehrsdienste",
-        short_description: "Im Stadtgebiet Köln überqueren etwa zehn Brücken den Rhein. Jede von ihnen besitzt eine eigene Geschichte, Architektur und funktionale Bedeutung. Einige dieser Brücken gelten als Wahrzeichen der Stadt, sichern Verkehrsströme, bieten Fußwege und eröffnen panoramische Ausblicke auf den Kölner Dom und die Rheinufer.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { "bold": "Allgemeine Informationen:", "text": "In Köln befinden sich etwa zehn Rheinbrücken. Sie bilden ein wichtiges Verkehrssystem der Stadt und verbinden Wohngebiete, Industrieareale, die Altstadt und zentrale kulturelle Objekte. Die Brücken prägen das Stadtbild Kölns und sind ein bedeutender Teil seiner urbanen Struktur." },
-                { "text": "Einige von ihnen sind zu eigenen Sehenswürdigkeiten geworden – die bekannteste darunter ist die Hohenzollernbrücke, geschmückt mit Hunderttausenden von Liebesschlössern und mit einem der ikonischsten Ausblicke auf den Kölner Dom." },
-                { "bold": "Nachfolgend sind zehn Brücken aufgeführt:" }
-            ]
-        },
-        sub_objects: {
-            title: "Kölner Brücken",
-            items: [
-                { "bold": "1. Leverkusener Brücke:", "text": "Die nördlichste Brücke Kölns, Teil der Autobahn A1. Sie wurde in den 1960er Jahren gebaut und dient als zentrale Strecke zwischen dem Ruhrgebiet und der Kölner Region. Aufgrund der Belastung mehrfach saniert. <br><b>Interessante Tatsache:</b> Wegen des enormen LKW-Aufkommens musste die Brücke mehrfach komplett für Sanierungsarbeiten gesperrt werden, was regelmäßig Gegenstand regionaler Nachrichten war." },
-                { "bold": "2. Rheinbrücke Merkenich:", "text": "Verbindet die Stadtteile Merkenich und Flittard und bedient die nördlichen Industriegebiete. Erbaut in den 1970er Jahren. Die Konstruktion ist speziell auf das industrielle Umfeld ausgelegt. <br><b>Interessante Tatsache:</b> Diese Brücke wurde mit besonders strengen Umweltauflagen geplant – wegen der Nähe großer Chemiewerke." },
-                { "bold": "3. Niehler Hafenbrücke:", "text": "Eine Arbeitsbrücke und die Haupteinfahrt zum Hafen Niehler Hafen. Wird überwiegend vom Güterverkehr genutzt. <br><b>Interessante Tatsache:</b> Der Hafen gehört zu den modernsten Binnenhäfen Deutschlands, und diese Brücke ist für seine Logistik von entscheidender Bedeutung." },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/004.jpg", bold: "4. Mülheimer Brücke:", "text": "Eine große Hängebrücke, die Mülheim und Riehl verbindet. Eröffnet im Jahr 1929, nach dem Krieg wiederaufgebaut. Sie führt sowohl Autos als auch Straßenbahnen.<br><b>Interessante Tatsache:</b> Von 2014 bis 2024 wurde die Brücke einer der umfangreichsten Sanierungen in der Stadtgeschichte unterzogen." },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/009.jpg", bold: "5. Zoobrücke:", "text": "Eine breite Autobrücke und Teil des Kölner Rings (Innerer Ring). Eröffnet in den 1960er Jahren, mit charakteristischer bogenförmiger Struktur.<br><b>Interessante Tatsache:</b> Ganz in der Nähe befindet sich die einzige Seilbahn Deutschlands, die einen großen Fluss überquert – die Kölner Seilbahn." },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/001.jpg", "bold": "6. Hohenzollernbrücke:", "text": "Eine Eisenbahn- und Fußgängerbrücke – eines der Wahrzeichen Kölns. Täglich passieren bis zu 1200 Züge, was sie zu einer der meistbefahrenen Brücken Europas macht." },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/005.jpg", "bold": "Interessante Tatsache:", "text": "Dies ist die berühmte „Liebesbrücke“: Paare aus verschiedenen Ländern befestigen Liebesschlösser am Geländer und werfen die Schlüssel in den Rhein. Ihre Anzahl geht in die Hunderttausende, das Gewicht in mehrere Tonnen. <br>Von der Brücke bietet sich der beste Blick auf den Kölner Dom, besonders abends, wenn die Beleuchtung eingeschaltet wird. " },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/006.jpg", "bold": "7. Deutzer Brücke:", "text": "Verbindet die Kölner Innenstadt mit dem Stadtteil Deutz, wo sich die KölnMesse und die Lanxess Arena befinden. Eine der Hauptbrücken der Stadt.<br><b>Interessante Tatsache:</b> In der Nähe finden große städtische Veranstaltungen statt, darunter Marathonläufe und Teile der Karnevalsroute." },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/008.jpg", "bold": "8. Südbrücke:", "text": "Eine Eisenbahnbrücke aus dem frühen 20. Jahrhundert, die Güter- und Personenzüge führt. Sie hat einen ausgeprägt industriellen Architekturstil. <br><b>Interessante Tatsache:</b> Ein beliebter Ort für Fotografen: Von hier hat man einen seltenen Blick auf den Süden der Altstadt." },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/003.jpg", bold: "9. Severinsbrücke", text: " " },
-                { img: "Germany/nrw/koln/koln-city/koln_bridges/002.jpeg", bold: "10. Rodenkirchener Brücke", text: " " },
-            ]
-        },
-        interestingFacts: {
-            "title": "Interessante Fakten",
-            "items": [
-                { "text": "Die Hohenzollernbrücke ist mit Hunderttausenden Liebesschlössern geschmückt und gilt als einer der romantischsten Orte der Stadt." },
-                { "text": "Von der Hohenzollernbrücke eröffnet sich ein ikonisches Panorama des Kölner Doms – eines der meistfotografierten Motive Deutschlands." },
-                { "text": "Neben der Zoobrücke befindet sich die einzige deutsche Seilbahn, die den Rhein überquert." },
-                { "text": "Die Kölner Brücken sind ein fester Bestandteil vieler Rheintouren, darunter „Unter den sieben Brücken“." }
-            ]
-        },
-        meta: {
-            "title": "Kölner Rheinbrücken",
-            "description": "Beschreibung der acht Kölner Brücken: Geschichte, Besonderheiten, interessante Fakten, inklusive der Liebesbrücke Hohenzollernbrücke.",
-            "ogTitle": "Kölner Rheinbrücken",
-            "ogDescription": "Vollständige Beschreibung aller acht Kölner Rheinbrücken mit Fakten, Geschichte und Architektur.",
-            keywords: "Brücken Köln über den Rhein, Köln, Sehenswürdigkeit, Brücken, Architektur, Verkehr, Rhein, Ingenieurbau, historische Brücken, Tourismus Deutschland, Führungen, Fotos, städtische Infrastruktur",
-            "ogImage": "https://our-travels.info/foto/Germany/nrw/koln/koln-city/koln_bridges/001.jpg"
-        }
-    },
+    // {
+    //     id: "koln_bridges",
+    //     name: "Kölner Rheinbrücken",
+    //     type: ["technical_structure"], rating: "popular",
+    //     path: "koln_bridges",
+    //     countryPath: "germany", regionPath: "nrw", districtPath: "city", cityPath: "koln_city",
+    //     fotoCard: "Germany/nrw/koln/koln-city/koln_bridges/001.jpg",
+    //     location: "Köln, Deutschland",
+    //     construction_period: "Verschiedene Bauphasen, 20.–21. Jahrhundert",
+    //     founder: "Stadt Köln und die bundesweiten Verkehrsdienste",
+    //     short_description: "Im Stadtgebiet Köln überqueren etwa zehn Brücken den Rhein. Jede von ihnen besitzt eine eigene Geschichte, Architektur und funktionale Bedeutung. Einige dieser Brücken gelten als Wahrzeichen der Stadt, sichern Verkehrsströme, bieten Fußwege und eröffnen panoramische Ausblicke auf den Kölner Dom und die Rheinufer.",
+    //     full_description: {
+    //         title: "Beschreibung und Geschichte",
+    //         items: [
+    //             { "bold": "Allgemeine Informationen:", "text": "In Köln befinden sich etwa zehn Rheinbrücken. Sie bilden ein wichtiges Verkehrssystem der Stadt und verbinden Wohngebiete, Industrieareale, die Altstadt und zentrale kulturelle Objekte. Die Brücken prägen das Stadtbild Kölns und sind ein bedeutender Teil seiner urbanen Struktur." },
+    //             { "text": "Einige von ihnen sind zu eigenen Sehenswürdigkeiten geworden – die bekannteste darunter ist die Hohenzollernbrücke, geschmückt mit Hunderttausenden von Liebesschlössern und mit einem der ikonischsten Ausblicke auf den Kölner Dom." },
+    //             { "bold": "Nachfolgend sind zehn Brücken aufgeführt:" }
+    //         ]
+    //     },
+    //     sub_objects: {
+    //         title: "Kölner Brücken",
+    //         items: [
+    //             { "bold": "1. Leverkusener Brücke:", "text": "Die nördlichste Brücke Kölns, Teil der Autobahn A1. Sie wurde in den 1960er Jahren gebaut und dient als zentrale Strecke zwischen dem Ruhrgebiet und der Kölner Region. Aufgrund der Belastung mehrfach saniert. <br><b>Interessante Tatsache:</b> Wegen des enormen LKW-Aufkommens musste die Brücke mehrfach komplett für Sanierungsarbeiten gesperrt werden, was regelmäßig Gegenstand regionaler Nachrichten war." },
+    //             { "bold": "2. Rheinbrücke Merkenich:", "text": "Verbindet die Stadtteile Merkenich und Flittard und bedient die nördlichen Industriegebiete. Erbaut in den 1970er Jahren. Die Konstruktion ist speziell auf das industrielle Umfeld ausgelegt. <br><b>Interessante Tatsache:</b> Diese Brücke wurde mit besonders strengen Umweltauflagen geplant – wegen der Nähe großer Chemiewerke." },
+    //             { "bold": "3. Niehler Hafenbrücke:", "text": "Eine Arbeitsbrücke und die Haupteinfahrt zum Hafen Niehler Hafen. Wird überwiegend vom Güterverkehr genutzt. <br><b>Interessante Tatsache:</b> Der Hafen gehört zu den modernsten Binnenhäfen Deutschlands, und diese Brücke ist für seine Logistik von entscheidender Bedeutung." },
+    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/004.jpg", bold: "4. Mülheimer Brücke:", "text": "Eine große Hängebrücke, die Mülheim und Riehl verbindet. Eröffnet im Jahr 1929, nach dem Krieg wiederaufgebaut. Sie führt sowohl Autos als auch Straßenbahnen.<br><b>Interessante Tatsache:</b> Von 2014 bis 2024 wurde die Brücke einer der umfangreichsten Sanierungen in der Stadtgeschichte unterzogen." },
+    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/009.jpg", bold: "5. Zoobrücke:", "text": "Eine breite Autobrücke und Teil des Kölner Rings (Innerer Ring). Eröffnet in den 1960er Jahren, mit charakteristischer bogenförmiger Struktur.<br><b>Interessante Tatsache:</b> Ganz in der Nähe befindet sich die einzige Seilbahn Deutschlands, die einen großen Fluss überquert – die Kölner Seilbahn." },
+    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/006.jpg", "bold": "7. Deutzer Brücke:", "text": "Verbindet die Kölner Innenstadt mit dem Stadtteil Deutz, wo sich die KölnMesse und die Lanxess Arena befinden. Eine der Hauptbrücken der Stadt.<br><b>Interessante Tatsache:</b> In der Nähe finden große städtische Veranstaltungen statt, darunter Marathonläufe und Teile der Karnevalsroute." },
+    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/008.jpg", "bold": "8. Südbrücke:", "text": "Eine Eisenbahnbrücke aus dem frühen 20. Jahrhundert, die Güter- und Personenzüge führt. Sie hat einen ausgeprägt industriellen Architekturstil. <br><b>Interessante Tatsache:</b> Ein beliebter Ort für Fotografen: Von hier hat man einen seltenen Blick auf den Süden der Altstadt." },
+    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/003.jpg", bold: "9. Severinsbrücke", text: " " },
+    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/002.jpeg", bold: "10. Rodenkirchener Brücke", text: " " },
+    //         ]
+    //     },
+    //     interestingFacts: {
+    //         "title": "Interessante Fakten",
+    //         "items": [
+    //             { "text": "Die Hohenzollernbrücke ist mit Hunderttausenden Liebesschlössern geschmückt und gilt als einer der romantischsten Orte der Stadt." },
+    //             { "text": "Von der Hohenzollernbrücke eröffnet sich ein ikonisches Panorama des Kölner Doms – eines der meistfotografierten Motive Deutschlands." },
+    //             { "text": "Neben der Zoobrücke befindet sich die einzige deutsche Seilbahn, die den Rhein überquert." },
+    //             { "text": "Die Kölner Brücken sind ein fester Bestandteil vieler Rheintouren, darunter „Unter den sieben Brücken“." }
+    //         ]
+    //     },
+    //     meta: {
+    //         "title": "Kölner Rheinbrücken",
+    //         "description": "Beschreibung der acht Kölner Brücken: Geschichte, Besonderheiten, interessante Fakten, inklusive der Liebesbrücke Hohenzollernbrücke.",
+    //         "ogTitle": "Kölner Rheinbrücken",
+    //         "ogDescription": "Vollständige Beschreibung aller acht Kölner Rheinbrücken mit Fakten, Geschichte und Architektur.",
+    //         keywords: "Brücken Köln über den Rhein, Köln, Sehenswürdigkeit, Brücken, Architektur, Verkehr, Rhein, Ingenieurbau, historische Brücken, Tourismus Deutschland, Führungen, Fotos, städtische Infrastruktur",
+    //         "ogImage": "https://our-travels.info/foto/Germany/nrw/koln/koln-city/koln_bridges/001.jpg"
+    //     }
+    // },
     {
         id: "old_towers_koln",
         name: "Alte Türme und Befestigungen der Altstadt Kölns",
@@ -818,54 +816,6 @@ const datas = [
             ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Aachen/monschau/rotes_haus/001.jpg"
         }
     },
-    {
-        id: "burg_monschau",
-        name: "Burg Monschau",
-        type: ["palace_or_castle"], rating: "local",
-        path: "burg_monschau",
-        countryPath: "germany", regionPath: "nrw", districtPath: "koln", cityPath: "monschau",
-        fotoCard: "Germany/nrw/koln/Aachen/monschau/burg/001.jpg",
-        location: "Monschau, Deutschland",
-        short_description: "Die Burg Monschau ist eine mittelalterliche Burg auf einem Hügel in Monschau (Nordrhein‑Westfalen, Deutschland). Teilweise ruinös mit erhaltenen Türmen und Mauern ist sie eine historische und kulturelle Sehenswürdigkeit mit Panoramablick auf die Altstadt.",
-        status: "partial", note: "erhalten sind einzelne Elemente der mittelalterlichen Burg Monschau, einschließlich Teile der Wehrmauern und Turmstrukturen, ein großer Teil der Anlage wurde umgebaut und wird heute unter anderem als Unterkunft (Hostel) genutzt.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { bold: "Die Burg Monschau", text: "ist eine mittelalterliche Burg auf einem Hügel über der Stadt Monschau, mit erhaltenen Türmen und Mauern. Sie ist teilweise ruinös, bleibt jedoch ein Zentrum des kulturellen Lebens: Hier befindet sich eine Jugendherberge, und im Sommer finden Konzerte und Festivals statt. Die Burg Monschau ist nicht nur ein historisches Denkmal, sondern auch ein Ort, an dem man die Atmosphäre einer mittelalterlichen Stadt spüren, die erhaltenen Befestigungsanlagen sehen und die Aussicht auf den Eifelraum genießen kann." },
-                { bold: "Geschichte. " },
-                { text: "Die Burg Monschau wurde im frühen 13. Jahrhundert auf einem Hügel über der Stadt Monschau erbaut, um Handelswege zu kontrollieren und die Sicherheit der Eifelregion zu gewährleisten. Sie diente als Residenz lokaler Herrscher und verband Wohnräume mit Befestigungsanlagen, einschließlich Türmen und Stadtmauern." },
-                { text: "Im 14. Jahrhundert wurde die Burg erweitert: Es wurden neue Befestigungen, Mauern und Türme errichtet, was sie zu einer mächtigen Verteidigungsanlage machte. Die Burg spielte eine Schlüsselrolle beim Schutz des Gebiets und der Kontrolle wichtiger Handelsrouten." },
-                { text: "Im Jahr 1543 belagerten und eroberten die Truppen des Kaisers Karl V. die Burg und zerstörten einen Teil der Befestigungen. Danach verlor die Burg allmählich ihre strategische Bedeutung, wurde aber weiterhin von lokalen Herrschern genutzt." },
-                { text: "Ende des 18. Jahrhunderts, während der französischen Herrschaft, wurde die Burg verstaatlicht und viele Gebäude begannen zu verfallen. Im 19. Jahrhundert wurden Dächer und Innenbauten teilweise abgetragen, um Steuern zu vermeiden, was den Verfall beschleunigte." },
-                { text: "Nach dem Ersten Weltkrieg wurde im westlichen Flügel der Burg eine Jugendherberge (Jugendherberge) eröffnet, die bis heute in Betrieb ist und dazu beigetragen hat, dass Teile der Räumlichkeiten erhalten geblieben sind und heute von Touristen genutzt werden. Im 20. Jahrhundert wurden außerdem Maßnahmen zur Konservierung der Ruinen durchgeführt, was den Erhalt der Burg als historisches Denkmal und kulturellen Raum mit Panoramablick auf die Altstadt ermöglichte." }
-            ]
-        },
-        tickets_and_entry: {
-            title: "Praktische Informationen",
-            items: [
-                { bold: "Adresse: ", text: "Auf dem Schloß 4, 52156 Monschau, Deutschland. " },
-                { bold: "Zugang: ", text: "Der Innenhof ist ganzjährig für Besuche geöffnet. Der Zugang zum Gebäude ist aufgrund des Betriebs der Jugendherberge eingeschränkt; Innenräume sind nur für Übernachtungsgäste zugänglich." }
-            ]
-        },
-        interestingFacts: {
-            title: "Interessante Fakten",
-            items: [
-                { text: "Die Burg wurde 1971 vom Künstler Christo im Rahmen eines Kunstprojekts verhüllt." },
-                { text: "Rund um die Burg führen Wanderwege, von denen aus sich malerische Ausblicke auf die Altstadt Monschau und die umliegenden Täler bieten." },
-                { text: "Die Burg bleibt ein aktiver kultureller Raum: Im Innenhof finden im Sommer Konzerte und Festivals statt, darunter auch Teile des Monschau Festivals." }
-            ]
-        },
-        construction_period: "Anfang des 13. Jahrhunderts (um 1217).",
-        coord: { lat: 50.55323, lng: 6.23973 },
-        meta: {
-            title: "Burg Monschau – Geschichte, Besuch, Führungen",
-            description: "Die mittelalterliche Burg Monschau (Burg Monschau) auf einem Hügel über Monschau in Deutschland. Geschichte seit dem 13. Jahrhundert, Panoramablicke, Jugendherberge und kulturelle Veranstaltungen im Herzen der Eifel.",
-            ogTitle: "Burg Monschau – Mittelalterliche Burg über Monschau",
-            ogDescription: "Entdecken Sie die Burg Monschau: eine mittelalterliche Festung mit malerischen Ausblicken auf die Stadt, sommerlichen Kulturveranstaltungen und der einzigartigen Atmosphäre der historischen Eifel.",
-            keywords: "Burg Monschau, Monschau, Sehenswürdigkeit, Festung, mittelalterliche Burg, historische Architektur, Führungen, Tourismus Deutschland, Kultur, Altstadt Monschau, Fotos, historische Gebäude",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Aachen/monschau/burg/001.jpg"
-        }
-    },
 
     // Rhein-Erft-Kreis
 
@@ -1029,156 +979,6 @@ const datas = [
             ogDescription: "Entdecken Sie die historische Wasserburg Burg Bachem und den See mit Spazierwegen in Frechen.",
             keywords: "Wasserburg Bachem, Frechen, Sehenswürdigkeit, Wasserburg, Schloss, historische Architektur, Wassergraben, mittelalterliches Bauwerk, Gutshof, Tourismus Deutschland, Führungen, historische Gebäude, Fotos",
             ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_3.jpg"
-        }
-    },
-    {
-        id: "johann_schmitz_platz_frechen",
-        name: "Johann-Schmitz-Platz («Rathausplatz»)",
-        type: ['square'], rating: "local",
-        path: "johann_schmitz_platz_frechen",
-        countryPath: "germany", regionPath: "nrw", districtPath: "koln", cityPath: "frechen",
-        fotoCard: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/001.jpg",
-        location: "Frechen, Deutschland",
-        address: [{ bold: "Adresse:", text: " Johann-Schmitz-Platz, 50226 Frechen, Deutschland" }],
-        subObjects: ["altes_rathaus_frechen", "rathausbrunnen_frechen", "klüttenbrunnen_frechen"],
-        short_description_subObjects: {
-            text: "Auf dem Johann-Schmitz-Platz befinden sich folgende Sehenswürdigkeiten:",
-            items: [
-                { bold: "Altes Rathaus Frechen", text: "– historisches Rathausgebäude mit traditioneller Architektur, ein Wahrzeichen der Stadt Frechen." },
-                { bold: "Brunnen vor dem Rathaus", text: "– dekorativer Brunnen, der dem Platz eine malerische Atmosphäre verleiht." },
-                { bold: "Kluttenbrunnen", text: "– bekannter Brunnen mit historischem Wert, ein beliebter Ort für Spaziergänge und Fotos." },
-            ]
-        },
-        tickets_and_entry: {
-            title: "Zugang",
-            items: [
-                { bold: "Zugang:", text: " der Platz ist für alle Besucher frei zugänglich: Hier kann man spazieren gehen, auf Bänken sitzen, das Stadtleben beobachten, Märkte besuchen oder den Platz als Ausgangspunkt zu anderen Sehenswürdigkeiten nutzen – zum Beispiel zum Alten Rathaus und zu anderen historischen Gebäuden des Zentrums. Seine zentrale Lage macht ihn zu einem logischen Startpunkt für einen Rundgang durch Frechen." },
-            ]
-        },
-        short_description: "Der Johann-Schmitz-Platz ist der zentrale Stadtplatz von Frechen, ein Ort für Märkte, städtische Veranstaltungen und Ausgangspunkt, um das Alte Rathaus zu entdecken.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { bold: "Beschreibung", text: "Der Johann-Schmitz-Platz (auch Rathausplatz genannt) ist der zentrale Stadtplatz von Frechen. Hier konzentrieren sich wichtige Verwaltungsgebäude und öffentliche Räume. Der Platz ist eines der Haupttreffpunkte für Einheimische und Besucher: Er ist offen, fußgängerfreundlich und wird häufig für Spaziergänge, Treffen und städtische Veranstaltungen genutzt." },
-                { text: "Der Rathausplatz ist von einer Reihe historischer Gebäude umgeben, darunter Wohnhäuser mit Elementen der Frechener Keramik und dekorativer Architektur des frühen 20. Jahrhunderts, die Teil einer geschützten Zone des historischen Zentrums sind. Diese Gebäude und die Fassaden rund um den Platz schaffen eine einzigartige städtische Atmosphäre, in der Vergangenheit und Gegenwart harmonisch verschmelzen." },
-                { bold: "Geschichte", text: "Der Platz ist nach Johann Schmitz benannt, dem Bürgermeister von Frechen; sein Name trägt das moderne Zentrum. Rund um den Platz konzentrieren sich historische Gebäude, Wohnhäuser und Verwaltungsbauten, die zusammen eine geschützte Zone bilden. Dieses Gebiet wurde als Denkmal anerkannt, um die historische Stadtstruktur und das architektonische Erscheinungsbild zu erhalten; seine Architektur spiegelt sowohl die moderne als auch die historische Gestalt Frechens wider." },
-                { text: "In den 1970er Jahren wurde der Platz im Rahmen der Stadtzentrumsgestaltung modernisiert, wobei ein Teil der Bäume erhalten und Elemente der Skulptur und städtischen Umgebung hinzugefügt wurden." },
-                { bold: "Funktionen und Leben auf dem Platz", text: "Der Johann-Schmitz-Platz ist nicht nur eine architektonische Dominante, sondern auch ein lebendiger Raum für öffentliche Aktivitäten. Hier finden regelmäßig statt:" },
-                { text: "&nbsp;&nbsp;&nbsp; • Wochenmarkt (Wochenmarkt) mit lokalen Produkten, Bauernprodukten und saisonalen Angeboten, wo man die regionale Kultur kennenlernen und frische Produkte probieren kann." },
-                { text: "&nbsp;&nbsp;&nbsp; • städtische Veranstaltungen wie Festivals, kulturelle Aktionen, Kindertage und Thementage (z. B. während der Kulturwoche oder Weltkindertag)." },
-                { text: "&nbsp;&nbsp;&nbsp; • spezielle saisonale Ereignisse — von Weihnachts- und Vorweihnachtsmärkten bis hin zu Stoff- und Handwerksmärkten, bei denen lokale Handwerker und Händler beteiligt sind." },
-                { text: "Der Platz dient auch als wichtiger Treffpunkt für Einheimische und Besucher, besonders freitags während des Marktes, wenn der Platz belebt ist und sich in einen Ort für Kommunikation, Handel und Erfahrungsaustausch verwandelt." },
-            ]
-        },
-        construction_period: " Ende 19. – Anfang 20. Jahrhundert",
-        coord: { lat: 50.909176769839256, lng: 6.808603230541844 },
-        meta: {
-            title: "Johann-Schmitz-Platz in Frechen – zentraler Platz und Rathaus",
-            description: "Der Johann-Schmitz-Platz ist der zentrale Stadtplatz von Frechen mit Märkten, Veranstaltungen und historischem Rathaus.",
-            ogTitle: "Johann-Schmitz-Platz – Frechen, Deutschland",
-            ogDescription: "Entdecken Sie den zentralen Platz von Frechen – Johann-Schmitz-Platz mit historischem Rathaus, Märkten und städtischer Atmosphäre.",
-            keywords: "Johann-Schmitz-Platz, Rathausplatz, Frechen, Sehenswürdigkeit, Stadtplatz, Stadtzentrum, Rathaus, Architektur, öffentlicher Raum, Führungen, Tourismus Deutschland, Fotos, Stadtleben",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/001.jpg"
-        }
-    },
-    {
-        id: "altes_rathaus_frechen",
-        name: "Altes Rathaus Frechen",
-        type: ['historical_building'], rating: "local",
-        path: "altes_rathaus_frechen",
-        countryPath: "germany", regionPath: "nrw", districtPath: "koln", cityPath: "frechen",
-        hiddenFromList: true, showMore: true,
-        fotoCard: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/008.jpg",
-        location: "Frechen, Deutschland",
-        address: [{ bold: "Adresse:", text: " Johann-Schmitz-Platz, 50226 Frechen, Deutschland" }],
-        tickets_and_entry: {
-            title: "Zugang",
-            items: [
-                { bold: "Eingang und Zugang:", text: "der Zugang zum Gebäude ist nicht immer für freie Besichtigungen geöffnet – ein Zugang ist während spezieller Veranstaltungen oder Führungen möglich. <br>Der Rathausturm ist für Touristen geöffnet, von dem aus man einen Blick auf das historische Zentrum von Frechen hat." },
-            ]
-        },
-        short_description: "Das Alte Rathaus Frechen – ein historisches Verwaltungsgebäude am Johann-Schmitz-Platz, architektonisches Zentrum des Stadtzentrums und ein beliebter touristischer Ort.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { text: "Das Alte Rathaus – ein historisches Gebäude des Rathauses auf dem Johann-Schmitz-Platz im Zentrum von Frechen. Das Gebäude fällt durch seine Fassade im neobarocken Stil mit dekorativer Steinverkleidung, Giebel und kleinem Turm auf. Heute ist für Touristen hauptsächlich der Rathausturm zugänglich, der als Symbol des historischen Stadtzentrums dient." },
-                { text: "Das Rathaus wurde in den Jahren 1907-1909 nach einem Entwurf des Architekten Carl Moritz (Carl Moritz) erbaut. Davor wurden die kommunalen Aufgaben in alten Gebäuden bei der Kirche St. Audomar wahrgenommen, was unpraktisch geworden war. Das neue Gebäude ermöglichte die Zentralisierung der Verwaltung und die Schaffung eines repräsentativen Verwaltungsgebäudes." },
-                { text: "Das Gebäude spiegelt nicht nur die architektonischen Tendenzen des frühen 20. Jahrhunderts wider – es symbolisiert auch das selbstbewusste Wachstum und die Bedeutung von Frechen in der Vorkriegszeit. Der Initiator des Projekts war der hoch angesehene Architekt Carl Moritz, der das Rathaus so entwarf, dass es den wachsenden administrativen Anforderungen gewachsen ist und ein repräsentatives Zentrum der Stadtverwaltung darstellt." },
-                { text: "Während des Baus gab es Debatten über die Kosten und Zweckmäßigkeit des Projekts, aber das Bevölkerungswachstum und die Bedeutung der Stadt für die Region überzeugten die Behörden, das Bauwerk zu vollenden." },
-                { text: "Bei der inneren Planung umfasste das Rathaus nicht nur offizielle Räume und einen Sitzungssaal, sondern auch Dienstzimmer, und im Keller befanden sich zeitweilige Arrestzellen." },
-                { text: "Ende der 1970er Jahre wurde ein neuer Verwaltungstrakt an das historische Gebäude angebaut, der durch einen Übergang mit dem alten Gebäude verbunden ist, wodurch das Rathaus weiterhin den städtischen Anforderungen dient." },
-                { text: "Neben dem Eingang befinden sich Gedenktafeln, die wichtigen historischen Ereignissen und Persönlichkeiten von Frechen gewidmet sind, was die kulturelle Bedeutung des Gebäudes unterstreicht." },
-            ]
-        },
-        construction_period: "1907-1909 Jahre",
-        architects: "Carl Moritz (Carl Moritz, 1863-1944) – Architekt, der das Rathaus entwarf. Er ist bekannt für seine Projekte öffentlicher Gebäude in der Rheinregion, die Funktionalität und dekorativen Stil vereinten.",
-        interestingFacts: {
-            title: "Interessante Fakten",
-            items: [
-                { text: "Der Rathausturm ist ein wiedererkennbares Symbol von Frechen und ein beliebter Fotopunkt." },
-                { text: "Das Gebäude steht unter Denkmalschutz." },
-            ]
-        },
-        coord: { lat: 50.90884, lng: 6.80860 },
-        meta: {
-            title: "Altes Rathaus Frechen – historisches Gebäude und Turm auf dem Johann-Schmitz-Platz",
-            description: "Das Alte Rathaus Frechen – ein historisches Verwaltungsgebäude mit Turm auf dem Johann-Schmitz-Platz im Zentrum der Stadt, Nordrhein-Westfalen.",
-            ogTitle: "Altes Rathaus Frechen – Frechen, Deutschland",
-            ogDescription: "Entdecken Sie das Alte Rathaus Frechen mit seinem charakteristischen Turm und der neobarocken Architektur auf dem Johann-Schmitz-Platz.",
-            keywords: "Altes Rathaus Frechen, Frechen, Sehenswürdigkeit, Rathaus, historisches Gebäude, Stadtarchitektur, Stadtzentrum, Verwaltungsgebäude, Führungen, Tourismus Deutschland, Fotos, Stadtgeschichte",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/008.jpg"
-        }
-    },
-    {
-        id: "rathausbrunnen_frechen",
-        name: "Brunnen vor dem Rathaus",
-        type: ["monument_or_fountain"], rating: "local",
-        path: "rathausbrunnen_frechen",
-        countryPath: "germany", regionPath: "nrw", districtPath: "koln", cityPath: "frechen",
-        hiddenFromList: true,
-        fotoCard: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/005.jpg",
-        short_description: "Auf dem Platz vor dem alten Rathaus befindet sich ein dekorativer Bezirksbrunnen, der 1981 vom Keramikkünstler Wim Mühlendyck geschaffen wurde. Er ist mit keramischen Platten verkleidet, die Reliefdarstellungen von Szenen zeigen, die die Entwicklung des Handwerks und der Keramikindustrie in Frechen widerspiegeln – von traditionellen Handwerkern bis zur Fabrikproduktion, während die verschiedenen Maskarone (Gesichter) charakteristische Wasserstrahlen des Brunnens bilden.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { text: "Auf dem Platz vor dem alten Rathaus befindet sich ein dekorativer Bezirksbrunnen, der 1981 vom Keramikkünstler Wim Mühlendyck geschaffen wurde. Er ist mit keramischen Platten verkleidet, die Reliefdarstellungen von Szenen zeigen, die die Entwicklung des Handwerks und der Keramikindustrie in Frechen widerspiegeln – von traditionellen Handwerkern bis zur Fabrikproduktion, während die verschiedenen Maskarone (Gesichter) charakteristische Wasserstrahlen des Brunnens bilden." }
-            ]
-        },
-        sculptors: "Wim Mühlendyck",
-        coord: { lat: 50.90848, lng: 6.80879 },
-        meta: {
-            title: "Dekorativer Bezirksbrunnen – historisches Objekt vor dem alten Rathaus von Frechen",
-            description: "Auf dem Platz vor dem alten Rathaus befindet sich ein dekorativer Bezirksbrunnen, der 1981 vom Keramikkünstler Wim Mühlendyck geschaffen wurde. Er ist mit Keramikplatten mit Reliefszenen bedeckt, die die Entwicklung des Handwerks und der Keramikindustrie in Frechen zeigen – von traditionellen Handwerkern bis zur Fabrikproduktion, und verschiedene Maskarone (Gesichter) dienen als charakteristische Wasserstrahlen des Brunnens.",
-            ogTitle: "Dekorativer Bezirksbrunnen vor dem alten Rathaus von Frechen",
-            ogDescription: "Der Brunnen auf dem Platz vor dem alten Rathaus in Frechen, 1981 vom Keramikkünstler Wim Mühlendyck geschaffen, ist mit Keramikplatten mit Reliefszenen des Handwerks und der Keramikindustrie sowie Maskaronen mit Wasserstrahlen gestaltet.",
-            keywords: "Brunnen vor dem Rathaus, Frechen, Sehenswürdigkeit, Stadtplatz, Rathaus, Brunnen, Stadtzentrum, öffentlicher Raum, Spaziergänge, Architektur, Tourismus Deutschland, Fotos, Stadtbild",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/005.jpg"
-        }
-    },
-    {
-        id: "klüttenbrunnen_frechen",
-        name: "Klüttenbrunnen",
-        type: ["monument_or_fountain"], rating: "local",
-        path: "klüttenbrunnen_frechen",
-        countryPath: "germany", regionPath: "nrw", districtPath: "koln", cityPath: "frechen",
-        hiddenFromList: true,
-        fotoCard: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/004.jpg",
-        short_description: "In der Fußgängerzone wurde 1986 der skulpturale Brunnen Klüttenbrunnen vom deutschen Bildhauer Olaf Höhnen errichtet. Er befindet sich in der Nähe des Johann-Schmitz-Platz und spiegelt die industrielle und handwerkliche Geschichte Frechens wider, insbesondere den Abbau und die Verarbeitung von lokalem Ton. Der Brunnen ist als künstlerische Komposition mit Steinelementen und Wasserstrahlen gestaltet, fügt sich harmonisch in das Stadtbild ein und dient als visueller Orientierungspunkt für Besucher.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { text: "In der Fußgängerzone wurde 1986 der skulpturale Brunnen Klüttenbrunnen vom deutschen Bildhauer Olaf Höhnen errichtet. Er befindet sich in der Nähe des Johann-Schmitz-Platz und spiegelt die industrielle und handwerkliche Geschichte Frechens wider, insbesondere den Abbau und die Verarbeitung von lokalem Ton. Der Brunnen ist als künstlerische Komposition mit Steinelementen und Wasserstrahlen gestaltet, fügt sich harmonisch in das Stadtbild ein und dient als visueller Orientierungspunkt für Besucher." }
-            ]
-        },
-        sculptors: "Olaf Höhnen",
-        coord: { lat: 50.90960, lng: 6.80869 },
-        meta: {
-            title: "Klüttenbrunnen – historisches Skulpturenobjekt",
-            description: "In der Fußgängerzone wurde 1986 der Skulpturenbrunnen Klüttenbrunnen (Klüttenbrunnen) des deutschen Bildhauers Olaf Hönen errichtet. Er befindet sich in der Nähe des Johann-Schmitz-Platzes und spiegelt die industrielle und handwerkliche Geschichte Frechens wider, insbesondere den Abbau und die Verarbeitung des lokalen Tons. Der Brunnen ist als künstlerische Komposition mit Steinelementen und Wasserstrahlen gestaltet, harmoniert mit der städtischen Umgebung und dient als visueller Orientierungspunkt für Touristen.",
-            ogTitle: "Klüttenbrunnen in Frechen",
-            ogDescription: "Der Skulpturenbrunnen Klüttenbrunnen (Klüttenbrunnen) in der Fußgängerzone nahe dem Johann-Schmitz-Platz spiegelt die industrielle und handwerkliche Geschichte Frechens wider und ist als künstlerische Komposition mit Steinelementen und Wasserstrahlen gestaltet.",
-            keywords: "Kluttenbrunnen, Frechen, Sehenswürdigkeit, Brunnen, Stadtsymbol, Platz, Stadtzentrum, öffentlicher Raum, Spaziergänge, Architektur, Tourismus Deutschland, Fotos, Stadtbild",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Rhein-Erft-Kreis/frechen/johann_schmitz_platz_frechen/004.jpg"
         }
     },
     {

@@ -131,6 +131,8 @@ const datas =
     koeln_innenstadt_nord: { id: 716, parent: 76, ru: 'Центральный округ, район Альтштадт-Норд', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Nord', uk: 'Центральный округ, район Альтштадт-Норд' },
     koeln_innenstadt_sud: { id: 906, parent: 76, ru: 'Центральный округ, Южный старый город', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Nord', uk: 'Центральний округ, Південне старе місто' },
     koeln_innenstadt_neustadt_sud: { id: 1383, parent: 76, ru: 'Центральный округ, район Нойштадт-Зюд', de: 'Stadtbezirk Innenstadt, Stadtteil Neustadt-Süd', uk: 'Центральний округ, район Нойштадт-Зюд' },
+    koeln_chorweiler_merkenich: { id: 1396, parent: 76, ru: 'округ Хорвайлер, район Меркениx', de: 'Stadtbezirk Chorweiler, Stadtteil Merkenich', uk: 'округ Хорвайлер, район Меркениx' },
+    koeln_muelheim: { id: 1398, parent: 76, ru: 'округ Мюльхайм, район Мюльхайм', de: 'Stadtbezirk Mülheim, Stadtteil Mülheim', uk: 'округ Мюльхайм, район Мюльхайм' },
 
     velbert_langenberg: { id: 738, parent: 410, ru: 'район Лангенберг', de: 'Stadtteil Langenberg', uk: 'район Лангенберг' },
 
@@ -169,6 +171,7 @@ const datas =
 
     detmold_sud: { id: 1371, parent: 1335, ru: 'район Детмольд-Юг', de: 'Stadtbezirk Detmold-Süd', uk: 'район Детмольд-Південь' },
     detmold_nord: { id: 1372, parent: 1335, ru: 'район Детмольд-Север', de: 'Stadtbezirk Detmold-Nord', uk: 'район Детмольд-Північ' },
+    detmold_hiddesen: { id: 1389, parent: 1335, ru: 'Район Хиддесен', de: 'Ortsteil Hiddesen', uk: 'Район Гіддесен' },
     
     holzhausen_externsteine_horn_bad_meinberg: { id: 1386, parent: 1335, ru: 'район Хольцхаузен-Экстернштайне', de: 'Stadtteil Holzhausen-Externsteine', uk: 'район Гольцгаузен-Екстернштайне' },
 
@@ -237,7 +240,12 @@ const datas =
     schokoladenmuseum: { id: 1294, ru: 'Музей шоколада', de: 'Schokoladenmuseum', uk: 'Музей шоколаду' },
     miqua_koln: { id: 745, ru: 'Музей в археологическом квартале Кёльна – MiQua', de: 'Museum im archäologischen Viertel Köln – MiQua', uk: 'Музей в археологічному кварталі Кельна – MiQua' },
     wallraf_richartz_museum: { id: 736, ru: 'Музей Вальрафа-Рихарца', de: 'Wallraf-Richartz-Museum', uk: 'Музей Вальрафа-Ріхарцa' },
-    koln_bridges: { ru: 'Мосты Кёльна через Рейн', de: 'Kölner Rheinbrücken', uk: 'Мости Кельна через Рейн' },
+    koln_bridges: { id: 1395, ru: 'Мосты Кёльна через Рейн', de: 'Kölner Rheinbrücken', uk: 'Мости Кельна через Рейн' },
+    leverkusener_brucke_koln: { id: 1397, ru: 'Мост Леверкузенер', de: 'Leverkusener Brücke', uk: 'Міст Леверкузенер' },
+    mulheimer_brucke_koln: { id: 1399, ru: 'Мюльхаймский мост', de: 'Mülheimer Brücke', uk: 'Міст Мюльгайм' },
+    hohenzollernbrucke_koln: { id: 1400, ru: 'Мост Гогенцоллернов', de: 'Hohenzollernbrücke', uk: 'Міст Гогенцоллернів' },
+
+
     forstbotanischer_garten: { ru: 'Ботанический сад и лесопарк', de: 'Forstbotanischer Garten', uk: 'Ботанічний сад і лісопарк' },
     flora_garten_koln: { ru: 'Ботанический сад Флора', de: 'Botanischer Garten Flora', uk: 'Ботанічний сад Флора' },
     rheinpark_koln: { ru: 'Рейнский парк', de: 'Rheinpark', uk: 'Рейнський парк' },
@@ -331,6 +339,7 @@ const datas =
     // detmold
     altstadt_detmold: { id: 1370, ru: 'Исторический центр Детмольда', de: 'Historischer Stadtkern Detmold', uk: 'Історичний центр Детмольда' },
     castle_detmold: { id: 1373, ru: 'Княжеский резиденц-замок Детмольда', de: 'Fürstliches Residenzschloss Detmold', uk: 'Князівський резиденц-замок Детмольда' },
+    hermannsdenkmal_detmold: { id: 1390, ru: 'Памятник Герману', de: 'Hermannsdenkmal', uk: 'Пам’ятник Герману' },
 
     //Хорн-Бад-Майнберг
     externsteine_horn_bad_meinberg: { id: 1387, ru: 'Экстернштайне', de: 'Externsteine', uk: 'Екстернштайне' },
@@ -351,7 +360,7 @@ const datas =
     // Aachen Kreis
     // Monschau
     historic_center_monschau: { ru: 'Старый город Моншау', de: 'Altstadt Monschau', uk: 'Старе місто Моншау' },
-    burg_monschau: { ru: 'Замок Моншау', de: 'Burg Monschau', uk: 'Замок Моншау' },
+    burg_monschau: { id: 1401, ru: 'Замок Моншау', de: 'Burg Monschau', uk: 'Замок Моншау' },
     rotes_haus_monschau: { ru: 'Красный дом', de: 'Rotes Haus', uk: 'Червоний будинок' },
     senfmuehle_monschau: { id: 916, ru: 'Историческая горчичная мельница', de: 'Historische Senfmühle', uk: 'Історичний гірчичний млин' },
     glashuette_monschau: { id: 918, ru: 'Стеклодувная мастерская', de: 'Glashütte', uk: 'Склодувна майстерня' },
@@ -373,15 +382,15 @@ const datas =
     // Frechen
     burg_bachem_frechen: { ru: 'Крепость Бахем – историческая водяная крепость во Фрехене', de: 'Burg Bachem – historische Wasserburg in Frechen', uk: 'Фортеця Бахем – історична водяна фортеця у Фрехені' },
     keramion: { ru: 'Керамион – Центр современной и исторической керамики', de: 'KERAMION – Zentrum für moderne und historische Keramik', uk: 'Кераміон – Центр сучасної та історичної кераміки' },
-    johann_schmitz_platz_frechen: { ru: 'Площадь Йоханна Шмитца («площадь Ратуши»)', de: 'Johann-Schmitz-Platz in Frechen', uk: 'Площа Йоханна Шміця («площа Ратуші»)' },
-    altes_rathaus_frechen: { ru: 'Старая ратуша Фрехена', de: 'Altes Rathaus Frechen', uk: 'Стара ратуша Фрехена' },
-    rathausbrunnen_frechen: { ru: 'Фонтан перед ратушей', de: 'Brunnen vor dem Rathaus', uk: 'Фонтан перед ратушею' },
-    klüttenbrunnen_frechen: { ru: 'Фонтан Клюттенбрюннен', de: 'Klüttenbrunnen', uk: 'Фонтан Клюттенбрюннен' },
+    johann_schmitz_platz_frechen: { id: 1391, ru: 'Площадь Йоханна Шмитца («площадь Ратуши»)', de: 'Johann-Schmitz-Platz in Frechen', uk: 'Площа Йоханна Шміця («площа Ратуші»)' },
+    altes_rathaus_frechen: { id: 1392, ru: 'Старая ратуша Фрехена', de: 'Altes Rathaus Frechen', uk: 'Стара ратуша Фрехена' },
+    rathausbrunnen_frechen: { id: 1393, ru: 'Фонтан перед ратушей', de: 'Brunnen vor dem Rathaus', uk: 'Фонтан перед ратушею' },
+    klüttenbrunnen_frechen: { id: 1394, ru: 'Фонтан Клюттенбрюннен', de: 'Klüttenbrunnen', uk: 'Фонтан Клюттенбрюннен' },
     st_audomar_frechen: { id: 1388, ru: 'Церковь Святого Одомара', de: 'Kirche St. Audomar', uk: 'Церква Святого Одомара' },
     evangelischeKirche_frechen: { ru: 'Евангелическая церковь', de: 'Evangelische Kirche', uk: 'Євангелічна церква' },
 
-    // Rhein-Sieg-Kreis
-    // Königswinter
+    // Rhein-Sieg-Kreis 
+    // Königswinter 
     drachenfels: { ru: 'Гора Драхенфельс', de: 'Drachenfels', uk: 'Гора Драхенфельс' },
     drachenfelsbahn: { ru: 'Железная дорога Драхенфельс', de: 'Drachenfelsbahn', uk: 'Залізниця Драхенфельса' },
     schloss_drachenburg: { ru: 'Дворец Драхенбург', de: 'Schloss Drachenburg', uk: 'Палац Драхенбург' },

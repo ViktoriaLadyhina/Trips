@@ -190,12 +190,6 @@ const AttractionsList = () => {
         { label: `${attractionsTitle[lang]} – ${locationName}` }
     ].filter(Boolean);
 
-    console.log('SUBREGION DEBUG:', {
-        districtPath,
-        subRegionPath,
-        firstWithSubRegion: attractions.find(attr => attr.subRegionPath)
-    });
-
     return (
         <div className="attractions">
             <Helmet>
