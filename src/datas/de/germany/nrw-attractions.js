@@ -139,11 +139,8 @@ const datas = [
     //     sub_objects: {
     //         title: "Kölner Brücken",
     //         items: [
-    //             { "bold": "1. Leverkusener Brücke:", "text": "Die nördlichste Brücke Kölns, Teil der Autobahn A1. Sie wurde in den 1960er Jahren gebaut und dient als zentrale Strecke zwischen dem Ruhrgebiet und der Kölner Region. Aufgrund der Belastung mehrfach saniert. <br><b>Interessante Tatsache:</b> Wegen des enormen LKW-Aufkommens musste die Brücke mehrfach komplett für Sanierungsarbeiten gesperrt werden, was regelmäßig Gegenstand regionaler Nachrichten war." },
     //             { "bold": "2. Rheinbrücke Merkenich:", "text": "Verbindet die Stadtteile Merkenich und Flittard und bedient die nördlichen Industriegebiete. Erbaut in den 1970er Jahren. Die Konstruktion ist speziell auf das industrielle Umfeld ausgelegt. <br><b>Interessante Tatsache:</b> Diese Brücke wurde mit besonders strengen Umweltauflagen geplant – wegen der Nähe großer Chemiewerke." },
     //             { "bold": "3. Niehler Hafenbrücke:", "text": "Eine Arbeitsbrücke und die Haupteinfahrt zum Hafen Niehler Hafen. Wird überwiegend vom Güterverkehr genutzt. <br><b>Interessante Tatsache:</b> Der Hafen gehört zu den modernsten Binnenhäfen Deutschlands, und diese Brücke ist für seine Logistik von entscheidender Bedeutung." },
-    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/004.jpg", bold: "4. Mülheimer Brücke:", "text": "Eine große Hängebrücke, die Mülheim und Riehl verbindet. Eröffnet im Jahr 1929, nach dem Krieg wiederaufgebaut. Sie führt sowohl Autos als auch Straßenbahnen.<br><b>Interessante Tatsache:</b> Von 2014 bis 2024 wurde die Brücke einer der umfangreichsten Sanierungen in der Stadtgeschichte unterzogen." },
-    //             { img: "Germany/nrw/koln/koln-city/koln_bridges/009.jpg", bold: "5. Zoobrücke:", "text": "Eine breite Autobrücke und Teil des Kölner Rings (Innerer Ring). Eröffnet in den 1960er Jahren, mit charakteristischer bogenförmiger Struktur.<br><b>Interessante Tatsache:</b> Ganz in der Nähe befindet sich die einzige Seilbahn Deutschlands, die einen großen Fluss überquert – die Kölner Seilbahn." },
     //             { img: "Germany/nrw/koln/koln-city/koln_bridges/006.jpg", "bold": "7. Deutzer Brücke:", "text": "Verbindet die Kölner Innenstadt mit dem Stadtteil Deutz, wo sich die KölnMesse und die Lanxess Arena befinden. Eine der Hauptbrücken der Stadt.<br><b>Interessante Tatsache:</b> In der Nähe finden große städtische Veranstaltungen statt, darunter Marathonläufe und Teile der Karnevalsroute." },
     //             { img: "Germany/nrw/koln/koln-city/koln_bridges/008.jpg", "bold": "8. Südbrücke:", "text": "Eine Eisenbahnbrücke aus dem frühen 20. Jahrhundert, die Güter- und Personenzüge führt. Sie hat einen ausgeprägt industriellen Architekturstil. <br><b>Interessante Tatsache:</b> Ein beliebter Ort für Fotografen: Von hier hat man einen seltenen Blick auf den Süden der Altstadt." },
     //             { img: "Germany/nrw/koln/koln-city/koln_bridges/003.jpg", bold: "9. Severinsbrücke", text: " " },
@@ -929,56 +926,6 @@ const datas = [
             ogDescription: "Erfahren Sie mehr über die Sammlung von Cremer, die historische Keramik aus Frechen und die Ausstellungen im KERAMION.",
             keywords: "Keramion, Frechen, Sehenswürdigkeit, Keramikmuseum, Keramik, moderne Kunst, Museum, Ausstellungen, Kulturerbe, Tourismus Deutschland, Führungen, Design, angewandte Kunst",
             ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/001.jpg"
-        }
-    },
-    {
-        id: "burg_bachem_frechen",
-        name: "Burg Bachem – historische Wasserburg in Frechen",
-        type: ['palace_or_castle'], rating: "local",
-        path: "burg_bachem_frechen",
-        countryPath: "germany", regionPath: "nrw", districtPath: "koln", cityPath: "frechen",
-        fotoCard: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_3.jpg",
-        location: "Frechen, Deutschland",
-        address: [{ bold: "Adresse:", text: " Schloßstraße 8, 50226 Frechen, Deutschland" }],
-        officialSite: [
-            { bold: "Offizielle Website Burg Bachem", link: "https://www.burg-bachem.de/" }
-        ],
-        tickets_and_entry: {
-            title: "Eintritt und Zugang",
-            items: [
-                { bold: "Zugang:", text: " das Schloss ist eine private Residenz, das Schlossgelände und der See sind für Spaziergänge zugänglich." },
-                { bold: "Besuchszeiten:", text: " das Betreten des Sees und der Alleen ist tagsüber möglich." }
-            ]
-        },
-        short_description: "Burg Bachem in Frechen – der größte und am besten erhaltene Schlosskomplex der Stadt, umgeben von einem Graben mit steinerner Brücke. Das Schloss ist ein bedeutendes Denkmal der Geschichte und Architektur des Stadtteils Bachem.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { text: "Burg Bachem wird erstmals im 13. Jahrhundert in Dokumenten erwähnt. Im Laufe der Jahrhunderte wurde der Komplex mehrfach umgebaut und modernisiert, besonders bis zum 18. Jahrhundert, um den Anforderungen der Zeit gerecht zu werden." },
-                { text: "Im 19. und 20. Jahrhundert verursachte der Braunkohletagebau in unmittelbarer Nähe des Schlosses erhebliche strukturelle Schäden, und verschiedene zeitweilige Nutzungen mit zerstörerischen Eingriffen verschlechterten den Zustand des Gebäudes weiter." },
-                { text: "Mitte der 1970er Jahre führte der derzeitige Eigentümer eine umfassende Restaurierung des Schlosskomplexes durch, brachte ihn wieder in Nutzung und stoppte den weiteren Verfall." },
-                { text: "Fast vierzig Jahre später wurde das Hauptgebäude erneut unter Berücksichtigung moderner Anforderungen an Komfort und Sicherheit rekonstruiert. Heute verfügt das Schloss über sieben Wohnräume: sechs werden vorübergehend komplett möbliert vermietet, und einer dient dem Eigentümer als Wohnraum." },
-                { text: "Der Bachemer Bach, der in der Nähe fließt, versorgte das Schloss früher mit Wasser für die Schutzgräben. Der See und die Alleen werden von den Einheimischen aktiv für Spaziergänge, Hundespaziergänge und Erholung in der Natur genutzt und verbinden historischen Wert mit moderner Funktionalität." }
-            ]
-        },
-        interestingFacts: {
-            title: "Interessante Fakten",
-            items: [
-                { text: "Das Schloss ist ein historisches Denkmal und ein wichtiger Teil der Stadtarchitektur von Frechen." },
-                { text: "Der See und die Alleen rund um das Schloss sind ein beliebter Ort für Spaziergänge bei den Einheimischen." },
-                { text: "Der Bachemer Bach versorgte das Schloss früher mit Wasser für die Schutzgräben." }
-            ]
-        },
-        construction_period: " Vermutlich Anfang des 13. Jahrhunderts, mit späteren Umbauten und umfassender Restaurierung in den 1970er Jahren",
-        founder: " Ursprünglich im Besitz lokaler Adelsfamilien",
-        coord: { lat: 50.89368, lng: 6.81316 },
-        meta: {
-            title: "Burg Bachem in Frechen – historische Wasserburg und See",
-            description: "Burg Bachem: Geschichte, Wassergräben, Spazierbereiche und Erholung am kleinen See in Frechen.",
-            ogTitle: "Burg Bachem – Frechen, Deutschland",
-            ogDescription: "Entdecken Sie die historische Wasserburg Burg Bachem und den See mit Spazierwegen in Frechen.",
-            keywords: "Wasserburg Bachem, Frechen, Sehenswürdigkeit, Wasserburg, Schloss, historische Architektur, Wassergraben, mittelalterliches Bauwerk, Gutshof, Tourismus Deutschland, Führungen, historische Gebäude, Fotos",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_3.jpg"
         }
     },
     {

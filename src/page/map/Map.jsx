@@ -238,6 +238,7 @@ const Map = () => {
                             <li><Link to="/germany/nrw/city/koln_city/attractions/leverkusener_brucke_koln">{t.attractions.leverkusener_brucke_koln[lang]}</Link></li>
                             <li><Link to="/germany/nrw/city/koln_city/attractions/mulheimer_brucke_koln">{t.attractions.mulheimer_brucke_koln[lang]}</Link></li>
                             <li><Link to="/germany/nrw/city/koln_city/attractions/hohenzollernbrucke_koln">{t.attractions.hohenzollernbrucke_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/zoobruecke_koln">{t.attractions.zoobruecke_koln[lang]}</Link></li>
                           </ul>                        
                         </li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/skulpturenpark_koln">{t.attractions.skulpturenpark_koln[lang]}</Link></li>
@@ -357,6 +358,16 @@ const Map = () => {
                             <ul>
                               <li><Link to="/germany/nrw/detmold/horn_bad_meinberg/attractions/externsteine_horn_bad_meinberg">{t.attractions.externsteine_horn_bad_meinberg[lang]}</Link></li>
                             </ul>
+                          </li>
+                        </ul>
+                      </li>
+                      {/* Край Paderborn */}
+                      <li><span>{t.subRegions.paderborn[lang]}</span>
+                        <ul>
+                          <li><Link to="/germany/nrw/detmold/paderborn_city">{t.cities.paderborn_city[lang]}</Link>
+                            <ul>
+                              <li><Link to="/germany/nrw/detmold/paderborn_city/attractions/schloss_neuhaus_paderborn">{t.attractions.schloss_neuhaus_paderborn[lang]}</Link></li>
+                            </ul>                          
                           </li>
                         </ul>
                       </li>

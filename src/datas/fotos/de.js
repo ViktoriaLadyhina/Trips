@@ -9,7 +9,6 @@ export const Fotos = {
         { path: "Germany/nrw/koln/koln-city/forstbotanischer_garten/001.jpg", title: { ru: "Ботанический сад и лесопарк (фото взято с википедии)", uk: "Ботанічний сад і лісопарк (фото взято з Вікіпедії)", de: "Forstbotanischer Garten (Foto von Wikipedia entnommen)" } }
       ],
       koln_bridges: [
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/009.jpg", title: { ru: "5. Мост Цообрюке, 2026", uk: "5. Міст Цообрюке, 2026", de: "5. Zoobrücke, 2026" } },
         { path: "Germany/nrw/koln/koln-city/koln_bridges/006.jpg", title: { ru: "7. Мост Дойцер, 2025", uk: "7. Міст Дойцер, 2025", de: "7. Deutzer Brücke, 2025" } },
         { path: "Germany/nrw/koln/koln-city/koln_bridges/006a.jpg", title: { ru: "7. Мост Дойцер, 2026", uk: "7. Міст Дойцер, 2026", de: "7. Deutzer Brücke, 2026" } },
         { path: "Germany/nrw/koln/koln-city/koln_bridges/008.jpg", title: { ru: "8. Южный мост (фото взято с интернета)", uk: "8. Південний міст (фото взято з Інтернету)", de: "8. Südbrücke (Foto aus dem Internet)" } },
@@ -144,18 +143,6 @@ export const Fotos = {
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/005.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/006.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/007.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-      ],
-      'burg-bachem': [
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_1.jpg", title: { ru: "Замок Бахем, 2024", uk: "Замок Бахем, 2024", de: "Burg Bachem, 2024" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/001.jpg", title: { ru: "Замок Бахем, 2022", uk: "Замок Бахем, 2022", de: "Burg Bachem, 2022" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_2.jpg", title: { ru: "Замок Бахем, 2024", uk: "Замок Бахем, 2024", de: "Burg Bachem, 2024" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_3.jpg", title: { ru: "Замок Бахем, 2024", uk: "Замок Бахем, 2024", de: "Burg Bachem, 2024" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_4.jpg", title: { ru: "Замок Бахем, 2024", uk: "Замок Бахем, 2024", de: "Burg Bachem, 2024" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem_5.jpg", title: { ru: "Замок Бахем, 2024", uk: "Замок Бахем, 2024", de: "Burg Bachem, 2024" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/002.jpg", title: { ru: "Аллея, ведущая к озерцу возле замка Бахем, 2022", uk: "Озерце біля замку Бахем, 2022", de: "Allee zum kleinen See bei der Burg Bachem, 2024" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/003.jpg", title: { ru: "Озерцо возле замка Бахем, 2022", uk: "Озерце біля замку Бахем, 2022", de: "Ein kleiner See in der Nähe von Burg Bachem, 2022" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem-lake_1.jpg", title: { ru: "Озерцо возле замка Бахем, 2024", uk: "Озерце біля замку Бахем, 2024", de: "Ein kleiner See in der Nähe von Burg Bachem, 2024" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/burg-bachem/Burg-Bachem-lake_2.jpg", title: { ru: "Озерцо возле замка Бахем, 2024", uk: "Озерце біля замку Бахем, 2024", de: "Ein kleiner See in der Nähe von Burg Bachem, 2024" } },
       ],
       evangelischeKirche_frechen: [
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/evangelischeKirche/001.jpg", title: { ru: "Евангелическая церковь, 2026", uk: "Євангелічна церква, 2026", de: "Evangelische Kirche, 2026" } },

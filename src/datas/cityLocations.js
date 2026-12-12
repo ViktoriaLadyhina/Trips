@@ -21,6 +21,8 @@ export const cityLocations = {
     detmold_city: { subRegionPath: "lippe" },
     horn_bad_meinberg: { subRegionPath: "lippe" },
 
+    paderborn_city: { subRegionPath: "paderborn" },
+
     velbert: { subRegionPath: "mettmann" },
 
     dorsten: { subRegionPath: "recklinghausen" },
