@@ -68,11 +68,14 @@ const datas =
 
   cities: {
     // Germany
+    // Рейнланд-Пфальц
     koblenz: { id: 89, ru: 'Город Кобленц', de: 'Stadt Koblenz', uk: 'Місто Кобленц' },
     trier: { id: 91, ru: 'Город Трир', de: 'Stadt Trier', uk: 'Місто Трір' },
 
     saarburg_city: { id: 618, ru: 'Город Саарбург', de: 'Stadt Saarburg', uk: 'Місто Саарбург' },
 
+    // Северный Рейн-Вестфалия
+    // Арнсберг округ
     dortmund: { id: 72, ru: 'Город Дортмунд', de: 'Stadt Dortmund', uk: 'Місто Дортмунд' },
 
     sundern: { id: 354, ru: 'Город Зундерн', de: 'Stadt Sundern', uk: 'Місто Зундерн' },
@@ -80,17 +83,22 @@ const datas =
     luedenscheid: { id: 298, ru: 'Город Люденшайд', de: 'Stadt Lüdenscheid', uk: 'Місто Люденшайд' },
     altena: { id: 293, ru: 'Город Альтена', de: 'Stadt Altena', uk: 'Місто Альтена' },
 
+    // Детмольд округ
     detmold_city: { id: 1335, ru: 'Город Детмольд', de: 'Stadt Detmold', uk: 'Місто Детмольд' },
     horn_bad_meinberg: { id: 1338, ru: 'Город Хорн-Бад-Майнберг', de: 'Stadt Horn-Bad-Meinberg', uk: 'Місто Горн-Бад-Майнберг' },
 
     paderborn_city: { id: 1367, ru: 'Город Падерборн', de: 'Stadt Paderborn', uk: 'Місто Падерборн' },
 
+    // Дюссельдорф округ
     velbert: { id: 410, ru: 'Город Фельберт', de: 'Stadt Velbert', uk: 'Місто Фельберт' },
 
+    // Мюнстер округ
     dorsten: { id: 811, ru: 'Город Дорстен', de: 'Stadt Dorsten', uk: 'Місто Дорстен' },
 
+    // Кёльн округ
     bonn: { id: 67, ru: 'Город Бонн', de: 'Stadt Bonn', uk: 'Місто Бонн' },
     koln_city: { id: 76, ru: 'Город Кёльн', de: 'Stadt Köln', uk: 'Місто Кельн' },
+    essen: { id: 87, ru: 'Город Эссен', de: 'Stadt Essen', uk: 'Місто Ессен' },
 
     monschau: { id: 185, ru: 'Город Моншау', de: 'Stadt Monschau', uk: 'Місто Моншау' },
     bruhl: { id: 171, ru: 'Город Брюль', de: 'Stadt Brühl', uk: 'Місто Брюль' },
@@ -99,7 +107,7 @@ const datas =
     konigswinter: { id: 247, ru: 'Город Кёнигсвинтер', de: 'Stadt Königswinter', uk: 'Місто Кенігсвінтер' },
     lohmar: { id: 248, ru: 'Город Ломар', de: 'Stadt Lohmar', uk: 'Місто Ломар' },
 
-    //luxembourg
+    //luxembourg страна
     luxembourg_city: { id: 146, ru: 'Город Люксембург', de: 'Stadt Luxemburg', uk: 'Місто Люксембург' },
     ansembourg: { id: 159, ru: 'Деревня Ансембург', de: 'Dorf Ansembourg', uk: 'Село Ансембург' },
     koerich: { id: 141, ru: 'Деревня Кёрих', de: 'Dorf Koerich', uk: 'Село Керіх' },
@@ -107,7 +115,7 @@ const datas =
     // helperknapp: { id: 755, is_active: 0, ru: 'Хелперкенапп', de: 'Helperknapp', uk: 'Хелперкенапп' },
     // habscht: { id: 759, is_active: 0, ru: 'Хабшт', de: 'Habscht', uk: 'Хабшт' },
 
-    //Ukraine
+    //Ukraine страна
     sumy: { id: 125, ru: 'Город Сумы', de: 'Stadt Sumy', uk: 'Місто Суми' }
 
   },
@@ -130,12 +138,18 @@ const datas =
     dortmund_mengede: { id: 684, parent: 72, ru: 'район Менгеде', de: 'Stadtbezirk Mengede', uk: 'район Менгеде' },
 
     koeln_lindenthal_suelz: { id: 714, parent: 76, ru: 'округ Линденталь, район Зюльц', de: 'Stadtbezirk Lindenthal, Stadtteil Sülz', uk: 'округ Лінденталь, район Зюльц' },
-    koeln_innenstadt_nord: { id: 716, parent: 76, ru: 'Центральный округ, район Альтштадт-Норд', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Nord', uk: 'Центральный округ, район Альтштадт-Норд' },
-    koeln_innenstadt_sud: { id: 906, parent: 76, ru: 'Центральный округ, Южный старый город', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Nord', uk: 'Центральний округ, Південне старе місто' },
+    koeln_innenstadt_altstadt_nord: { id: 716, parent: 76, ru: 'Центральный округ, район Альтштадт-Норд', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Nord', uk: 'Центральный округ, район Альтштадт-Норд' },
+    koeln_innenstadt_altstadt_sud: { id: 906, parent: 76, ru: 'Центральный округ, район Альтштадт-Зюд', de: 'Stadtbezirk Innenstadt, Stadtteil Altstadt-Süd', uk: 'Центральный округ, район Альтштадт-Зюд' },
     koeln_innenstadt_neustadt_sud: { id: 1383, parent: 76, ru: 'Центральный округ, район Нойштадт-Зюд', de: 'Stadtbezirk Innenstadt, Stadtteil Neustadt-Süd', uk: 'Центральний округ, район Нойштадт-Зюд' },
     koeln_innenstadt_deutz: { id: 1402, parent: 76, ru: 'Центральный округ, район Дойц', de: 'Stadtbezirk Innenstadt, Stadtteil Deutz', uk: 'Центральний округ, район Дойц' },
     koeln_chorweiler_merkenich: { id: 1396, parent: 76, ru: 'округ Хорвайлер, район Меркениx', de: 'Stadtbezirk Chorweiler, Stadtteil Merkenich', uk: 'округ Хорвайлер, район Меркениx' },
-    koeln_muelheim: { id: 1398, parent: 76, ru: 'округ Мюльхайм, район Мюльхайм', de: 'Stadtbezirk Mülheim, Stadtteil Mülheim', uk: 'округ Мюльхайм, район Мюльхайм' },
+    koeln_muelheim_muelheim: { id: 1398, parent: 76, ru: 'округ Мюльхайм, район Мюльхайм', de: 'Stadtbezirk Mülheim, Stadtteil Mülheim', uk: 'округ Мюльхайм, район Мюльхайм' },
+    koeln_nippes_riehl: { id: 1414, parent: 76, ru: 'округ Ниппес, район Риль', de: 'Stadtbezirk Nippes, Stadtteil Riehl', uk: 'округ Ніппес, район Ріль' },
+    koeln_rodenkirchen_bayenthal: { id: 1412, parent: 76, ru: 'округ Роденкирхен, район Байенталь', de: 'Stadtbezirk Rodenkirchen, Stadtteil Bayenthal', uk: 'округ Роденкірхен, район Байенталь' },
+    koeln_rodenkirchen_rodenkirchen: { id: 1418, parent: 76, ru: 'округ Роденкирхен, район Роденкирхен', de: 'Stadtbezirk Rodenkirchen, Stadtteil Rodenkirchen', uk: 'округ Роденкірхен, район Роденкірхен' },
+
+    essen_kettwig: { id: 1416, parent: 87, ru: 'округ IX Верден / Кеттвиг / Бреденай, район Кеттвиг', de: 'Stadtbezirk IX Werden / Kettwig / Bredeney, Stadtteil Kettwig', uk: 'округ IX Верден / Кеттвіг / Бреденай, район Кеттвіг' },
+    essen_bredeney: { id: 1427, parent: 87, ru: 'округ IX Верден / Кеттвиг / Бреденай, район Бреденай', de: 'Stadtbezirk IX Werden / Kettwig / Bredeney, Stadtteil Bredeney', uk: 'округ IX Верден / Кеттвіг / Бреденай, район Бреденай' },
 
     velbert_langenberg: { id: 738, parent: 410, ru: 'район Лангенберг', de: 'Stadtteil Langenberg', uk: 'район Лангенберг' },
 
@@ -157,28 +171,34 @@ const datas =
     iserlohn_suemmern: { id: 697, parent: 296, ru: 'округ Зюммерн', de: 'Stadtbezirk Sümmern', uk: 'округ Зюммерн' },
     iserlohn_oestrich: { id: 698, parent: 296, ru: 'округ Эстрих', de: 'Stadtbezirk Oestrich', uk: 'округ Естріх' },
 
-    luedenscheid_innenstadt: { id: 699, parent: 298, ru: 'Центр города', de: 'Stadtteil Innenstadt', uk: 'Центр міста' },
-    luedenscheid_tinsberg_kluse: { id: 700, parent: 298, ru: 'район Тинсберг / Клузе', de: 'Stadtteil Tinsberg / Kluse', uk: 'район Тінсберг / Клузе' },
-    luedenscheid_gruenewald: { id: 701, parent: 298, ru: 'район Грюнвальд', de: 'Stadtteil Grünewald', uk: 'район Грюнвальд' },
-    luedenscheid_honsel_eichholz: { id: 702, parent: 298, ru: 'район Хонсель / Айххольц', de: 'Stadtteil Honsel / Eichholz', uk: 'район Хонсель / Айхгольц' },
-    luedenscheid_oeneking_stuettinghausen: { id: 703, parent: 298, ru: 'район Оенекинг / Штюттингхаузен', de: 'Stadtteil Oeneking / Stüttinghausen', uk: 'район Оенекінг / Штюттінггаузен' },
-    luedenscheid_buckesfeld_othlinghausen: { id: 704, parent: 298, ru: 'район Буксфельд / Отлингхаузен', de: 'Stadtteil Buckesfeld / Othlinghausen', uk: 'район Буксфельд / Отлінггаузен' },
-    luedenscheid_wehberg: { id: 705, parent: 298, ru: 'район Вехберг', de: 'Stadtteil Wehberg', uk: 'район Вегберг' },
-    luedenscheid_kalve_wefelshohl: { id: 706, parent: 298, ru: 'район Кальве / Вефельсхоль', de: 'Stadtteil Kalve / Wefelshohl', uk: 'район Кальве / Вефельсголь' },
-    luedenscheid_gevelndorf_freisenberg: { id: 707, parent: 298, ru: 'район Гевельндорф / Фрайзенберг', de: 'Stadtteil Gevelndorf / Freisenberg', uk: 'район Гевельндорф / Фрайзенберг' },
-    luedenscheid_bruegge: { id: 708, parent: 298, ru: 'район Брюгге', de: 'Stadtteil Brügge', uk: 'район Брюгге' },
-    luedenscheid_ramsberg_hasley_baukloh: { id: 709, parent: 298, ru: 'район Рамсберг / Хаслей / Баукloh', de: 'Stadtteil Ramsberg / Hasley / Baukloh', uk: 'район Рамсберг / Хаслей / Баукloh' },
-    luedenscheid_vogelberg: { id: 710, parent: 298, ru: 'район Фогельберг', de: 'Stadtteil Vogelberg', uk: 'район Фогельберг' },
-    luedenscheid_wettringhof: { id: 711, parent: 298, ru: 'район Веттрингоф', de: 'Stadtteil Wettringhof', uk: 'район Веттрінггоф' },
-    luedenscheid_dickenberg_eggenscheid: { id: 712, parent: 298, ru: 'район Диккенберг / Эгеншайд', de: 'Stadtteil Dickenberg / Eggenscheid', uk: 'район Диккенберг / Егеншайд' },
+    altena_mitte: { id: 1421, parent: 293, ru: 'центр Альтены', de: 'Stadtmitte Altena', uk: 'центр Альтени' },
+    altena_rahmede_altroggenrahmede: { id: 1429, parent: 293, ru: 'район Рамеде, Альтроггенрамеде', de: 'Stadtteil Rahmede, Altroggenrahmede', uk: 'район Рамеде, Альтроггенрамеде' },
+
+    luedenscheid_innenstadt: { id: 699, parent: 298, ru: 'Центр города', de: 'Stadtbezirk Innenstadt / Staberg / Knapp', uk: 'Центр міста' },
+    luedenscheid_tinsberg_kluse: { id: 700, parent: 298, ru: 'район Тинсберг / Клузе', de: 'Stadtbezirk Tinsberg / Kluse', uk: 'район Тінсберг / Клузе' },
+    luedenscheid_gruenewald: { id: 701, parent: 298, ru: 'район Грюнвальд', de: 'Stadtbezirk Grünewald', uk: 'район Грюневальд' },
+    luedenscheid_honsel_eichholz: { id: 702, parent: 298, ru: 'район Хонсель / Айххольц', de: 'Stadtbezirk Honsel / Eichholz', uk: 'район Хонсель / Айхгольц' },
+    luedenscheid_oeneking_stuettinghausen: { id: 703, parent: 298, ru: 'район Оенекінг / Штюттингхаузен', de: 'Stadtbezirk Oeneking / Stüttinghausen', uk: 'район Оенекінг / Штюттінггаузен' },
+    luedenscheid_buckesfeld_othlinghausen: { id: 704, parent: 298, ru: 'район Буксфельд / Отлингхаузен', de: 'Stadtbezirk Buckesfeld / Othlinghausen', uk: 'район Буксфельд / Отлінггаузен' },
+    luedenscheid_wehberg: { id: 705, parent: 298, ru: 'район Вехберг', de: 'Stadtbezirk Wehberg', uk: 'район Вегберг' },
+    luedenscheid_kalve_wefelshohl: { id: 706, parent: 298, ru: 'район Кальве / Вефельсхоль', de: 'Stadtbezirk Kalve / Wefelshohl', uk: 'район Кальве / Вефельсголь' },
+    luedenscheid_gevelndorf_freisenberg: { id: 707, parent: 298, ru: 'район Гевельндорф / Фрайзенберг', de: 'Stadtbezirk Gevelndorf / Freisenberg', uk: 'район Гевельндорф / Фрайзенберг' },
+    luedenscheid_bruegge: { id: 708, parent: 298, ru: 'район Брюгге', de: 'Stadtbezirk Brügge', uk: 'район Брюгге' },
+    luedenscheid_ramsberg_hasley_baukloh: { id: 709, parent: 298, ru: 'район Рамсберг / Хасли / Баукло', de: 'Stadtbezirk Ramsberg / Hasley / Baukloh', uk: 'район Рамсберг / Хаслі / Баукло' },
+    luedenscheid_vogelberg: { id: 710, parent: 298, ru: 'район Фогельберг', de: 'Stadtbezirk Vogelberg', uk: 'район Фогельберг' },
+    luedenscheid_wettringhof: { id: 711, parent: 298, ru: 'район Веттрингоф', de: 'Stadtbezirk Wettringhof', uk: 'район Веттрінггоф' },
+    luedenscheid_dickenberg_eggenscheid: { id: 712, parent: 298, ru: 'район Диккенберг / Эггеншайд', de: 'Stadtbezirk Dickenberg / Eggenscheid', uk: 'район Діккенберг / Еггеншайд' },
+    luedenscheid_bierbaum_hoeh_hellersen: { id: 1424, parent: 298, ru: 'район Бирбаум / Хё / Хеллерзен',  de: 'Stadtbezirk Bierbaum / Höh / Hellersen', uk: 'район Бірбаум / Хьо / Геллерзен' },
+    luedenscheid_brueninghausen_augustenthal: { id: 1426, parent: 298, ru: 'район Брюнингхаузен / Аугустенталь', de: 'Stadtbezirk Brüninghausen / Augustenthal', uk: 'район Брюнінгхаузен / Аугустенталь' },
 
     detmold_sud: { id: 1371, parent: 1335, ru: 'район Детмольд-Юг', de: 'Stadtbezirk Detmold-Süd', uk: 'район Детмольд-Південь' },
     detmold_nord: { id: 1372, parent: 1335, ru: 'район Детмольд-Север', de: 'Stadtbezirk Detmold-Nord', uk: 'район Детмольд-Північ' },
     detmold_hiddesen: { id: 1389, parent: 1335, ru: 'Район Хиддесен', de: 'Ortsteil Hiddesen', uk: 'Район Гіддесен' },
-    
+
     holzhausen_externsteine_horn_bad_meinberg: { id: 1386, parent: 1335, ru: 'район Хольцхаузен-Экстернштайне', de: 'Stadtteil Holzhausen-Externsteine', uk: 'район Гольцгаузен-Екстернштайне' },
- 
+
     paderborn_schloss_neuhaus: { id: 1405, parent: 1367, ru: 'район Нойхаус', de: 'Ortsteil Schloß Neuhaus', uk: 'район Нойхаус' },
+    paderborn_sande: { id: 1410, parent: 1367, ru: 'район Занде', de: 'Ortsteil Sande', uk: 'район Занде' },
 
     monschau_altstadt: { id: 659, parent: 185, ru: 'Исторический центр Моншау', de: 'Stadtteil Altstadt', uk: 'Історичний центр Моншау' },
     monschau_hoefen: { id: 660, parent: 185, ru: 'район Хёфен', de: 'Stadtteil Höfen', uk: 'район Хьофен' },
@@ -200,7 +220,7 @@ const datas =
     frechen_koenigsdorf: { id: 670, parent: 174, ru: 'район Кёнигсдорф', de: 'Stadtteil Königsdorf', uk: 'район Кьонігсдорф' },
     frechen_grefrath: { id: 671, parent: 174, ru: 'район Грефрат', de: 'Grefrath', uk: 'район Грефрат' },
     frechen_huecheln: { id: 672, parent: 174, ru: 'район Хюхельн', de: 'Hücheln', uk: 'район Хюхельн' },
-    
+
     koblenz_ehrenbreitstein: { id: 763, parent: 89, ru: 'район Эренбрайтштайн', de: 'Stadtteil Ehrenbreitstein', uk: 'район Еренбрайтштайн' },
     koblenz_altstadt: { id: 778, parent: 89, ru: ' район Старый город', de: 'Stadtteil Altstadt', uk: 'район Старе місто' },
     koblenz_solzenfels: { id: 782, parent: 89, ru: 'район  Штольценфельс', de: 'Stadtteil Stolzenfels', uk: 'район Штольценфельс' },
@@ -246,20 +266,24 @@ const datas =
     miqua_koln: { id: 745, ru: 'Музей в археологическом квартале Кёльна – MiQua', de: 'Museum im archäologischen Viertel Köln – MiQua', uk: 'Музей в археологічному кварталі Кельна – MiQua' },
     wallraf_richartz_museum: { id: 736, ru: 'Музей Вальрафа-Рихарца', de: 'Wallraf-Richartz-Museum', uk: 'Музей Вальрафа-Ріхарцa' },
     koln_bridges: { id: 1395, ru: 'Мосты Кёльна через Рейн', de: 'Kölner Rheinbrücken', uk: 'Мости Кельна через Рейн' },
-      leverkusener_brucke_koln: { id: 1397, ru: 'Мост Леверкузенер', de: 'Leverkusener Brücke', uk: 'Міст Леверкузенер' },
-      mulheimer_brucke_koln: { id: 1399, ru: 'Мюльхаймский мост', de: 'Mülheimer Brücke', uk: 'Міст Мюльгайм' },
-      hohenzollernbrucke_koln: { id: 1400, ru: 'Мост Гогенцоллернов', de: 'Hohenzollernbrücke', uk: 'Міст Гогенцоллернів' },
-      zoobruecke_koln: { id: 1403, ru: 'Мост Цообрюке', de: 'Zoobrücke', uk: 'Міст Цообрюке' },
+    leverkusener_brucke_koln: { id: 1397, ru: 'Мост Леверкузенер', de: 'Leverkusener Brücke', uk: 'Міст Леверкузенер' },
+    mulheimer_brucke_koln: { id: 1399, ru: 'Мюльхаймский мост', de: 'Mülheimer Brücke', uk: 'Міст Мюльгайм' },
+    hohenzollernbrucke_koln: { id: 1400, ru: 'Мост Гогенцоллернов', de: 'Hohenzollernbrücke', uk: 'Міст Гогенцоллернів' },
+    zoobruecke_koln: { id: 1403, ru: 'Мост Цообрюке', de: 'Zoobrücke', uk: 'Міст Цообрюке' },
+    severinsbruecke_koln: { id: 1407, ru: 'Мост Зеверинс', de: 'Severinsbrücke', uk: 'Міст Зеверінс' },
+    deutzerbruecke_koln: { id: 1408, ru: 'Мост Дойц', de: 'Deutzer Brücke', uk: 'Міст Дойц' },
+    suedbruecke_koln: { id: 1413, ru: 'Южный мост', de: 'Südbrücke', uk: 'Південний міст' },
+    rodenkirchenerbrucke_koln: { id: 1419, ru: 'Роденкирхенский мост', de: 'Rodenkirchener Brücke', uk: 'Роденкірхенський міст' },
     forstbotanischer_garten: { ru: 'Ботанический сад и лесопарк', de: 'Forstbotanischer Garten', uk: 'Ботанічний сад і лісопарк' },
-    flora_garten_koln: { ru: 'Ботанический сад Флора', de: 'Botanischer Garten Flora', uk: 'Ботанічний сад Флора' },
+    flora_garten_koln: { id: 1431, ru: 'Ботанический сад Флора', de: 'Botanischer Garten Flora', uk: 'Ботанічний сад Флора' },
     rheinpark_koln: { ru: 'Рейнский парк', de: 'Rheinpark', uk: 'Рейнський парк' },
     tanzbrunnen: { ru: 'Танцующий фонтан', de: 'Tanzbrunnen', uk: 'Танцюючий фонтан' },
-    koln_seilbahn: { ru: 'Кёльнская канатная дорога', de: 'Kölner Seilbahn', uk: 'Кельнська канатна дорога' },
+    koln_seilbahn: { id: 1415, ru: 'Кёльнская канатная дорога', de: 'Kölner Seilbahn', uk: 'Кельнська канатна дорога' },
     divitia_koln: { ru: 'Руины римского форта Дивития в Кёльне', de: 'Ruinen des römischen Forts Divitia in Köln', uk: 'Руїни римського форту Дивітія в Кельні' },
     guerzenich_koln: { id: 719, ru: 'Гюрцених – исторический концертный зал и гильдейский дом в Кёльне', de: 'Gürzenich – historischer Konzertsaal und Zunfthaus in Köln', uk: 'Гюрценіх – історичний концертний зал і гільдійний дім у Кельні' },
     ostasiatische_kunst_koln: { id: 1384, ru: 'Музей восточно‑азиатского искусства', de: 'Museum für Ostasiatische Kunst', uk: 'Музей східноазіатського мистецтва' },
     museum_schnuetgen_koln: { id: 1380, ru: 'Музей Шнютгена', de: 'Museum Schnütgen', uk: 'Музей Шнютгена' },
-    zoo_koln: { ru: 'Кёльнский зоопарк', de: 'Kölner Zoo', uk: 'Кельнський зоопарк' },
+    zoo_koln: { id: 1420, ru: 'Кёльнский зоопарк', de: 'Kölner Zoo', uk: 'Кельнський зоопарк' },
     dufthaus_4711_koln: { id: 744, ru: 'Дом одеколона 4711', de: 'Duft-Haus 4711', uk: 'Будинок одеколону 4711' },
     skulpturenpark_koln: { ru: 'Парк скульптур в Кёльне', de: 'Skulpturenpark in Köln', uk: 'Парк скульптур у Кельні' },
     rautenstrauch_joest_museum_koln: { id: 1385, ru: 'Музей Раутенштраух-Йост', de: 'Rautenstrauch-Joest-Museum', uk: 'Музей Раутенштраух-Йост' },
@@ -284,21 +308,25 @@ const datas =
     fischmarkt_koln: { id: 720, ru: 'Фишмаркт', de: 'Fischmarkt', uk: 'Фішмаркт' },
     st_gereon_koln: { id: 733, ru: 'Церковь Святого Гереона', de: 'St. Gereon Kirche', uk: 'Церква Святого Герєона' },
     prussian_fortress_system_koln: { ru: 'Прусская крепостная система Кёльна', de: 'Preußisches Festungssystem Köln', uk: 'Прусська фортифікаційна система Кельна' },
-      fort_I_inner_koln: { ru: 'Форт I (внутреннее крепостное кольцо)', de: 'Fort I (innerer Festungsring)', uk: 'Форт I (внутрішнє фортифікаційне кільце)' },
-      fort_II_inner_koln: { ru: 'Форт II (внутреннее крепостное кольцо)', de: 'Fort II (innerer Festungsring)', uk: 'Форт II (внутрішнє фортифікаційне кільце)' },
-      fort_III_inner_koln: { ru: 'Форт III (внутреннее крепостное кольцо)', de: 'Fort III (innerer Festungsring)', uk: 'Форт III (внутрішнє фортифікаційне кільце)' },
-      fort_V_inner_koln: { ru: 'Форт V (внутреннее крепостное кольцо)', de: 'Fort V (innerer Festungsring)', uk: 'Форт V (внутрішнє фортифікаційне кільце)' },
-      fort_VI_inner_koln: { ru: 'Форт VI (внутреннее крепостное кольцо)', de: 'Fort VI (innerer Festungsring)', uk: 'Форт VI (внутрішнє фортифікаційне кільце)' },
-      fort_IX_inner_koln: { ru: 'Форт IX (внутреннее крепостное кольцо)', de: 'Fort IX (innerer Festungsring)', uk: 'Форт IX (внутрішнє фортифікаційне кільце)' },
-      fort_IV_outer_koln: { ru: 'Форт IV (внешнее крепостное кольцо)', de: 'Fort IV (äußerer Festungsring)', uk: 'Форт IV (зовнішнє фортифікаційне кільце)' },
-      fort_V_outer_koln: { ru: 'Форт V (внешнее крепостное кольцо)', de: 'Fort V (äußerer Festungsring)', uk: 'Форт V (зовнішнє фортифікаційне кільце)' },
-      fort_VI_outer_koln: { ru: 'Форт VI (внешнее крепостное кольцо)', de: 'Fort VI (äußerer Festungsring)', uk: 'Форт VI (зовнішнє фортифікаційне кільце)' },
-      fort_IX_outer_koln: { ru: 'Форт IX (внешнее крепостное кольцо)', de: 'Fort IX (äußerer Festungsring)', uk: 'Форт IX (зовнішнє фортифікаційне кільце)' },
-      fort_X_outer_koln: { ru: 'Форт X (внешнее крепостное кольцо)', de: 'Fort X (äußerer Festungsring)', uk: 'Форт X (зовнішнє фортифікаційне кільце)' },
-      fort_XI_outer_koln: { ru: 'Форт XI (внешнее крепостное кольцо)', de: 'Fort XI (äußerer Festungsring)', uk: 'Форт XI (зовнішнє фортифікаційне кільце)' },
+    fort_I_inner_koln: { ru: 'Форт I (внутреннее крепостное кольцо)', de: 'Fort I (innerer Festungsring)', uk: 'Форт I (внутрішнє фортифікаційне кільце)' },
+    fort_II_inner_koln: { ru: 'Форт II (внутреннее крепостное кольцо)', de: 'Fort II (innerer Festungsring)', uk: 'Форт II (внутрішнє фортифікаційне кільце)' },
+    fort_III_inner_koln: { ru: 'Форт III (внутреннее крепостное кольцо)', de: 'Fort III (innerer Festungsring)', uk: 'Форт III (внутрішнє фортифікаційне кільце)' },
+    fort_V_inner_koln: { ru: 'Форт V (внутреннее крепостное кольцо)', de: 'Fort V (innerer Festungsring)', uk: 'Форт V (внутрішнє фортифікаційне кільце)' },
+    fort_VI_inner_koln: { ru: 'Форт VI (внутреннее крепостное кольцо)', de: 'Fort VI (innerer Festungsring)', uk: 'Форт VI (внутрішнє фортифікаційне кільце)' },
+    fort_IX_inner_koln: { ru: 'Форт IX (внутреннее крепостное кольцо)', de: 'Fort IX (innerer Festungsring)', uk: 'Форт IX (внутрішнє фортифікаційне кільце)' },
+    fort_IV_outer_koln: { ru: 'Форт IV (внешнее крепостное кольцо)', de: 'Fort IV (äußerer Festungsring)', uk: 'Форт IV (зовнішнє фортифікаційне кільце)' },
+    fort_V_outer_koln: { ru: 'Форт V (внешнее крепостное кольцо)', de: 'Fort V (äußerer Festungsring)', uk: 'Форт V (зовнішнє фортифікаційне кільце)' },
+    fort_VI_outer_koln: { ru: 'Форт VI (внешнее крепостное кольцо)', de: 'Fort VI (äußerer Festungsring)', uk: 'Форт VI (зовнішнє фортифікаційне кільце)' },
+    fort_IX_outer_koln: { ru: 'Форт IX (внешнее крепостное кольцо)', de: 'Fort IX (äußerer Festungsring)', uk: 'Форт IX (зовнішнє фортифікаційне кільце)' },
+    fort_X_outer_koln: { ru: 'Форт X (внешнее крепостное кольцо)', de: 'Fort X (äußerer Festungsring)', uk: 'Форт X (зовнішнє фортифікаційне кільце)' },
+    fort_XI_outer_koln: { ru: 'Форт XI (внешнее крепостное кольцо)', de: 'Fort XI (äußerer Festungsring)', uk: 'Форт XI (зовнішнє фортифікаційне кільце)' },
     st_kunibert_koln: { id: 731, ru: 'Базилика Святого Куниберта', de: 'Basilika St. Kunibert', uk: 'Базиліка Святого Куніберта' },
     st_aposteln_koln: { id: 734, ru: 'Церковь Святого Апостола', de: 'St. Aposteln', uk: 'Церква Святого Апостола' },
     fischweiberbrunnen_koln: { id: 721, ru: 'Фонтан рыбных торговок', de: 'Fischweiberbrunnen', uk: 'Фонтан рибних торговок' },
+
+    // Эссен
+    historischer_stadtkern_kettwig: { id: 1417, ru: 'Исторический центр Кеттвига', de: 'Historischer Stadtkern Kettwig', uk: 'Історичний центр Кеттвіга' },
+    villa_huegel_essen: { id: 1428, ru: 'Вилла Хюгель', de: 'Villa Hügel', uk: 'Вілла Гюґель' },
 
     // arnsberg округ
     // Хохзауэрланд Kreis
@@ -312,7 +340,7 @@ const datas =
     dechenhohle_iserlohn: { ru: 'Пещера Дехенхёле', de: 'Dechenhöhle', uk: 'Печера Дехенхёле' },
 
     // Lüdenscheid
-    altstadt_luedenscheid: { ru: 'Старый город Люденшайда', de: 'Altstadt Lüdenscheid', uk: 'Старе місто Люденшайда' },
+    altstadt_luedenscheid: { id: 1432, ru: 'Старый город Люденшайда', de: 'Altstadt Lüdenscheid', uk: 'Старе місто Люденшайда' },
     erloeserkirche_luedenscheid: { ru: 'Церковь Спасителя', de: 'Erlöserkirche', uk: 'Церква Спасителя' },
     rathausplatz_luedenscheid: { ru: 'Центральная площадь Люденшайда', de: 'Rathausplatz von Lüdenscheid', uk: 'Центральна площа Люденшайда' },
     brunnen_altstadt_luedenscheid: { ru: 'Фонтан в старом городе', de: 'Brunnen in der Altstadt', uk: 'Фонтан у старому місті' },
@@ -321,7 +349,7 @@ const datas =
     fontain_sternplatz_luedenscheid: { ru: 'Фонтан на площади Штернплац', de: 'Brunnen auf dem Sternplatz', uk: 'Фонтан на площі Штернплац' },
     history_museum_luedenscheid: { ru: 'Исторический музей Люденшайда', de: 'Geschichtsmuseum Lüdenscheid', uk: 'Історичний музей Люденшайда' },
     christuskirche_luedenscheid: { ru: 'Псевдоготическая церковь Христа', de: 'Pseudogotische Christuskirche', uk: 'Псевдоготична церква Христа' },
-    versetalsperre_luedenscheid: { ru: 'Водохранилище Верзе', de: 'Versetalsperre', uk: 'Водосховище Верзе' },
+    versetalsperre_luedenscheid: { id: 1425, ru: 'Водохранилище Верзе', de: 'Versetalsperre', uk: 'Водосховище Верзе' },
     st_joseph_medardus: { ru: 'Церковь Святого Йозефа и Медарда', de: 'Kirche St. Joseph und Medardus', uk: 'Церква Святого Йосипа та Медарда' },
     schloss_neuenhof_luedenscheid: { ru: 'Замок Нойенхоф', de: 'Schloss Neuenhof', uk: 'Замок Нойенхоф' },
     schloss_oedenthal_luedenscheid: { ru: 'Усадьба Оеденталь', de: 'Schloss Oedenthal', uk: 'Садиба Оеденталь' },
@@ -331,9 +359,9 @@ const datas =
     stadtbücherei_lüdenscheid: { ru: 'Городская библиотека', de: 'Stadtbücherei Lüdenscheid', uk: 'Міська бібліотека' },
 
     // Altena
-    burg_altena: { ru: 'Замок Альтена', de: 'Burg Altena', uk: 'Замок Альтена' },
-    drahtmuseum_altena: { ru: 'Немецкий музей проволоки', de: 'Deutsches Drahtmuseum', uk: 'Німецький музей дроту' },
-    fuelbecketalsperre_altena: { ru: 'Водохранилище Фюльбекке', de: 'Fuelbecketalsperre', uk: 'Водосховище Фюльбекке' },
+    burg_altena: { id: 1422, ru: 'Замок Альтена', de: 'Burg Altena', uk: 'Замок Альтена' },
+    drahtmuseum_altena: { id: 1423, ru: 'Немецкий музей проволоки', de: 'Deutsches Drahtmuseum', uk: 'Німецький музей дроту' },
+    fuelbecketalsperre_altena: { id: 1430, ru: 'Водохранилище Фюльбекке', de: 'Fuelbecketalsperre', uk: 'Водосховище Фюльбекке' },
     lutherkirche_altena: { ru: 'Евангелическо-лютеранская церковь Лютера', de: 'Lutherkirche Altena', uk: 'Євангелічно-лютеранська церква Лютера' },
     gustav_selve_altena: { ru: 'Памятник Густаву Сельве', de: 'Gustav-Selve-Denkmal', uk: 'Пам’ятник Густаву Сельве' },
     st_matthaeus_church_altena: { ru: 'Приходская церковь Святого Матфея', de: 'Katholische Pfarrkirche St. Matthäus', uk: 'Парафіяльна церква Святого Матвія' },
@@ -350,6 +378,7 @@ const datas =
 
     // Падеборн
     schloss_neuhaus_paderborn: { id: 1406, ru: 'Замок Нойхаус', de: 'Schloss Neuhaus', uk: 'Замок Нойхаус' },
+    lippesee_paderborn: { id: 1411, ru: 'Озеро Липпе', de: 'Lippesee', uk: 'Озеро Ліппе' },
 
     // Düsseldorf okrug
     // край mettmann 
@@ -388,7 +417,7 @@ const datas =
 
     // Frechen
     burg_bachem_frechen: { id: 1404, ru: 'Замок Бахем', de: 'Burg Bachem', uk: 'Замок Бахем' },
-    keramion: { ru: 'Керамион – Центр современной и исторической керамики', de: 'KERAMION – Zentrum für moderne und historische Keramik', uk: 'Кераміон – Центр сучасної та історичної кераміки' },
+    keramion_frechen: { id: 1409, ru: 'Керамион – Центр современной и исторической керамики', de: 'KERAMION – Zentrum für moderne und historische Keramik', uk: 'Кераміон – Центр сучасної та історичної кераміки' },
     johann_schmitz_platz_frechen: { id: 1391, ru: 'Площадь Йоханна Шмитца («площадь Ратуши»)', de: 'Johann-Schmitz-Platz in Frechen', uk: 'Площа Йоханна Шміця («площа Ратуші»)' },
     altes_rathaus_frechen: { id: 1392, ru: 'Старая ратуша Фрехена', de: 'Altes Rathaus Frechen', uk: 'Стара ратуша Фрехена' },
     rathausbrunnen_frechen: { id: 1393, ru: 'Фонтан перед ратушей', de: 'Brunnen vor dem Rathaus', uk: 'Фонтан перед ратушею' },
@@ -460,7 +489,7 @@ const datas =
     reichenstein: { id: 775, is_active: 0, ru: 'Замок Райхенштайн', de: 'Burg Reichenstein', uk: 'Замок Райхенштайн' }, // routes: 'castles_rhine_valley'
     rheinstein: { id: 776, is_active: 0, ru: 'Замок Райнштайн', de: 'Burg Rheinstein', uk: 'Замок Райнштайн' }, // routes: 'castles_rhine_valley'
 
-    
+
     //luxembourg
     ansembourg_castle: { id: 751, ru: 'Новый замок Ансембург', de: 'Schloss Ansembourg', uk: 'Новий замок Ансембурґ' }, // routes: 'seven_castles'
     koerich_castle: { id: 752, ru: 'Замок Керих', de: 'Burg Koerich', uk: 'Замок Керіх' }, // routes: 'seven_castles'

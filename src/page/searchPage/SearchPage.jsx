@@ -55,6 +55,9 @@ const SearchPage = () => {
           getMysqlSearch(lang)
         ]);
 
+        console.log("STATIC:", staticIndex.filter(x => x.path === "dorsten"));
+console.log("MYSQL:", (mysqlData?.results || []).filter(x => x.path === "dorsten" || x.id === 811));
+
         if (!alive) return;
 
         const mysqlIndex = mysqlData?.results || [];
@@ -93,6 +96,7 @@ const SearchPage = () => {
     { label: searchResultsText[lang] }
   ];
 
+  
   return (
     <div className="search-results">
 

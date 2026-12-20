@@ -11,6 +11,7 @@ export const cityLocations = {
     bonn: { subRegionPath: null },
     dortmund: { subRegionPath: null },
     koln_city: { subRegionPath: null },
+    essen: { subRegionPath: null },
 
     sundern: { subRegionPath: "hochsauerland" },
 

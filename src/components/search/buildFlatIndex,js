@@ -2,8 +2,6 @@ import { buildNewIndex } from "./buildNewIndex.js";
 import { buildOldIndex } from "./buildOldIndex.js";
 import searchIndexNew from "./indexNew.js";
 import searchIndexOld from "./indexOld.js";
-import { normalize } from "./normalize.js";
-
 
 
 export async function buildFlatIndex(lang) {

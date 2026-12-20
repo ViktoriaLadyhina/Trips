@@ -173,6 +173,10 @@ const City = () => {
         );
     };
 
+    console.log("districtPath:", districtPath);
+console.log("lang:", lang);
+console.log("district:", datas.districts[districtPath]);
+
     const cityName = getEntityName(city);
     // Хлебные крошки
     const crumbs = [

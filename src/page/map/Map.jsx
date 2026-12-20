@@ -239,6 +239,10 @@ const Map = () => {
                             <li><Link to="/germany/nrw/city/koln_city/attractions/mulheimer_brucke_koln">{t.attractions.mulheimer_brucke_koln[lang]}</Link></li>
                             <li><Link to="/germany/nrw/city/koln_city/attractions/hohenzollernbrucke_koln">{t.attractions.hohenzollernbrucke_koln[lang]}</Link></li>
                             <li><Link to="/germany/nrw/city/koln_city/attractions/zoobruecke_koln">{t.attractions.zoobruecke_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/severinsbruecke_koln">{t.attractions.severinsbruecke_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/deutzerbruecke_koln">{t.attractions.deutzerbruecke_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/suedbruecke_koln">{t.attractions.suedbruecke_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/rodenkirchenerbrucke_koln">{t.attractions.rodenkirchenerbrucke_koln[lang]}</Link></li>
                           </ul>                        
                         </li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/skulpturenpark_koln">{t.attractions.skulpturenpark_koln[lang]}</Link></li>
@@ -269,6 +273,17 @@ const Map = () => {
                             <li><Link to="/germany/nrw/city/koln_city/attractions/fort_XI_outer_koln">{t.attractions.fort_XI_outer_koln[lang]}</Link></li>
                           </ul>
                         </li>
+                      </ul>
+                    </ul>
+                  </li>
+
+                  {/* Эссен город */}
+                  <li><Link to="/germany/nrw/city/essen">{t.cities.essen[lang]}</Link>
+                    <ul>
+                      <li><span>{attractions[lang]}</span></li>
+                      <ul>
+                        <li><Link to="/germany/nrw/city/essen/attractions/historischer_stadtkern_kettwig">{t.attractions.historischer_stadtkern_kettwig[lang]}</Link></li>
+                        <li><Link to="/germany/nrw/city/essen/attractions/villa_huegel_essen">{t.attractions.villa_huegel_essen[lang]}</Link></li>
                       </ul>
                     </ul>
                   </li>
@@ -367,6 +382,7 @@ const Map = () => {
                           <li><Link to="/germany/nrw/detmold/paderborn_city">{t.cities.paderborn_city[lang]}</Link>
                             <ul>
                               <li><Link to="/germany/nrw/detmold/paderborn_city/attractions/schloss_neuhaus_paderborn">{t.attractions.schloss_neuhaus_paderborn[lang]}</Link></li>
+                              <li><Link to="/germany/nrw/detmold/paderborn_city/attractions/lippesee_paderborn">{t.attractions.lippesee_paderborn[lang]}</Link></li>
                             </ul>                          
                           </li>
                         </ul>
@@ -496,7 +512,7 @@ const Map = () => {
                                 </ul>
                               </li>
                               <li><Link to="/germany/nrw/koln/frechen/attractions/burg_bachem_frechen">{t.attractions.burg_bachem_frechen[lang]}</Link></li>
-                              <li><Link to="/germany/nrw/koln/frechen/attractions/keramion">{t.attractions.keramion[lang]}</Link></li>
+                              <li><Link to="/germany/nrw/koln/frechen/attractions/keramion_frechen">{t.attractions.keramion_frechen[lang]}</Link></li>
                               <li><Link to="/germany/nrw/koln/frechen/attractions/st_audomar_frechen">{t.attractions.st_audomar_frechen[lang]}</Link></li>
                               <li><Link to="/germany/nrw/koln/frechen/attractions/evangelischeKirche_frechen">{t.attractions.evangelischeKirche_frechen[lang]}</Link></li>
                             </ul>

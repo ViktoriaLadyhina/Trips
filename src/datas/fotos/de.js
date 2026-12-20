@@ -8,24 +8,6 @@ export const Fotos = {
       forstbotanischer_garten: [
         { path: "Germany/nrw/koln/koln-city/forstbotanischer_garten/001.jpg", title: { ru: "Ботанический сад и лесопарк (фото взято с википедии)", uk: "Ботанічний сад і лісопарк (фото взято з Вікіпедії)", de: "Forstbotanischer Garten (Foto von Wikipedia entnommen)" } }
       ],
-      koln_bridges: [
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/006.jpg", title: { ru: "7. Мост Дойцер, 2025", uk: "7. Міст Дойцер, 2025", de: "7. Deutzer Brücke, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/006a.jpg", title: { ru: "7. Мост Дойцер, 2026", uk: "7. Міст Дойцер, 2026", de: "7. Deutzer Brücke, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/008.jpg", title: { ru: "8. Южный мост (фото взято с интернета)", uk: "8. Південний міст (фото взято з Інтернету)", de: "8. Südbrücke (Foto aus dem Internet)" } },
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/003.jpg", title: { ru: "9. Мост Северинс, 2025", uk: "9. Міст Северинс, 2025", de: "9. Severinsbrücke, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/003a.jpg", title: { ru: "9. Мост Северинс, 2026", uk: "9. Міст Северинс, 2026", de: "9. Severinsbrücke, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/koln_bridges/002.jpg", title: { ru: "10. Мост Роденкирхенер (фото взято с интернета)", uk: "10. Міст Роденкірхенер (фото взято з Інтернету)", de: "10. Rodenkirchener Brücke (Foto aus dem Internet)" } }
-      ],
-      flora_garten_koln: [
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/001.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/002.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/003.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/004.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/005.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/006.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/007.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/flora_garten_koln/008.jpg", title: { ru: "Ботанический сад Флора, 2025", uk: "Ботанічний сад Флора, 2025", de: "Botanischer Garten Flora, 2025" } },
-      ],
       rheinpark_koln: [
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/008.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
@@ -39,9 +21,6 @@ export const Fotos = {
       ],
       tanzbrunnen: [
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/002.jpg", title: { ru: "Танцующий фонтан, 2026", uk: "Танцюючий фонтан, 2026", de: "Tanzbrunnen, 2026" } },
-      ],
-      koln_seilbahn: [
-        { path: "Germany/nrw/koln/koln-city/koln_seilbahn/001.jpg", title: { ru: "Кёльнская канатная дорога, 2026", uk: "Кельнська канатна дорога, 2026", de: "Kölner Seilbahn, 2026" } }
       ],
       divitia_koln: [
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/004.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
@@ -135,15 +114,6 @@ export const Fotos = {
       ],
     },
     frechen: {
-      keramion: [
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/001.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/002.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/003.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/004.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/005.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/006.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-        { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/keramion/007.jpg", title: { ru: "KERAMION – Центр современной и исторической керамики, 2026", uk: "KERAMION – Центр сучасної та історичної кераміки, 2026", de: "KERAMION – Zentrum für zeitgenössische und historische Keramik, 2026" } },
-      ],
       evangelischeKirche_frechen: [
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/evangelischeKirche/001.jpg", title: { ru: "Евангелическая церковь, 2026", uk: "Євангелічна церква, 2026", de: "Evangelische Kirche, 2026" } },
         { path: "Germany/nrw/koln/Rhein-Erft-Kreis/frechen/evangelischeKirche/002.jpg", title: { ru: "Евангелическая церковь, 2026", uk: "Євангелічна церква, 2026", de: "Evangelische Kirche, 2026" } },
@@ -267,18 +237,6 @@ export const Fotos = {
       ]
     },
     luedenscheid: {
-      altstadt_luedenscheid: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/007.jpg", title: { ru: "Старый город Люденшайда, 2026", uk: "Старе місто Люденшайда, 2026", de: "Altstadt Lüdenscheid, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/003.jpg", title: { ru: "Старый город Люденшайда, 2026", uk: "Старе місто Люденшайда, 2026", de: "Altstadt Lüdenscheid, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/004.jpg", title: { ru: "Старый город Люденшайда, 2026", uk: "Старе місто Люденшайда, 2026", de: "Altstadt Lüdenscheid, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/005.jpg", title: { ru: "Старый город Люденшайда, 2026", uk: "Старе місто Люденшайда, 2026", de: "Altstadt Lüdenscheid, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/006.jpg", title: { ru: "Старый город Люденшайда, 2026", uk: "Старе місто Люденшайда, 2026", de: "Altstadt Lüdenscheid, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/002.jpg", title: { ru: "Старый город Люденшайда, 2026", uk: "Старе місто Люденшайда, 2026", de: "Altstadt Lüdenscheid, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/008.jpg", title: { ru: "Старый город Люденшайда, 2026", uk: "Старе місто Люденшайда, 2026", de: "Altstadt Lüdenscheid, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/erloeserkirche_luedenscheid/001.jpg", title: { ru: "Церковь Спасителя в Люденшайде, 2006", uk: "Церква Спасителя в Люденшайді, 2006", de: "Die Erlöserkirche in Lüdenscheid, 2006" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/001.jpg", title: { ru: "Фонтан в старом городе, 2026", uk: "Фонтан у старому місті, 2026", de: "Brunnen in der Altstadt, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/stadtbücherei//001.jpg", title: { ru: "Городская библиотека Люденшайда, 2026", uk: "Міська бібліотека Люденшайда, 2026", de: "Stadtbücherei Lüdenscheid, 2026" } },
-      ],
       erloeserkirche_luedenscheid: [
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/erloeserkirche_luedenscheid/001.jpg", title: { ru: "Церковь Спасителя в Люденшайде, 2006", uk: "Церква Спасителя в Люденшайді, 2006", de: "Die Erlöserkirche in Lüdenscheid, 2006" } },
       ],
@@ -306,19 +264,6 @@ export const Fotos = {
       ],
       christuskirche_luedenscheid: [
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/christuskirche/001.jpg", title: { ru: "Псевдоготическая церковь Христа (фото взято с интернета)", uk: "Псевдоготична церква Христа (фото взято з Інтернету)", de: "Pseudogotische Christuskirche (Foto aus dem Internet)" } },
-      ],
-      versetalsperre_luedenscheid: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/001_2020.jpg", title: { ru: "Водохранилище Верзе - Кламер мост, 2020", uk: "Водосховище Верзе - Кламерський міст, 2020", de: "Versetalsperre - Klamer Brücke, 2020" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/002_2021.jpg", title: { ru: "Водохранилище Верзе, 2021", uk: "Водосховище Верзе, 2021", de: "Versetalsperre, 2021" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/003_2021.jpg", title: { ru: "Водохранилище Верзе, 2021", uk: "Водосховище Верзе, 2021", de: "Versetalsperre, 2021" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/004_2024.jpg", title: { ru: "Водохранилище Верзе, 2024", uk: "Водосховище Верзе, 2024", de: "Versetalsperre, 2024" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/005_2024.jpg", title: { ru: "Водохранилище Верзе, 2024", uk: "Водосховище Верзе, 2024", de: "Versetalsperre, 2024" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/006_2026.jpg", title: { ru: "Водохранилище Верзе, 2026", uk: "Водосховище Верзе, 2026", de: "Versetalsperre, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/007_2026.jpg", title: { ru: "Водохранилище Верзе - Vorsperre, 2026", uk: "Водосховище Верзе - Vorsperre, 2026", de: "Versetalsperre - Vorsperre, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/008_2026.jpg", title: { ru: "Водохранилище Верзе - Vorsperre, 2026", uk: "Водосховище Верзе - Vorsperre, 2026", de: "Versetalsperre - Vorsperre, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/009_2026.jpg", title: { ru: "Водохранилище Верзе, 2026", uk: "Водосховище Верзе, 2026", de: "Versetalsperre, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/010_2026.jpg", title: { ru: "Водохранилище Верзе, 2026", uk: "Водосховище Верзе, 2026", de: "Versetalsperre, 2026" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/versetalsperre/011_2026.jpg", title: { ru: "Водохранилище Верзе - Мемориал, 2026", uk: "Водосховище Верзе - Меморіал, 2026", de: "Versetalsperre - Mahnmal, 2026" } },
       ],
       st_joseph_medardus: [
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/st_joseph_medardus/001.jpg", title: { ru: "Церковь Святого Йозефа и Медарда (фото взято с интернета)", uk: "Церква Святого Йосипа та Медарда (фото взято з Інтернету)", de: "Kirche St. Joseph und Medardus (Foto aus dem Internet)" } },
@@ -357,34 +302,6 @@ export const Fotos = {
       ],
     },
     altena: {
-      burg_altena: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/001.jpg", title: { ru: "Замок Альтена, 2025", uk: "Замок Альтена, 2025", de: "Burg Altena, 2025" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/002.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/003.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/004.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/005.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/006.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/007.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/008.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/009.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/010.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/011.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/012.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/013.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/014.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/015.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/burg/016.jpg", title: { ru: "Замок Альтена, 2023", uk: "Замок Альтена, 2023", de: "Burg Altena, 2023" } },
-      ],
-      fuelbecketalsperre_altena: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/001_2020.jpg", title: { ru: "Водохранилище Фюльбекке, 2020", uk: "Водосховище Фюльбекке, 2020", de: "Fuelbecketalsperre, 2020" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/002.jpg", title: { ru: "Водохранилище Фюльбекке, 2025", uk: "Водосховище Фюльбекке, 2025", de: "Fuelbecketalsperre, 2025" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/003.jpg", title: { ru: "Водохранилище Фюльбекке, 2025", uk: "Водосховище Фюльбекке, 2025", de: "Fuelbecketalsperre, 2025" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/004.jpg", title: { ru: "Водохранилище Фюльбекке, 2025", uk: "Водосховище Фюльбекке, 2025", de: "Fuelbecketalsperre, 2025" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/005.jpg", title: { ru: "Водохранилище Фюльбекке, 2025", uk: "Водосховище Фюльбекке, 2025", de: "Fuelbecketalsperre, 2025" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/006.jpg", title: { ru: "Водохранилище Фюльбекке, 2025", uk: "Водосховище Фюльбекке, 2025", de: "Fuelbecketalsperre, 2025" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/007_2020.jpg", title: { ru: "Водохранилище Фюльбекке, 2020", uk: "Водосховище Фюльбекке, 2020", de: "Fuelbecketalsperre, 2020" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/fuelbecketalsperre/008_2020.jpg", title: { ru: "Водохранилище Фюльбекке, 2020", uk: "Водосховище Фюльбекке, 2020", de: "Fuelbecketalsperre, 2020" } },
-      ],
       st_matthaeus_church_altena: [
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/altena/st_matthaeus_church/001.jpg", title: { ru: "Приходская церковь Святого Матфея, 2025", uk: "Парафіяльна церква Святого Матвія, 2025", de: "Katholische Pfarrkirche St. Matthäus, 2025" } },
       ],
