@@ -268,64 +268,64 @@ const datas = [
             ogImage: "https://our-travels.info/foto/Germany/nrw/koln/koln-city/forstbotanischer_garten/001.jpg"
         }
     },
-    {
-        id: "rheinpark_koln",
-        name: "Rheinpark",
-        type: ["nature"], rating: "popular",
-        path: "rheinpark_koln",
-        countryPath: "germany", regionPath: "nrw", districtPath: "city", cityPath: "koln_city",
-        fotoCard: "Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg",
-        location: "Köln, Stadtteil Deutz (Stadtbezirk Innenstadt), Deutschland",
-        officialSite: [
-            { bold: "Parkseite auf der Website der Stadt Köln", link: "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/rheinpark" },
-            { bold: "<br>Offizielle Website der Kleinbahn im Rheinpark", link: "http://kleinbahn.koeln/" }
-        ],
-        subObjects: ["tanzbrunnen", "divitia_koln"],
-        short_description: "Der Rheinpark ist ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom.",
-        short_description_subObjects: {
-            text: "Im Rheinpark Köln befinden sich folgende interessante Orte und Attraktionen:",
-            items: [
-                { bold: "Tanzender Brunnen", text: "– ein schönes, beeindruckendes Bauwerk mit Musik und Beleuchtung, das Touristen und Einheimische anzieht." },
-                { bold: "Römisches Fort Divitia", text: "– eine historische Festung aus der Römerzeit, erhalten im Park und für Besichtigungen zugänglich." },
-            ]
-        },
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { bold: "Rheinpark ", text: "– ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom." },
-                { text: "Vom Park aus eröffnen sich herrliche Panoramablicke auf das Zentrum von Köln, einschließlich des berühmten Kölner Doms, besonders von der Uferpromenade und den angrenzenden Punkten." },
-                { bold: "Geschichte. ", text: "Das Gebiet wurde nach dem Zweiten Weltkrieg transformiert: bis 1957 handelte es sich um Trümmer und Berge von Baumaterialien." },
-                { text: "Der neue Park wurde im Rahmen der Bundesgartenschau 1957 angelegt, und genau in dieser Zeit entstand die heutige Parkanlage." },
-                { text: "Im Jahr 1971 fand hier erneut die Bundesgartenschau statt, was ebenfalls das Erscheinungsbild des Parks beeinflusste und neue Elemente hinzufügte." },
-                { text: "Der Park gilt als ein herausragendes Beispiel für Landschaftsarchitektur der 1950er Jahre und als Symbol für die Wiederherstellung städtischen Raums nach dem Krieg." }
-            ]
-        },
-        tickets_and_entry: {
-            title: "Praktische Informationen",
-            items: [
-                { bold: "Saison und Besuchszeiten. ", text: "Der Park ist das ganze Jahr über geöffnet, viele Attraktionen (Kinderschmalspurbahn und Seilbahn) sind jedoch saisonal in den warmen Monaten in Betrieb." }
-            ]
-        },
-        sub_objects: {
-            title: "Was es hier gibt:",
-            items: [
-                { bold: "Offene Flächen und Landschaft. ", text: "Dank der durchdachten Planung, dem Wegenetz, Pavillons, Skulpturen und Springbrunnen ist der Park ein beliebter Ort für Erholung und Spaziergänge für Kölner und Touristen." },
-                { bold: "Kinderschmalspurbahn. ", text: "Durch den Park verläuft eine etwa 2 km lange Kinderschmalspurbahn. Im Sommer fahren kleine Züge mit drei Haltestellen, die besonders bei Kindern und Familien beliebt sind." },
-                { text: "Auf dem Gelände gibt es außerdem: Restaurants und Cafés, eine Erholungszone am Wasser, einen Sommer-„Beach Club“." }
-            ]
-        },
-        construction_period: "1957",
-        architects: "Landschaftsprojekt unter der Leitung von Hermann Mattern",
-        coord: { lat: 50.94952, lng: 6.97598 },
-        meta: {
-            title: "Rheinpark (Rheinpark)",
-            description: "Der Rheinpark ist ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom.",
-            ogTitle: "Rheinpark (Rheinpark)",
-            ogDescription: "Der Rheinpark ist ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom.",
-            keywords: "Rheinpark, Köln, Sehenswürdigkeit, Park, Spaziergänge, Natur, Erholung im Freien, Familienausflug, Grünanlage, Führungen, Tourismus Deutschland, Stadtparks, Landschaftsgestaltung",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg"
-        }
-    },
+    // {
+    //     id: "rheinpark_koln",
+    //     name: "Rheinpark",
+    //     type: ["nature"], rating: "popular",
+    //     path: "rheinpark_koln",
+    //     countryPath: "germany", regionPath: "nrw", districtPath: "city", cityPath: "koln_city",
+    //     fotoCard: "Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg",
+    //     location: "Köln, Stadtteil Deutz (Stadtbezirk Innenstadt), Deutschland",
+    //     officialSite: [
+    //         { bold: "Parkseite auf der Website der Stadt Köln", link: "https://www.stadt-koeln.de/leben-in-koeln/freizeit-natur-sport/parks/rheinpark" },
+    //         { bold: "<br>Offizielle Website der Kleinbahn im Rheinpark", link: "http://kleinbahn.koeln/" }
+    //     ],
+    //     subObjects: ["tanzbrunnen", "divitia_koln"],
+    //     short_description: "Der Rheinpark ist ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom.",
+    //     short_description_subObjects: {
+    //         text: "Im Rheinpark Köln befinden sich folgende interessante Orte und Attraktionen:",
+    //         items: [
+    //             { bold: "Tanzender Brunnen", text: "– ein schönes, beeindruckendes Bauwerk mit Musik und Beleuchtung, das Touristen und Einheimische anzieht." },
+    //             { bold: "Römisches Fort Divitia", text: "– eine historische Festung aus der Römerzeit, erhalten im Park und für Besichtigungen zugänglich." },
+    //         ]
+    //     },
+    //     full_description: {
+    //         title: "Beschreibung und Geschichte",
+    //         items: [
+    //             { bold: "Rheinpark ", text: "– ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom." },
+    //             { text: "Vom Park aus eröffnen sich herrliche Panoramablicke auf das Zentrum von Köln, einschließlich des berühmten Kölner Doms, besonders von der Uferpromenade und den angrenzenden Punkten." },
+    //             { bold: "Geschichte. ", text: "Das Gebiet wurde nach dem Zweiten Weltkrieg transformiert: bis 1957 handelte es sich um Trümmer und Berge von Baumaterialien." },
+    //             { text: "Der neue Park wurde im Rahmen der Bundesgartenschau 1957 angelegt, und genau in dieser Zeit entstand die heutige Parkanlage." },
+    //             { text: "Im Jahr 1971 fand hier erneut die Bundesgartenschau statt, was ebenfalls das Erscheinungsbild des Parks beeinflusste und neue Elemente hinzufügte." },
+    //             { text: "Der Park gilt als ein herausragendes Beispiel für Landschaftsarchitektur der 1950er Jahre und als Symbol für die Wiederherstellung städtischen Raums nach dem Krieg." }
+    //         ]
+    //     },
+    //     tickets_and_entry: {
+    //         title: "Praktische Informationen",
+    //         items: [
+    //             { bold: "Saison und Besuchszeiten. ", text: "Der Park ist das ganze Jahr über geöffnet, viele Attraktionen (Kinderschmalspurbahn und Seilbahn) sind jedoch saisonal in den warmen Monaten in Betrieb." }
+    //         ]
+    //     },
+    //     sub_objects: {
+    //         title: "Was es hier gibt:",
+    //         items: [
+    //             { bold: "Offene Flächen und Landschaft. ", text: "Dank der durchdachten Planung, dem Wegenetz, Pavillons, Skulpturen und Springbrunnen ist der Park ein beliebter Ort für Erholung und Spaziergänge für Kölner und Touristen." },
+    //             { bold: "Kinderschmalspurbahn. ", text: "Durch den Park verläuft eine etwa 2 km lange Kinderschmalspurbahn. Im Sommer fahren kleine Züge mit drei Haltestellen, die besonders bei Kindern und Familien beliebt sind." },
+    //             { text: "Auf dem Gelände gibt es außerdem: Restaurants und Cafés, eine Erholungszone am Wasser, einen Sommer-„Beach Club“." }
+    //         ]
+    //     },
+    //     construction_period: "1957",
+    //     architects: "Landschaftsprojekt unter der Leitung von Hermann Mattern",
+    //     coord: { lat: 50.94952, lng: 6.97598 },
+    //     meta: {
+    //         title: "Rheinpark (Rheinpark)",
+    //         description: "Der Rheinpark ist ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom.",
+    //         ogTitle: "Rheinpark (Rheinpark)",
+    //         ogDescription: "Der Rheinpark ist ein großer öffentlicher Park entlang des rechten Rheinufers im Stadtteil Deutz der Stadt Köln. Er stellt eine historisch und architektonisch bedeutende Grünanlage dar, bekannt für seine weitläufigen Rasenflächen, Blumenbeete, Spazierwege und den herrlichen Blick auf das Stadtzentrum mit dem Kölner Dom.",
+    //         keywords: "Rheinpark, Köln, Sehenswürdigkeit, Park, Spaziergänge, Natur, Erholung im Freien, Familienausflug, Grünanlage, Führungen, Tourismus Deutschland, Stadtparks, Landschaftsgestaltung",
+    //         ogImage: "https://our-travels.info/foto/Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg"
+    //     }
+    // },
     {
         id: "tanzbrunnen",
         name: "Tanzbrunnen",
@@ -1245,98 +1245,10 @@ const datas = [
     //     short_description_subObjects: {
     //         text: "In der Altstadt von Lüdenscheid befinden sich folgende Sehenswürdigkeiten:",
     //         items: [
-    //             { bold: "Erlöserkirche", text: "– historische Kirche mit charakteristischer Architektur, ein wichtiger kultureller Ort der Stadt." },
-    //             { bold: "Brunnen in der Altstadt", text: "– dekorativer Brunnen auf dem Hauptplatz, ein beliebter Ort für Spaziergänge und Fotos." },
     //             { bold: "Stadtbibliothek", text: "– eine der ältesten öffentlichen Bibliotheken Deutschlands, untergebracht in einem historischen Gebäude." }
     //         ]
     //     },
 
-    {
-        id: "erloeserkirche_luedenscheid",
-        name: "Erlöserkirche",
-        type: ["cathedral"], rating: "popular",
-        path: "erloeserkirche_luedenscheid",
-        countryPath: "germany", regionPath: "nrw", districtPath: "arnsberg", cityPath: "luedenscheid",
-        hiddenFromList: true, showMore: true,
-        fotoCard: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/erloeserkirche_luedenscheid/001.jpg",
-        short_description: "Die Erlöserkirche – die älteste Kirche Lüdenscheids mit klassizistischer Fassade, Emporen und lutherischem Altar. Im Zentrum der Altstadt, architektonisches Wahrzeichen und kulturelles Zentrum mit Konzerten und Ausstellungen.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { bold: "Erlöserkirche", text: " – die älteste Kirche Lüdenscheids und ein bedeutendes architektonisches Wahrzeichen der Altstadt. Heute ist das Gebäude im klassizistischen Stil mit Rundbogenfenstern und einem Fassadenfries aus Pilastern ausgeführt. Im Inneren sind Emporen und ein lutherischer Altar erhalten, die eine einladende Atmosphäre für Gemeindemitglieder und Besucher schaffen." },
-                { text: "Die erste dokumentierte Erwähnung der Kirche datiert aus dem Jahr 1067, was sie zum ältesten kultischen Bauwerk der Stadt macht." },
-                { text: "An der Stelle der mittelalterlichen Kirche entstand im 12. Jahrhundert eine spätromanische zweijochige Basilika mit gotischem Chor; dieser Bau wurde bis auf den Turm im Jahr 1822 wegen Baufälligkeit weitgehend abgerissen, aber Reste des romanischen Turmschafts haben sich erhalten und gelten als älteste erhaltene Bauten der Stadt." },
-                { text: "Im 12.–17. Jahrhundert hatte die Kirche eine romanische und gotische Form, einschließlich Turm und Fassade." },
-                { text: "Im Jahr 1785 erhielt der Turm ein barockes Dach, was ihn von verschiedenen Punkten der Altstadt aus sichtbar machte." },
-                { text: "In den Jahren 1822–1826 wurde die Kirche im klassizistischen Stil umgebaut: Es wurde ein Schiff mit Rundbogenfenstern und einer Fassadenfront aus Pilastern errichtet. An der Ausgestaltung war ein Schüler des berühmten Architekten Karl Friedrich Schinkel beteiligt, was den historischen Wert der Kirche für die Region unterstreicht." },
-                { text: "Im Jahr 2026 befindet sich der Kirchturm in Restaurationsarbeiten und ist von Gerüsten umgeben, da im Jahr 2022 Dachschindeln abgetragen wurden und die Arbeiten noch andauern – aus Sicherheitsgründen stehen Absperrungen um den Turm." },
-            ]
-        },
-        tickets_and_entry: {
-            title: "Praktische Informationen",
-            items: [
-                { bold: "Adresse:", text: "Kirchplatz 11, 58511 Lüdenscheid, Deutschland" },
-                { bold: "Konfession:", text: "evangelische Kirche" },
-                { bold: "Zugang. ", text: "Die Kirche befindet sich im Zentrum der Altstadt und ist bequem zu Fuß von den Hauptplätzen und Haltestellen des öffentlichen Verkehrs erreichbar. Sie ist während der Öffnungszeiten der Gemeinde für Besucher offen." },
-            ]
-        },
-        interestingFacts: {
-            title: "Interessante Fakten",
-            items: [
-                { text: "• Der Kirchturm ist von verschiedenen Ecken der Altstadt aus sichtbar und war lange Zeit ihre dominante Landmarke." },
-                { text: "• Die Kirche hat mehrere architektonische Stile überdauert: vom Romanischen bis zum Klassizismus." },
-                { text: "• Bis 1902 hieß sie Medarduskirche und gehörte zum Kurfürstentum Brandenburg und Preußen." },
-                { text: "• Heute bleibt die Kirche ein Ort kultureller Veranstaltungen, einschließlich Orgelkonzerte und Ausstellungen, was sie zu einem lebendigen Zentrum der Altstadt macht." },
-            ]
-        },
-        relics: {
-            title: "Reliquien",
-            items: [
-                { bold: "• Lutherischer Altar", text: " – Hauptelement der Innenausstattung" },
-                { bold: "• Emporen", text: " – historische Galerien für Gemeindemitglieder" },
-                { text: "• Überreste romanischer und gotischer Elemente im Turm und Fundament." },
-            ]
-        },
-        coord: { lat: 51.21612, lng: 7.63366 },
-        meta: {
-            title: "Erlöserkirche in Lüdenscheid – ältester Kirchenbau der Stadt mit reicher Geschichte",
-            description: "Die Erlöserkirche (Erlöserkirche) ist die älteste Kirche Lüdenscheids, errichtet im 12. Jahrhundert mit klassizistischer Fassade, Emporen und lutherischem Altar. Besuchen Sie dieses historische Gotteshaus im Zentrum der Altstadt und spüren Sie die Atmosphäre vergangener Jahrhunderte.",
-            ogTitle: "Erlöserkirche, Lüdenscheid",
-            ogDescription: "Entdecken Sie die Erlöserkirche in Lüdenscheid – ein historisches Gotteshaus mit Turm, Emporen und lutherischem Altar, ein architektonisches Wahrzeichen der Altstadt.",
-            keywords: "Erlöserkirche Lüdenscheid, Christuskirche Lüdenscheid, Sehenswürdigkeit, Kirche, evangelische Kirche, Deutschland, Nordrhein-Westfalen, Architektur, historisches Gebäude, religiöse Stätte, Stadtzentrum, Tourismus, Fotos, Sauerland",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/erloeserkirche_luedenscheid/001.jpg"
-        }
-    },
-    {
-        id: "brunnen_altstadt_luedenscheid",
-        name: "Brunnen in der Altstadt",
-        type: ["monument_or_fountain"], rating: "local",
-        path: "brunnen_altstadt_luedenscheid",
-        countryPath: "germany", regionPath: "nrw",
-        districtPath: "arnsberg", cityPath: "luedenscheid",
-        hiddenFromList: true,
-        fotoCard: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/001.jpg",
-        short_description: "Der Brunnen befindet sich in der historischen Altstadt auf dem Graf-Engelbert-Platz – einem Platz, der dem Stadtgründer gewidmet ist. Er wurde im Jahr 1982 eröffnet und der Stadt von ihren Bürgern im Zuge der Altstadtsanierung gestiftet und wurde zu einem der Symbole der erneuerten historischen Zone. Bei der feierlichen Eröffnung betonten die örtlichen Behörden den Wunsch, den Brunnen zum „Herz des bürgerlichen Lebens“ der Altstadt zu machen. Seitdem zählt er zu den bedeutenden öffentlichen und kulturellen Objekten Lüdenscheids.",
-        short_description2: "Der Brunnen wurde vom Künstler und Metallgestalter K. T. Neumann (Kurt Toni Neumann) geschaffen, der in Lüdenscheid lebte und arbeitete und einen bedeutenden Beitrag zur plastischen Gestaltung der Stadt leistete. In der Gestaltung wird die Figur eines Herolds verwendet, die symbolisch den historischen Moment der Verleihung der Stadtrechte durch Graf Engelbert I., den Gründer Lüdenscheids, darstellt. Dieses Motiv spiegelt sich in den Reliefs und im gesamten thematischen Konzept der Anlage wider.",
-        full_description: {
-            title: "Beschreibung und Geschichte",
-            items: [
-                { bold: "Brunnen", text: " befindet sich in der historischen Altstadt, auf dem Graf-Engelbert-Platz – einem Platz, der dem ersten Gründer der Stadt gewidmet ist. Er wurde 1982 eröffnet und den Bürgern der Stadt von den Einwohnern während der Sanierung der Altstadt geschenkt, und wurde zu einem der Symbole der erneuerten historischen Zone. Bei der feierlichen Eröffnung betonte die Stadtverwaltung den Wunsch, den Brunnen zum „Herzen des bürgerlichen Lebens“ der Altstadt zu machen. Seitdem gehört er zu den bedeutenden öffentlichen und kulturellen Einrichtungen von Lüdenscheid." },
-                { text: "Der Brunnen wurde vom Künstler und Metallgestalter K.T. Neumann geschaffen, der in Lüdenscheid lebte und arbeitete und einen bedeutenden Beitrag zur skulpturalen Gestaltung der Stadt leistete. Im Design wird die Figur eines Herolds verwendet, die symbolisch den historischen Moment – die Verkündung der Stadtrechte durch Graf Engelbert I., den Gründer von Lüdenscheid – hervorhebt. Dieses Motiv spiegelt sich in den Reliefs und der gesamten thematischen Komposition wider." }
-            ]
-        },
-        construction_period: "1982",
-        sculptors: "Künstler und Metallgestalter Kurt Toni Neumann",
-        coord: { lat: 51.21631, lng: 7.63425 },
-        meta: {
-            title: "Brunnen am Graf-Engelbert-Platz – historischer Brunnen in der Altstadt von Lüdenscheid",
-            description: "Der Brunnen am Graf-Engelbert-Platz entstand 1982 im Zuge der Altstadtsanierung. Er gilt als eines der Wahrzeichen des historischen Zentrums von Lüdenscheid und ist mit der Figur eines Herolds geschmückt, die auf die Stadtgründung durch Graf Engelbert I. verweist.",
-            ogTitle: "Brunnen am Graf-Engelbert-Platz, Lüdenscheid",
-            ogDescription: "Besuchen Sie den Brunnen am Graf-Engelbert-Platz in Lüdenscheid – ein historisches Objekt der Altstadt, das mit der Stadtgründung und der Erneuerung des historischen Zentrums verbunden ist.",
-            keywords: "Brunnen in der Altstadt Lüdenscheid, historisches Zentrum, Sehenswürdigkeit, Deutschland, Nordrhein-Westfalen, Altstadt, Platz, Stadtbrunnen, Architektur, Spaziergänge, Stadtzentrum, touristische Orte, Fotos, Sauerland",
-            ogImage: "https://our-travels.info/foto/Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/001.jpg"
-        }
-    },
     {
         id: "rathausplatz_luedenscheid",
         name: "Rathausplatz von Lüdenscheid",

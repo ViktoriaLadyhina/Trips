@@ -276,7 +276,7 @@ const datas =
     rodenkirchenerbrucke_koln: { id: 1419, ru: 'Роденкирхенский мост', de: 'Rodenkirchener Brücke', uk: 'Роденкірхенський міст' },
     forstbotanischer_garten: { ru: 'Ботанический сад и лесопарк', de: 'Forstbotanischer Garten', uk: 'Ботанічний сад і лісопарк' },
     flora_garten_koln: { id: 1431, ru: 'Ботанический сад Флора', de: 'Botanischer Garten Flora', uk: 'Ботанічний сад Флора' },
-    rheinpark_koln: { ru: 'Рейнский парк', de: 'Rheinpark', uk: 'Рейнський парк' },
+    rheinpark_koln: { id: 1436, ru: 'Рейнский парк', de: 'Rheinpark', uk: 'Рейнський парк' },
     tanzbrunnen: { ru: 'Танцующий фонтан', de: 'Tanzbrunnen', uk: 'Танцюючий фонтан' },
     koln_seilbahn: { id: 1415, ru: 'Кёльнская канатная дорога', de: 'Kölner Seilbahn', uk: 'Кельнська канатна дорога' },
     divitia_koln: { ru: 'Руины римского форта Дивития в Кёльне', de: 'Ruinen des römischen Forts Divitia in Köln', uk: 'Руїни римського форту Дивітія в Кельні' },
@@ -341,9 +341,9 @@ const datas =
 
     // Lüdenscheid
     altstadt_luedenscheid: { id: 1432, ru: 'Старый город Люденшайда', de: 'Altstadt Lüdenscheid', uk: 'Старе місто Люденшайда' },
-    erloeserkirche_luedenscheid: { ru: 'Церковь Спасителя', de: 'Erlöserkirche', uk: 'Церква Спасителя' },
+    erloeserkirche_luedenscheid: { id: 1433, ru: 'Церковь Спасителя', de: 'Erlöserkirche', uk: 'Церква Спасителя' },
     rathausplatz_luedenscheid: { ru: 'Центральная площадь Люденшайда', de: 'Rathausplatz von Lüdenscheid', uk: 'Центральна площа Люденшайда' },
-    brunnen_altstadt_luedenscheid: { ru: 'Фонтан в старом городе', de: 'Brunnen in der Altstadt', uk: 'Фонтан у старому місті' },
+    brunnen_altstadt_luedenscheid: { id: 1434, ru: 'Фонтан на площади Графа Энгельберта', de: 'Brunnen auf dem Graf-Engelbert-Platz', uk: 'Фонтан на площі Графа Енгельберта' },
     sternplatz: { ru: 'Площадь Штернплац', de: 'Sternplatz', uk: 'Площа Штернплац' },
     onkel_willi_denkmal_sternplatz_luedenscheid: { ru: 'Памятник дяде Вилли', de: 'Denkmal von Onkel Willi', uk: 'Памятник дядьку Віллі' },
     fontain_sternplatz_luedenscheid: { ru: 'Фонтан на площади Штернплац', de: 'Brunnen auf dem Sternplatz', uk: 'Фонтан на площі Штернплац' },
@@ -356,7 +356,7 @@ const datas =
     bremecker_hammer_luedenscheid: { ru: 'Bremecker Hammer – технико-исторический музей кузнечного дела', de: 'Bremecker Hammer', uk: 'Bremecker Hammer – техніко-історичний музей ковальського ремесла' },
     phaenomenta_luedenscheid: { ru: 'Научный центр ФЕНОМЕНТА', de: 'PHÄNOMENTA', uk: 'Науковий центр ФЕНОМЕНТА' },
     stilleking_luedenscheid: { ru: 'Природный заповедник Стиллекинг', de: 'Naturschutzgebiet Stilleking', uk: 'Природний заповідник Стиллекінг' },
-    stadtbücherei_lüdenscheid: { ru: 'Городская библиотека', de: 'Stadtbücherei Lüdenscheid', uk: 'Міська бібліотека' },
+    stadtbücherei_lüdenscheid: { id: 1435, ru: 'Городская библиотека', de: 'Stadtbücherei Lüdenscheid', uk: 'Міська бібліотека' },
 
     // Altena
     burg_altena: { id: 1422, ru: 'Замок Альтена', de: 'Burg Altena', uk: 'Замок Альтена' },

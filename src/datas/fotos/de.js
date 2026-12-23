@@ -9,10 +9,10 @@ export const Fotos = {
         { path: "Germany/nrw/koln/koln-city/forstbotanischer_garten/001.jpg", title: { ru: "Ботанический сад и лесопарк (фото взято с википедии)", uk: "Ботанічний сад і лісопарк (фото взято з Вікіпедії)", de: "Forstbotanischer Garten (Foto von Wikipedia entnommen)" } }
       ],
       rheinpark_koln: [
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/008.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/009.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/003.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
+        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
+        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/008.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
+        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/009.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
+        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/003.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/002.jpg", title: { ru: "Танцующий фонтан, 2026", uk: "Танцюючий фонтан, 2026", de: "Tanzbrunnen, 2026" } },
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/004.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
         { path: "Germany/nrw/koln/koln-city/rheinpark_koln/005.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
@@ -237,12 +237,6 @@ export const Fotos = {
       ]
     },
     luedenscheid: {
-      erloeserkirche_luedenscheid: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/erloeserkirche_luedenscheid/001.jpg", title: { ru: "Церковь Спасителя в Люденшайде, 2006", uk: "Церква Спасителя в Люденшайді, 2006", de: "Die Erlöserkirche in Lüdenscheid, 2006" } },
-      ],
-      brunnen_altstadt_luedenscheid: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/001.jpg", title: { ru: "Фонтан в старом городе, 2026", uk: "Фонтан у старому місті, 2026", de: "Brunnen in der Altstadt, 2026" } },
-      ],
       rathausplatz_luedenscheid: [
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/rathausplatz_lüdenscheid/001.JPG", title: { ru: "Центральная площадь Люденшайда, 2006", uk: "Центральна площа Люденшайда, 2006", de: "Rathausplatz, 2006" } },
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/rathausplatz_lüdenscheid/002.JPG", title: { ru: "Центральная площадь Люденшайда, 2006", uk: "Центральна площа Люденшайда, 2006", de: "Rathausplatz, 2006" } },
@@ -296,9 +290,6 @@ export const Fotos = {
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/stilleking/005.jpg", title: { ru: "Природный заповедник Стиллекинг, 2026", uk: "Природний заповідник Стиллекінг, 2026", de: "Naturschutzgebiet Stilleking, 2026" } },
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/stilleking/006.jpg", title: { ru: "Природный заповедник Стиллекинг - Старая «липa суда», 2026", uk: "Природний заповідник Стиллекінг - Стара «липа суду», 2026", de: "Naturschutzgebiet Stilleking - Gerichtslinde, 2026" } },
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/stilleking/007.jpg", title: { ru: "Природный заповедник Стиллекинг - Старая «липa суда», 2026", uk: "Природний заповідник Стиллекінг - Стара «липа суду», 2026", de: "Naturschutzgebiet Stilleking - Gerichtslinde, 2026" } },
-      ],
-      stadtbücherei_lüdenscheid: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/altstadt_luedenscheid/stadtbücherei//001.jpg", title: { ru: "Городская библиотека Люденшайда, 2026", uk: "Міська бібліотека Люденшайда, 2026", de: "Stadtbücherei Lüdenscheid, 2026" } },
       ],
     },
     altena: {
