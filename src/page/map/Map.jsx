@@ -33,9 +33,9 @@ const Map = () => {
 
       <AdSense />
 
-       <aside className="map__sidebar">
-          <AdSense />
-        </aside>
+      <aside className="map__sidebar">
+        <AdSense />
+      </aside>
 
       <BreadCrumbs crumbs={crumbs} />
 
@@ -243,7 +243,7 @@ const Map = () => {
                             <li><Link to="/germany/nrw/city/koln_city/attractions/deutzerbruecke_koln">{t.attractions.deutzerbruecke_koln[lang]}</Link></li>
                             <li><Link to="/germany/nrw/city/koln_city/attractions/suedbruecke_koln">{t.attractions.suedbruecke_koln[lang]}</Link></li>
                             <li><Link to="/germany/nrw/city/koln_city/attractions/rodenkirchenerbrucke_koln">{t.attractions.rodenkirchenerbrucke_koln[lang]}</Link></li>
-                          </ul>                        
+                          </ul>
                         </li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/skulpturenpark_koln">{t.attractions.skulpturenpark_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/zoo_koln">{t.attractions.zoo_koln[lang]}</Link></li>
@@ -251,10 +251,10 @@ const Map = () => {
                         <li><Link to="/germany/nrw/city/koln_city/attractions/flora_garten_koln">{t.attractions.flora_garten_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/rheinpark_koln">{t.attractions.rheinpark_koln[lang]}</Link>
                           <ul>
-                            <li><Link to="/germany/nrw/city/koln_city/attractions/tanzbrunnen">{t.attractions.tanzbrunnen[lang]}</Link></li>
-                            <li><Link to="/germany/nrw/city/koln_city/attractions/divitia_koln">{t.attractions.divitia_koln[lang]}</Link></li>
+                            <li><Link to="/germany/nrw/city/koln_city/attractions/tanzbrunnen_koln">{t.attractions.tanzbrunnen_koln[lang]}</Link></li>
                           </ul>
                         </li>
+                        <li><Link to="/germany/nrw/city/koln_city/attractions/divitia_koln">{t.attractions.divitia_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/finkens_garten_koln">{t.attractions.finkens_garten_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/decksteiner_weiher_koln">{t.attractions.decksteiner_weiher_koln[lang]}</Link></li>
                         <li><Link to="/germany/nrw/city/koln_city/attractions/prussian_fortress_system_koln">{t.attractions.prussian_fortress_system_koln[lang]}</Link>
@@ -383,7 +383,7 @@ const Map = () => {
                             <ul>
                               <li><Link to="/germany/nrw/detmold/paderborn_city/attractions/schloss_neuhaus_paderborn">{t.attractions.schloss_neuhaus_paderborn[lang]}</Link></li>
                               <li><Link to="/germany/nrw/detmold/paderborn_city/attractions/lippesee_paderborn">{t.attractions.lippesee_paderborn[lang]}</Link></li>
-                            </ul>                          
+                            </ul>
                           </li>
                         </ul>
                       </li>

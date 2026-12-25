@@ -8,39 +8,12 @@ export const Fotos = {
       forstbotanischer_garten: [
         { path: "Germany/nrw/koln/koln-city/forstbotanischer_garten/001.jpg", title: { ru: "Ботанический сад и лесопарк (фото взято с википедии)", uk: "Ботанічний сад і лісопарк (фото взято з Вікіпедії)", de: "Forstbotanischer Garten (Foto von Wikipedia entnommen)" } }
       ],
-      rheinpark_koln: [
-        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/001.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
-        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/008.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
-        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/009.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
-        // { path: "Germany/nrw/koln/koln-city/rheinpark_koln/003.jpg", title: { ru: "Рейнский парк, 2026", uk: "Рейнський парк, 2026", de: "Rheinpark, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/002.jpg", title: { ru: "Танцующий фонтан, 2026", uk: "Танцюючий фонтан, 2026", de: "Tanzbrunnen, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/004.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/005.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/006.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/007.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-      ],
-      tanzbrunnen: [
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/002.jpg", title: { ru: "Танцующий фонтан, 2026", uk: "Танцюючий фонтан, 2026", de: "Tanzbrunnen, 2026" } },
-      ],
-      divitia_koln: [
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/004.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/005.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/006.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-        { path: "Germany/nrw/koln/koln-city/rheinpark_koln/007.jpg", title: { ru: "Руины римского форта Дивития в Кёльне, 2025", uk: "Руїни римського форту Дивітія в Кельні, 2025", de: "Ruinen des römischen Forts Divitia in Köln, 2025" } },
-      ],
       skulpturenpark_koln: [
         { path: "Germany/nrw/koln/koln-city/skulpturenpark/001.jpg", title: { ru: "Парк скульптур в Кёльне, 2026", uk: "Парк скульптур у Кельні, 2026", de: "Skulpturenpark in Köln, 2026" } },
         { path: "Germany/nrw/koln/koln-city/skulpturenpark/002.jpg", title: { ru: "Парк скульптур в Кёльне, 2026", uk: "Парк скульптур у Кельні, 2026", de: "Skulpturenpark in Köln, 2026" } },
       ],
       finkens_garten_koln: [
         { path: "Germany/nrw/koln/koln-city/finkens_garten/001.jpg", title: { ru: "Экологический сад Финкенсгартен (фото взято с интернета)", uk: "Екологічний сад Фінкенсгартен (фото взято з Інтернету)", de: "Finkens Garten (Foto aus dem Internet)" } },
-      ],
-      sport_olympia_museum_koln: [
-        { path: "Germany/nrw/koln/koln-city/sport_olympia_museum/001.jpg", title: { ru: "Немецкий музей спорта и Олимпийских игр, 2026", uk: "Німецький музей спорту та Олімпійських ігор, 2026", de: "Deutsches Sport & Olympia Museum, 2026" } },
-        { path: "Germany/nrw/koln/koln-city/sport_olympia_museum/002.jpg", title: { ru: "Немецкий музей спорта и Олимпийских игр, 2026", uk: "Німецький музей спорту та Олімпійських ігор, 2026", de: "Deutsches Sport & Olympia Museum, 2026" } },
-      ],
-      photographische_sammlung_sk_stiftung_kultur_koln: [
-        { path: "Germany/nrw/koln/koln-city/photographische_sammlung_sk_stiftung_kultur/001.jpg", title: { ru: "Фотографическая коллекция культурного фонда SK (фото взято с интернета)", uk: "Фотографічна колекція культурного фонду SK (фото взято з Інтернету)", de: "Photographische Sammlung des SK Kulturfonds (Foto aus dem Internet)" } },
       ],
       old_towers_koln: [
         { path: "Germany/nrw/koln/koln-city/altstadt/old_towers/001.jpg", title: { ru: "Западные ворота (Hahnentorburg), 2025", uk: "Західні ворота (Hahnentorburg), 2025", de: "Hahnentorburg, 2025" } },
