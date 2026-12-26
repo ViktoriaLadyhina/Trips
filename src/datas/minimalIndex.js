@@ -344,10 +344,10 @@ const datas =
     // Lüdenscheid
     altstadt_luedenscheid: { id: 1432, ru: 'Старый город Люденшайда', de: 'Altstadt Lüdenscheid', uk: 'Старе місто Люденшайда' },
     erloeserkirche_luedenscheid: { id: 1433, ru: 'Церковь Спасителя', de: 'Erlöserkirche', uk: 'Церква Спасителя' },
-    rathausplatz_luedenscheid: { ru: 'Центральная площадь Люденшайда', de: 'Rathausplatz von Lüdenscheid', uk: 'Центральна площа Люденшайда' },
+    rathausplatz_luedenscheid: { id: 1442, ru: 'Центральная площадь Люденшайда', de: 'Rathausplatz von Lüdenscheid', uk: 'Центральна площа Люденшайда' },
     brunnen_altstadt_luedenscheid: { id: 1434, ru: 'Фонтан на площади Графа Энгельберта', de: 'Brunnen auf dem Graf-Engelbert-Platz', uk: 'Фонтан на площі Графа Енгельберта' },
-    sternplatz: { ru: 'Площадь Штернплац', de: 'Sternplatz', uk: 'Площа Штернплац' },
-    onkel_willi_denkmal_sternplatz_luedenscheid: { ru: 'Памятник дяде Вилли', de: 'Denkmal von Onkel Willi', uk: 'Памятник дядьку Віллі' },
+    sternplatz_luedenscheid: { id: 1443, ru: 'Площадь Штерн', de: 'Sternplatz', uk: 'Площа Штерн' },
+    onkel_willi_denkmal_sternplatz_luedenscheid: { id: 1444, ru: 'Памятник дяде Вилли', de: 'Denkmal von Onkel Willi', uk: 'Пам’ятник дядьку Віллі' },
     fontain_sternplatz_luedenscheid: { ru: 'Фонтан на площади Штернплац', de: 'Brunnen auf dem Sternplatz', uk: 'Фонтан на площі Штернплац' },
     history_museum_luedenscheid: { ru: 'Исторический музей Люденшайда', de: 'Geschichtsmuseum Lüdenscheid', uk: 'Історичний музей Люденшайда' },
     christuskirche_luedenscheid: { ru: 'Псевдоготическая церковь Христа', de: 'Pseudogotische Christuskirche', uk: 'Псевдоготична церква Христа' },

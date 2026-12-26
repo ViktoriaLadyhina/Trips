@@ -321,7 +321,7 @@ const Map = () => {
                                 </ul>
                               </li>
                               <li><Link to="/germany/nrw/arnsberg/luedenscheid/attractions/rathausplatz_luedenscheid">{t.attractions.rathausplatz_luedenscheid[lang]}</Link></li>
-                              <li><Link to="/germany/nrw/arnsberg/luedenscheid/attractions/sternplatz">{t.attractions.sternplatz[lang]}</Link>
+                              <li><Link to="/germany/nrw/arnsberg/luedenscheid/attractions/sternplatz_luedenscheid">{t.attractions.sternplatz_luedenscheid[lang]}</Link>
                                 <ul>
                                   <li><Link to="/germany/nrw/arnsberg/luedenscheid/attractions/onkel_willi_denkmal_sternplatz_luedenscheid">{t.attractions.onkel_willi_denkmal_sternplatz_luedenscheid[lang]}</Link></li>
                                   <li><Link to="/germany/nrw/arnsberg/luedenscheid/attractions/fontain_sternplatz_luedenscheid">{t.attractions.fontain_sternplatz_luedenscheid[lang]}</Link></li>

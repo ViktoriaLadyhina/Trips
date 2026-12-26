@@ -210,19 +210,6 @@ export const Fotos = {
       ]
     },
     luedenscheid: {
-      rathausplatz_luedenscheid: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/rathausplatz_lüdenscheid/001.JPG", title: { ru: "Центральная площадь Люденшайда, 2006", uk: "Центральна площа Люденшайда, 2006", de: "Rathausplatz, 2006" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/rathausplatz_lüdenscheid/002.JPG", title: { ru: "Центральная площадь Люденшайда, 2006", uk: "Центральна площа Люденшайда, 2006", de: "Rathausplatz, 2006" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/002.JPG", title: { ru: "Центральная площадь Люденшайда, 2006", uk: "Центральна площа Люденшайда, 2006", de: "Rathausplatz, 2006" } },
-      ],
-      sternplatz: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/sternplatz/003.jpg", title: { ru: "Площадь Штернплац, 2006", uk: "Площа Штернплац, 2006", de: "Sternplatz, 2006" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/sternplatz/001.JPG", title: { ru: "Памятник дяде Вилли, 2006", uk: "Пам'ятник дядьку Віллі, 2006", de: "Denkmal von Onkel Willi, 2006" } },
-      ],
-      onkel_willi_denkmal_sternplatz_luedenscheid: [
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/sternplatz/001.jpg", title: { ru: "Памятник дяде Вилли, 2006", uk: "Пам'ятник дядьку Віллі, 2006", de: "Denkmal von Onkel Willi, 2006" } },
-        { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/sternplatz/002.jpg", title: { ru: "Памятник дяде Вилли, 2026", uk: "Пам'ятник дядьку Віллі, 2026", de: "Denkmal von Onkel Willi, 2026" } },
-      ],
       fontain_sternplatz_luedenscheid: [
         { path: "Germany/nrw/arnsberg/Märkischer-Kreis/luedenscheid/sternplatz/003.jpg", title: { ru: "Фонтан на площади Штернплац, 2026", uk: "Фонтан на площі Штернплац, 2026", de: "Brunnen auf dem Sternplatz, 2026" } },
       ],
